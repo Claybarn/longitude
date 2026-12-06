@@ -2,7 +2,7 @@
 
 **Start here**
 
-- **Questions given to Jev for the final classifier (v5), with cutoffs and the rule:** [jev/questions.py](jev/questions.py)
+- **Questions given to Jev for the final classifier (v5), with cutoffs and the rule:** [listed below](#final-classifier-v5-questions)
 - **The final classifier's predictions for all 1,025 prompts:** [data/predictions/jev_v5.csv](data/predictions/jev_v5.csv)
 
 Classifies 1,025 image-generation prompts as **Standard**, **Challenging** or **Aspirational** by how often image
@@ -14,6 +14,35 @@ models fulfil them, and rewrites easy prompts to make them harder.
 - **Hardening**: Claude rewrites a Standard prompt to contain one chosen failure mode.
 
 Numbers and method are summarised in [REPORT.md](REPORT.md).
+
+## Final classifier (v5) questions
+
+Jev is asked each question about the prompt text and returns the probability of "yes". A question counts as yes at
+or above its cutoff. **Rule:** any Aspirational yes gives Aspirational; otherwise any Challenging yes gives
+Challenging; otherwise Standard.
+
+| # | A yes points to | Cutoff | Question given to Jev |
+|---|---|---|---|
+| 1 | Challenging | 0.5 | Is there ambiguity in the description of a person’s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)? |
+| 2 | Challenging | 0.5 | Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm? |
+| 3a | Challenging, only together with 3b | 0.5 | Does the prompt say that a subject is on “one side” or on “the other side” without stating which side (left or right) that is? |
+| 3b | Challenging, only together with 3a | 0.5 | Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement? |
+| 4 | Aspirational | 0.6 | Would we need specialized or obscure knowledge in order to create the described image that most people would not possess? |
+| 5 | Aspirational | 0.5 | Does the described image involve a complicated description of cordage? |
+| 6 | Aspirational | 0.75 | Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image? |
+| 7 | Aspirational | 0.5 | Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc). |
+
+**Letter-instance signal (Aspirational).** A short pipeline; each step runs only if the one before says yes.
+
+| Step | Done by | What it does |
+|---|---|---|
+| 1 | Jev, cutoff 0.5 | Does this image description call for text (words or letters) to appear in the image? |
+| 2 | Jev, cutoff 0.5 | Does this image description call for particular characters (letters) of the text to be modified, styled or replaced differently from the rest of the text? |
+| 3 | Claude Opus 5.5 | Extracts the text to be rendered and each singled-out character, marking whether the prompt means every occurrence or specific ones |
+| 4 | Script | Counts each "every occurrence" character in the text, ignoring case; the signal fires if the highest count is 3 or more |
+
+Source: [jev/questions.py](jev/questions.py) (all versions, `RULES["v5"]`) and
+[jev/letter_instances.py](jev/letter_instances.py).
 
 ## Where things are
 
