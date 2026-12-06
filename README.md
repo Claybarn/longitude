@@ -1,5 +1,10 @@
 # Image-prompt difficulty: classifying and hardening
 
+**Start here**
+
+- **Questions given to Jev for the final classifier (v5), with cutoffs and the rule:** [jev/questions.py](jev/questions.py)
+- **The final classifier's predictions for all 1,025 prompts:** [data/predictions/jev_v5.csv](data/predictions/jev_v5.csv)
+
 Classifies 1,025 image-generation prompts as **Standard**, **Challenging** or **Aspirational** by how often image
 models fulfil them, and rewrites easy prompts to make them harder.
 
