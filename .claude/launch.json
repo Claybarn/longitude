@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "review-app",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "--with", "fastapi", "--with", "uvicorn", "review_app/server.py", "--port", "8770"],
+      "port": 8770
+    }
+  ]
+}

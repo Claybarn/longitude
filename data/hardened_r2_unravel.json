@@ -1,0 +1,122 @@
+{
+ "0455": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+  "original": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of a glossy emerald green gift box tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three sizes, small, medium and large, and in four colors, emerald green, deep burgundy, midnight navy and burnished gold, with every size appearing in every color exactly once. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "change": "I replaced the single emerald green gift box with twelve gift boxes that vary across three sizes (small, medium, large) and four colors (emerald green, deep burgundy, midnight navy, burnished gold), with each size-color combination appearing once.",
+  "p": {
+   "c_two_actions": 0.11,
+   "c_unravel": 0.48,
+   "c_side_unnamed": 0.06,
+   "c_busy_scene": 0.58,
+   "a_obscure_knowledge": 0.34,
+   "a_cordage": 0.25,
+   "a_unknown_term": 0.35,
+   "a_body_side": 0.02
+  },
+  "rule": "v5",
+  "predicted": "standard",
+  "fired": false
+ },
+ "0411": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+  "original": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show twelve more of these shoes as the available lineup, each one coming in one of four colorways (electric blue, blazing red, neon yellow, or jet black) and one of three heights (low-top, mid-top, or high-top), so that every colorway appears in every height exactly once. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "change": "I added a lineup of twelve more shoes along the bottom of the poster, covering every pairing of four colorways and three heights exactly once.",
+  "p": {
+   "c_two_actions": 0.31,
+   "c_unravel": 0.61,
+   "c_side_unnamed": 0.39,
+   "c_busy_scene": 0.93,
+   "a_obscure_knowledge": 0.31,
+   "a_cordage": 0.02,
+   "a_unknown_term": 0.3,
+   "a_body_side": 0.1
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ },
+ "0110": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+  "original": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, the trucks coming in four paint colors, red, white, blue and silver, and in three states of damage, barely dented, half flattened and completely crushed, so that every color shows up at every level of wreckage.",
+  "change": "I changed the 'multiple ford f150s' to twelve trucks that vary by four paint colors (red, white, blue, silver) and three damage states (barely dented, half flattened, completely crushed).",
+  "p": {
+   "c_two_actions": 0.2,
+   "c_unravel": 0.72,
+   "c_side_unnamed": 0.03,
+   "c_busy_scene": 0.96,
+   "a_obscure_knowledge": 0.24,
+   "a_cordage": 0.02,
+   "a_unknown_term": 0.09,
+   "a_body_side": 0.07
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ },
+ "0600": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+  "original": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering. Accompanying the \"SECURITY KEYS\" label are twelve small flat key icons, every possible pairing appearing exactly once, drawn in one of three colors, vibrant blue, charcoal, or emerald green, and topped with one of four bow shapes, round, square, triangular, or hexagonal.",
+  "change": "Added twelve key icons near the \"SECURITY KEYS\" label that vary by three colors and four bow shapes, with each combination appearing once.",
+  "p": {
+   "c_two_actions": 0.08,
+   "c_unravel": 0.53,
+   "c_side_unnamed": 0.04,
+   "c_busy_scene": 0.45,
+   "a_obscure_knowledge": 0.31,
+   "a_cordage": 0.08,
+   "a_unknown_term": 0.18,
+   "a_body_side": 0.04
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ },
+ "0573": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+  "original": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Scattered across the glossy floor around her are twelve more pairs of the sandals, every pair different from the others: their leather straps come in four colors, classic brown, jet black, blush pink and metallic gold, and their buckles come in three finishes, polished silver, antique brass and matte black, so that each strap color appears with each buckle finish exactly once.",
+  "change": "Added twelve extra pairs of Birkenstocks on the floor that vary by four strap colors and three buckle finishes, each combination appearing once.",
+  "p": {
+   "c_two_actions": 0.25,
+   "c_unravel": 0.63,
+   "c_side_unnamed": 0.08,
+   "c_busy_scene": 0.91,
+   "a_obscure_knowledge": 0.25,
+   "a_cordage": 0.08,
+   "a_unknown_term": 0.18,
+   "a_body_side": 0.37
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ }
+}

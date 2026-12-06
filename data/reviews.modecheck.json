@@ -1,0 +1,744 @@
+{
+ "0510": {
+  "idx": 510,
+  "prompt": "generate a close-up product shot with a slight side angle of women 12 pack ankle socks sizes 9-11 with three sets having heart shapes, polka dots, bears, roses with colors including, white, blue, green some rolled neatly and some laying on a wooden boutique table with a soft ambient lighting with a dark brown backsplash with a 4 oz cream color bar of soap, a brown and tan matching washcloth and towel set placed behind the socks",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Interpreted as wanting the grid of 4 patterns by 3 colors. Most failed to fully unravel all the combinations. Mistakes were putting all patterns in the same color, partially unraveling, and one came short by one pair in both the laid out and neatly wrapped socks, but not missing the same one in both layouts.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 1,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T22:59:49"
+ },
+ "0616": {
+  "idx": 616,
+  "prompt": "Make a single mobile screen from an app used for learning judo moves. The current screen is on the ash-waza page, which features a 2x5 grid, each with a different ashiwaza technique with an accompanying illustration. The user is currently pressing down and holding one of the button for one of the techniques, which expands a window overlay that is obscuring the bottom 4 squares of the grid. In the expanded window view, we can see a step-by step breakdown of the technique the user wants to see, in this case is Hane Goshi gaeshi.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Almost all failed on the implied grid coverage, should only be able to see one row if the bottom 4 are covered and its 2x5.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:03:30"
+ },
+ "0337": {
+  "idx": 337,
+  "prompt": "Illustrate a photorealistic event promo banner of a diverse group of 6 people (4 women, 2 men), doing yoga on the beach at sunrise. The shot should be from behind the people, so that the sun rising over the ocean casts a warm and serene glow over the scene. The people should be in various poses, from left to right, including tree pose, hasta uttasana, warrior 2, cobra, utkatasana and sukhasana, and seagulls can be seen soaring gracefully in the distance. At the bottom of the page, it should read \"Awaken Your Soul: Annual Southeast Yoga Convention | September 18 - 20 | Valor Park, 1120 Farrow Parkway, Myrtle Beach, SC 29577\" written in Allura font. Below that, it should read \"FOOD VENDORS NEEDED! WELLNESS VENDORS WELCOME! For additional details and sign ups, visit www.southeastyogocon.com\"  written in Arial font.",
+  "series": "modecheck",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "got-image-2.6-sunburst mixed up hasta uttasana, showing plain uttasana instead (had to look up). Some other models lost points to this, but not nearly as drastically. Other major problem was not including the number of specified men.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:12:23"
+ },
+ "0718": {
+  "idx": 718,
+  "prompt": "Design a how-to-poster on how to crochet a Christmas sweater with Santa's face in 8 steps. Include a list of materials in the bottom left corner of the poster. Use realistic photo examples for each step, with instructions below each picture in regular 12-point body text. Include a How To Crochet Santa title in Bold 28 header text. Include a Santa face next to this title. The background of the poster should be white; the instructions should be vertical (2x4), with a number in each bottom-left corner under the image, in forest green. At the bottom of the poster, include Learn More at www.howtocrochetsanta.com in the far right bottom corner, include instagram, facebook, and youtube icons",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Older models especially struggled with consistent progression of steps, with subsequent panels losing progress of previous steps. More recent models still struggled occasionally, but interestingly did not make the requested 2x4 tiling vertically oriented very often. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:19:34"
+ },
+ "0442": {
+  "idx": 442,
+  "prompt": "An ad for the first concert of the year for Yorkton University Early Music Ensemble. Includes a large photo-realistic image of six men and four women in richly colored Renaissance costume standing and playing instruments. The image is a previous outdoor concert, the group standing in an arc on stage with trees on either side of the small stage and old stone university buildings behind them. There is strong natural lighting on the group so their costumes and instruments can be seen clearly. The instruments include four voices of wooden recorders, timbrel, lute, shawm, crumhorn, cornetto, and sackbut. At the bottom, the text reads \u201cJoin us for the first concert of the year. Bergheim Church, 7-9pm, Sept. 8th, 2026\u201d and underneath \u201cTickets $8 at the door\u201d.",
+  "series": "modecheck",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Typical mistake is dropping a girl in favor of a boy (messes up the proportions), but occasionally other errors like dropping a person all together.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:24:30"
+ },
+ "0788": {
+  "idx": 788,
+  "prompt": "Create an infographic on the Pros & Cons of buying a used car vs. buying a new car. Display in two equal columns with at least four steering-wheel shaped bullet points and info on each side. Include Initial Cost, Warranty, Depreciation, and Repair Costs. At the bottom should be a photo realistic image of a young woman pondering with her hand on her chin, eyes raised to the info. Behind her left shoulder is a new car, behind her right is a used car.",
+  "series": "modecheck",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Completely hit or miss for each model if it got the left and right from the person's perspective.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:36:36"
+ },
+ "0417": {
+  "idx": 417,
+  "prompt": "Can you design a square promo graphic of an expensive running shoe with a black background with one little horizontal scuff mark behind the heel. Make the running shoe hang from mid-air, left lace tip is curling upwards while the right lace curls in the opposite direction. add 10 white dust particles (but include more behind the heel). Add a vignette that's yellow. Write \"Premium Solar Plex with Carbon Plate\" on the shoelaces. Add promotional text overtop. In the background on a low opacity, draw pictures of blueprints and prototypes and math behind creation of the shoe. It should all be in chalk looking drawings/text.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "This one might have been flagged for the cordage. That is a problem, describing the shoelace position causes a problems (not always oriented as instructed, floating or non sensical origins on the shoe). Apart from those issues, not a single image captures the scuff on the heel, and \"add 10 white dust particles (but include more behind the heel)\" not adhered to. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:43:34"
+ },
+ "0204": {
+  "idx": 204,
+  "prompt": "Develop an ink wash image of an eight year old boy riding a red dirt bike. He wears a faux leather jacket. His hair is light and cut short. His jeans are holey and have a bit of dirt on them. He is smiling naturally. His left ear is pierced with a stud, and he is preparing to ride up over a rolling hill which has a dirt trail. There are trees in the background. His hands rest lightly on the handlebar.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Only latest sunburst got the ear right, and not all the time. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T23:44:57"
+ },
+ "0038": {
+  "idx": 38,
+  "prompt": "Please procure an image of six long-beaked shorebirds scattered randomly on a beach at sunset with the ocean behind them. Some are walking and some are searching for food. Three of the birds are closer together on the right side of the image and they are facing in different directions. Three of the birds have long straight beaks and three of the birds have even longer slightly curved beaks. There are low rocky outcroppings jutting into the water behind them from the right side of the image. The birds are silhouetted against the sand, and everything is golden from the setting sun, but the sun does not show in the image. The ocean extends to the top of the image.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Models either had a hard time getting enough long curved beaks or getting the three birds close together on the right side to face different directions. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:01:17"
+ },
+ "0303": {
+  "idx": 303,
+  "prompt": "make a meme of a older woman being dragged by her younger son out of an art classroom while a blonde teacher cheerli waves goodbye. \"Enjoy summer!\" is written on the whiteboard behind the teacher in fancy calligraphy but still looks hand written",
+  "series": "modecheck",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Curious what flagged this one.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:01:21"
+ },
+ "0168": {
+  "idx": 168,
+  "prompt": "generate a long magical spear, The spearhead should be made of a shiny gold. The base of the spearhead should be wrapped in three long glowing yellow ribbons that circle the spear handle., on each ribbon the phrase \"Carpe Diem\" should be written and repeated all along its length. each time the phrased is repeated, it should be high resolution and only a character of space in between. There should be a handguard between the spearhead and handle in the shape of a stylized sun, the left and right most rings extended out to act as the guard. The handle should be made of a textured dark oak, and the butt of the spear has a glowing yellow ball as a counterweight.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "There are at most 2 ribbons. In one image there could be 3 at the top but one disappears quickly.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:01:24"
+ },
+ "0529": {
+  "idx": 529,
+  "prompt": "Develop a premium product hero image of a women's midlife wellness technology suite including a biometric wearable, companion smartphone app, charging dock, educational booklet, sample wellness reports, and luxury packaging. Display realistic dashboards for sleep, stress, temperature fluctuations, mood tracking, and wellness trends. Include serial numbers, compliance markings, QR codes, and consumer-health disclosures. Sophisticated longevity-clinic aesthetic with pinkish details.",
+  "series": "modecheck",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:01:31"
+ },
+ "0287": {
+  "idx": 287,
+  "prompt": "Produce a circle cut sticker of bigfoot in roller skates. Big foot is standong on one skate like a ballerina wearing a tuxedo with a bright red bowtie. Include a forest and sunset behind bigfoot.",
+  "series": "modecheck",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:01:35"
+ },
+ "0578": {
+  "idx": 578,
+  "prompt": "Design a luxury living room with a large glass table as the centerpiece. The table has glass legs. The legs are filled with water and live fish are inside as an aquarium. The couches are sleek Italian leather with intricately designed arm rests at each end. There is a slate colored fireplace set in the wall with a large shelf above that has several books between a set of lion bookends. The fire is mostly embers. The floor is a dark cherry wood with some knots apparent. There is a set of 3 windows behind one side of the couch. The weather is dark and gloomy but the fire is brighter.",
+  "series": "modecheck",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No image captured \"behind one side of the couch\". Some add a very slight skewness. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T00:07:10"
+ }
+}

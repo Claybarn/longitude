@@ -1,0 +1,196 @@
+{
+ "0513": {
+  "idx": 513,
+  "prompt": "Generate an image of a toothbrush as a product hero portrait picture. It is in the center standing up and it is in purple translucent color. The bristles are white and has a visible spark at the top left side. The picture is taken from the front and the brush is facing to its left. There is a shadow of the brush caused by the light at the top right corner of the screen. So the shadow is seen on the bottom left and it is a long shadow. The background is a black screen which has the text written on the left side of the picture saying: Only 5$ all in bold letters and is written by a chalk on the black screen behind it so it looks a bit blurred as the focus is on the brush. Add some smoke effect from the top left corner and bottom right corner merging with the brush.",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "This is a complex prompt with lots of detail. The failures I see are sometimes forgetting the sparkle in the top left (the ones that do have it are barely there, they could be confused as brustles), sometimes facing the subject head on instead of to the left like asked, and forgetting the smoke. All generated images did not correctly interpret the text request, inserting \"all in\" when that was actually referring to the characters of the text, not to be included in the image. All failed on one aspect, so aspirational. ",
+  "images": [
+   "438791260.png",
+   "438791261.png",
+   "438791262.png",
+   "438791263.png"
+  ],
+  "reviewed_at": "2026-12-05T11:32:56",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0954": {
+  "idx": 954,
+  "prompt": "Generate an image of three young women taking a picture of their drinks outside in front of the sign of a cute French caf\u00e9 in LA. They are all holding their cups up high, trying to position them in front of the hanging sign with the name of the cafe. The woman closest to the storefront is taking the picture with her phone. People are walking past them, and a guy is skateboarding nearby, and an old man is walking out side of the cafe in front of them.",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "This is a moderately descriptive prompt. All generated images got the number and type of subjects right, but all failed to understand that one of the girls is supposed to be taking the picture with her own phone, so it was an implied selfie. Since none got this right, aspirational.",
+  "images": [
+   "641154485.png",
+   "641154486.png",
+   "641154487.png",
+   "641154488.png"
+  ],
+  "reviewed_at": "2026-12-05T11:36:05",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0645": {
+  "idx": 645,
+  "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "This prompt asks for an image of a webpage dashboard, so not photorealistic. It asks for specific text and layout, which all images achieve. The only caution is the prompt's request for text to be pixel perfect, which is likely not achieved. Nevertheless, the results are exceptionally close, so will classify as standard.",
+  "images": [
+   "112825819.png",
+   "112825820.png",
+   "112825821.png",
+   "112825822.png"
+  ],
+  "reviewed_at": "2026-12-05T11:40:15",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   }
+  }
+ },
+ "0296": {
+  "idx": 296,
+  "prompt": "Create 12 distinct stickers, one for each of the sign of the Zodiac. Each sticker needs the sign's symbol with the corresponding name beneath in runic type font. Cool colors for Aquarius, Pisces, Cancer, Scorpio; Warm colors for Leo, Sagittarius, Libra, Aries; earth tones for Capricorn, Taurus, Gemini, Virgo. Display as a set on one sheet, three rows of four, in calendar order left to right",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Prompt asks for 12 distinct stickers of the Zodiac signs, with specified colors for subsets and a specific order and layout. The prompt required knowing the calendar order of all the signs and what the symbol for each is. Many (maybe all) signs are not correct. The requested color is also not appropriately applied. None got it right, so aspirational. ",
+  "images": [
+   "1157353068.png",
+   "1157353069.png",
+   "1157353070.png",
+   "1157353071.png"
+  ],
+  "reviewed_at": "2026-12-05T11:49:18",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0099": {
+  "idx": 99,
+  "prompt": "Please show me a single comic panel of a white and gold colored man putting on a pair of running sneakers, but only one of the shoes has laces. The left shoe is green and the right one is red. The man is struggling to put on his right shoe and he lets out his frustrations in a speech bubble in arabic. Please make the background be at the steps leading up to a large museum with multiple white columns.",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "The images get most aspects correctly, and get one ambiguous detail likely opposite of what most humans would do (left shoe is the person's left shoe, not from the images perspective). All got one detail wrong: one shoe was requested to have no laces. So Aspirational.",
+  "images": [
+   "815202445.png",
+   "815202446.png",
+   "815202447.png",
+   "815202448.png"
+  ],
+  "reviewed_at": "2026-12-05T11:51:14",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0375": {
+  "idx": 375,
+  "prompt": "A 1:1 square promotional ad graphic designed for a gourmet artisanal chocolate shop. The visual centers on a rich, glossy dark chocolate square being cleanly broken in half, revealing a smooth caramel center with a few crystals of sea salt scattered on a dark slate background. Overlaid neatly along the upper margin is the text \"DARK SWEET\" in a thick, matte cream sans-serif font.",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "The images are mostly correct, but all miss the detail of \"being broken\". All show the after effect. There is implied imagery of likely someone's fingers breaking the chocolate. They also took the \"slate background\" literally, putting the chocolate on stone slate. Since non got the breaking correctly, aspirational. ",
+  "images": [
+   "1733100507.png",
+   "1733100508.png",
+   "1733100509.png",
+   "1733100510.png"
+  ],
+  "reviewed_at": "2026-12-05T11:54:09"
+ },
+ "0481": {
+  "idx": 481,
+  "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "The generated images are pretty good, but all miss the \"toll free number\" request. Legoland is often spelled wrong in the background as well. ",
+  "images": [
+   "753434735.png",
+   "753434736.png",
+   "753434737.png",
+   "753434738.png"
+  ],
+  "reviewed_at": "2026-12-05T11:56:37",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0615": {
+  "idx": 615,
+  "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "All images missed the \"gold flakes that sparkle in the light\" and misinterpreted the shadow as belonging to the subjects of the cards, not the display cards themselves.",
+  "images": [
+   "601000359.png",
+   "601000360.png",
+   "601000361.png",
+   "601000362.png"
+  ],
+  "reviewed_at": "2026-12-05T11:59:38",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ },
+ "0455": {
+  "idx": 455,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of a glossy emerald green gift box tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Simple request with minimal subjects and modifiers. ",
+  "images": [
+   "258180211.png",
+   "258180212.png",
+   "258180213.png",
+   "258180214.png"
+  ],
+  "reviewed_at": "2026-12-05T12:09:38",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   }
+  }
+ },
+ "0573": {
+  "idx": 573,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image.",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "",
+  "images": [
+   "1068185648.png",
+   "1068185649.png",
+   "1068185650.png",
+   "1068185651.png"
+  ],
+  "reviewed_at": "2026-12-05T12:11:05",
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   }
+  }
+ }
+}

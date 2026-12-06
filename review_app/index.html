@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt difficulty review</title>
+<style>
+  :root { --bg:#f6f5f1; --panel:#fff; --ink:#1d1d1b; --mute:#6b6a64; --line:#dddbd3; --accent:#1f5fbf; --ok:#1c7c4a; --warn:#b3541e; --chip:#eeece5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#18181a; --panel:#222225; --ink:#ecebe6; --mute:#a09f98; --line:#39393d; --accent:#7eaaf2; --ok:#6fcf97; --warn:#f0a36b; --chip:#2e2e32; } }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; display: grid; grid-template-columns: 460px 1fr; }
+  aside { background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; height: 100vh; }
+  header { padding: 10px 14px; border-bottom: 1px solid var(--line); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  select, header button, .nav button, #imgbar button { font: inherit; color: inherit; background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  .seg { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; width: 100%; }
+  .seg button { flex: 1; font: inherit; color: var(--mute); background: var(--chip); border: 0; border-right: 1px solid var(--line); padding: 5px 8px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seg button:last-child { border-right: 0; }
+  .seg button.on { background: var(--accent); color: #fff; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .seg button.on { color: #10131a; } }
+  #count { margin-left: auto; color: var(--mute); font-variant-numeric: tabular-nums; }
+  #bar { height: 3px; background: var(--line); } #bar i { display: block; height: 100%; background: var(--ok); width: 0; }
+  main { padding: 14px; overflow: auto; flex: 1; min-height: 0; }
+  .field { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); display: flex; gap: 8px; align-items: center; }
+  .tag { font-size: 11px; padding: 1px 6px; border-radius: 10px; background: var(--chip); text-transform: none; letter-spacing: 0; }
+  .prompt { font-size: 15px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; margin: 8px 0 14px; padding: 10px 12px; background: var(--bg); border-radius: 8px; max-height: 42vh; overflow: auto; }
+  h2 { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--mute); font-weight: 600; margin: 0 0 6px; }
+  .answers { display: grid; gap: 6px; margin: 0 0 10px; }
+  .answers button { font: inherit; text-align: left; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
+  .answers button:hover { border-color: var(--accent); }
+  .answers button.sel { border-color: var(--ok); box-shadow: inset 0 0 0 1px var(--ok); }
+  .answers button.insuf.sel { border-color: var(--warn); box-shadow: inset 0 0 0 1px var(--warn); }
+  .answers b { display: block; } .answers span.d { color: var(--mute); font-size: 13px; }
+  kbd { font: 11px ui-monospace, Menlo, monospace; background: var(--chip); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; color: var(--mute); }
+  .answers kbd { margin-top: 2px; }
+  textarea { width: 100%; min-height: 54px; font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; resize: vertical; }
+  .nav { padding: 10px 14px; border-top: 1px solid var(--line); display: flex; gap: 8px; align-items: center; }
+  .nav button { white-space: nowrap; }
+  .nav span { margin-left: auto; color: var(--mute); font-size: 12px; text-align: right; }
+  #saved { color: var(--ok); font-size: 12px; min-height: 18px; }
+  section { min-width: 0; height: 100vh; display: flex; flex-direction: column; }
+  #imgbar { padding: 6px 12px; border-bottom: 1px solid var(--line); color: var(--mute); font-size: 12px; display: flex; gap: 10px; align-items: center; background: var(--panel); min-height: 40px; }
+  #imgbar button, #imgbar select { margin-left: auto; color: var(--ink); }
+  #imgbar select + button { margin-left: 0; }
+  #imgs { flex: 1; overflow: auto; padding: 14px; }
+  #imgs h3 { font-size: 12px; letter-spacing: .04em; color: var(--mute); font-weight: 600; margin: 0 0 8px; }
+  #imgs .grp { margin-bottom: 18px; }
+  #imgs .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); justify-items: center; }
+  /* Comparison: one block per model in a scrolling panel; the model name stays pinned while its images scroll past. */
+  #imgs.multi { padding: 0 14px 14px; }
+  #imgs.multi .grp { margin-bottom: 14px; }
+  #imgs.multi h3 { position: sticky; top: 0; z-index: 1; background: var(--bg); margin: 0; padding: 10px 0 6px; font-size: 13px; color: var(--ink); }
+  #imgs.multi .grid { gap: 10px; grid-template-columns: repeat(var(--per, 2), 1fr); }
+  #imgs.multi img { width: 100%; max-height: none; }
+  #imgs.multi .tile { width: 100%; }
+  #zoom { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; z-index: 10; cursor: zoom-out; }
+  #zoom[hidden] { display: none; }
+  #zoom img { max-width: 96vw; max-height: calc(100vh - 60px); border-radius: 6px; }
+  #zoom div { color: #ddd; font-size: 13px; }
+  #zoom.ok img { outline: 3px solid var(--ok); }
+  /* A tile is one image: click it to mark it correct (green frame and tick); the corner button enlarges it. */
+  #imgs .tile { position: relative; display: block; line-height: 0; max-width: 100%; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 8px; outline: 3px solid transparent; outline-offset: 1px; }
+  #imgs .tile:hover { outline-color: var(--line); }
+  #imgs .tile.ok { outline-color: var(--ok); }
+  #imgs .tile.ok::after { content: "✓ Correct"; position: absolute; left: 8px; top: 8px; background: var(--ok); color: #fff; font: 600 12px/1 system-ui, sans-serif; padding: 5px 8px; border-radius: 12px; }
+  #imgs .tile .zm { position: absolute; right: 8px; top: 8px; width: 30px; height: 30px; border-radius: 15px; border: 0; background: rgba(0,0,0,.6); color: #fff; font: 16px/30px system-ui, sans-serif; text-align: center; cursor: zoom-in; opacity: 0; }
+  #imgs .tile:hover .zm, #imgs .tile .zm:focus-visible { opacity: 1; }
+  #imgs h3 b { color: var(--ok); font-weight: 600; }
+  table.tally { width: 100%; border-collapse: collapse; margin: 4px 0 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+  table.tally td { padding: 3px 0; border-bottom: 1px solid var(--line); } table.tally td:last-child { text-align: right; color: var(--mute); }
+  table.tally tr.any td:last-child { color: var(--ok); font-weight: 600; }
+  #tally h2 { margin-top: 14px; }
+  #imgs img { max-width: 100%; max-height: calc(100vh - 80px); border-radius: 6px; border: 1px solid var(--line); background: var(--panel); }
+  #imgs p { color: var(--mute); text-align: center; max-width: 46ch; line-height: 1.45; margin: 30vh auto 0; }
+  #imgs .grp ~ p { margin-top: 0; }
+  #imgs p.err { color: var(--warn); }
+  .variant { font-weight: 600; margin: 6px 0 8px; padding: 6px 8px; border-left: 3px solid var(--mute); }
+  @media (max-width: 900px) { body { grid-template-columns: 1fr; } aside { height: auto; } section { height: 90vh; } }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <div class="seg" id="series" role="group" aria-label="Image series"></div>
+    <select id="fCat" title="Category"></select>
+    <select id="fShow" title="Show">
+      <option value="todo">Unreviewed</option><option value="all">All</option><option value="done">Reviewed</option>
+    </select>
+    <span id="count"></span>
+  </header>
+  <div id="bar"><i></i></div>
+  <main id="main"></main>
+  <div class="nav">
+    <button id="prev"><kbd>k</kbd> Prev</button><button id="next">Next <kbd>j</kbd></button>
+    <span><kbd>1</kbd>–<kbd>3</kbd> category · <kbd>x</kbd> can't tell · <kbd>n</kbd> note · <kbd>s</kbd> switch series · click an image = correct</span>
+  </div>
+</aside>
+<section>
+  <div id="imgbar"><span id="imginfo">No prompt loaded</span><select id="per" title="Images per row in the comparison panel"><option value="1">1 per row</option><option value="2" selected>2 per row</option><option value="4">4 per row</option></select><button id="gen" title="Generate another image for this prompt on the local GPU box (g)"><kbd>g</kbd> Generate image</button></div>
+  <div id="imgs"></div>
+</section>
+<div id="zoom" hidden><img alt=""><div></div></div>
+<script>
+const $ = s => document.querySelector(s), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let CATS = [], SERIES = [], series = "local", ALL = [], view = [], pos = 0, cur = null, generating = new Set(), genError = {};
+try { series = localStorage.getItem("series") || series; } catch (e) {}
+const qs = () => "?series=" + encodeURIComponent(series);
+const catName = id => (CATS.find(c => c.id === id) || {}).name || id;
+
+// Each series is one model's images with its own set of labels. Switching keeps you on the same prompt when it is in the new view.
+async function load(keepKey) {
+  let res = await fetch("/api/queue" + qs());
+  if (!res.ok) { series = "local"; res = await fetch("/api/queue" + qs()); }
+  const d = await res.json(); CATS = d.categories; SERIES = d.series; ALL = d.items;
+  $("#fCat").innerHTML = '<option value="">Any category</option>' + CATS.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("") + '<option value="?">Can\'t tell</option>';
+  $("#series").innerHTML = SERIES.map(s => `<button data-s="${esc(s.id)}" class="${s.id === series ? "on" : ""}" aria-pressed="${s.id === series}" title="Show ${esc(s.label)} images and labels (s)">${esc(s.label)}</button>`).join("");
+  document.querySelectorAll("#series button").forEach(b => b.onclick = () => setSeries(b.dataset.s));
+  if (series === "experiments") for (const i of ALL) {  // experiment notes need no category: save any still held as drafts in this browser
+    const d = draft(i.key); if (d && (!i.review || i.review.notes !== d)) await post({ key: i.key, series, category: i.review ? i.review.category : null, insufficient: !!(i.review && i.review.insufficient), notes: d });
+  }
+  refilter(); const at = keepKey ? view.findIndex(i => i.key === keepKey) : -1; show(Math.max(0, at));
+}
+function setSeries(s) {
+  if (s === series) return;
+  const key = cur && cur.key; series = s; try { localStorage.setItem("series", s); } catch (e) {}
+  load(key);
+}
+// The view is a snapshot taken when the filter changes, so an answered prompt stays in place and Prev returns to it.
+function refilter() {
+  const c = $("#fCat").value, s = $("#fShow").value;
+  const inCat = i => !c || (i.review && (c === "?" ? i.review.insufficient : i.review.category === c));
+  view = ALL.filter(i => inCat(i) && (s === "all" || (s === "todo") === !i.review));
+  counts();
+}
+function counts() {
+  const done = ALL.filter(i => i.review).length, tot = ALL.length;
+  $("#count").textContent = `${done} / ${tot} reviewed`; $("#bar i").style.width = (tot ? 100 * done / tot : 0) + "%";
+}
+async function show(p) {
+  if (!view.length) { $("#main").innerHTML = "<p>Nothing left in this view.</p>"; cur = null; renderImages(); return; }
+  pos = Math.max(0, Math.min(view.length - 1, p));
+  const key = view[pos].key; $("#main").innerHTML = "<p>Loading…</p>";
+  const sr = series, it = await (await fetch("/api/item/" + encodeURIComponent(key) + qs())).json();
+  if (view[pos]?.key !== key || sr !== series) return;
+  cur = it; render(); renderImages();
+}
+function render() {
+  const it = cur, r = it.review;
+  $("#main").innerHTML = `
+    <div class="field">Prompt ${it.idx} <span class="tag">${pos + 1} of ${view.length} in view</span></div>
+    ${it.variant ? `<div class="variant">${esc(it.variant)}</div>` : ""}
+    <div class="prompt">${esc(it.prompt)}</div>
+    <h2>Target category</h2>
+    <div class="answers">
+      ${CATS.map((c, i) => `<button data-v="${esc(c.id)}" class="${r && r.category === c.id ? "sel" : ""}"><kbd>${i + 1}</kbd><span><b>${esc(c.name)}</b><span class="d">${esc(c.description)}</span></span></button>`).join("")}
+      <button data-v="" class="insuf ${r && r.insufficient ? "sel" : ""}"><kbd>x</kbd><span><b>Can't tell</b><span class="d">Not enough to go on to pick a category.</span></span></button>
+    </div>
+    <textarea id="notes" placeholder="Note (optional). Saved with your answer; in Experiments, saved when you click away.">${esc(draft(it.key) ?? (r ? r.notes : ""))}</textarea>
+    <div id="saved">${r ? "Answered " + esc(r.reviewed_at.replace("T", " ")) + ". Pick another category to change it." : ""}</div>
+    <div id="tally"></div>`;
+  document.querySelectorAll(".answers button").forEach(b => b.onclick = () => answer(b.dataset.v));
+  $("#notes").onblur = saveNote; $("#notes").oninput = e => setDraft(it.key, e.target.value);
+  if (!r && draft(it.key)) $("#saved").textContent = series === "experiments" ? "" : "Note kept as a draft. It is saved once you pick a category.";
+}
+function renderImages() {
+  const box = $("#imgs"), it = cur;
+  if (!it) { box.innerHTML = ""; $("#imginfo").textContent = "No prompt loaded"; $("#gen").disabled = true; return; }
+  const busy = generating.has(it.key), n = it.groups.reduce((a, g) => a + g.files.length, 0), local = series === "local", label = (SERIES.find(s => s.id === series) || {}).label || series;
+  $("#gen").hidden = !local; $("#gen").disabled = busy; $("#gen").innerHTML = busy ? "Generating…" : `<kbd>g</kbd> Generate ${n ? "another" : "image"}`;
+  $("#imginfo").textContent = label + " · " + (n ? `${n} image${n > 1 ? "s" : ""}` + (local ? "" : ` from ${it.groups.length} model${it.groups.length > 1 ? "s" : ""}`) : "no image yet") + (busy ? " · generating…" : "");
+  const src = f => `/images/${encodeURIComponent(it.key)}/${f.split("/").map(encodeURIComponent).join("/")}`;
+  box.className = local ? "" : "multi"; box.style.setProperty("--per", $("#per").value); $("#per").hidden = local; ZOOM = it.groups.flatMap(g => g.files.map(f => ({ src: src(f), label: g.label, file: f })));
+  const ok = new Set(it.correct), nok = g => g.files.filter(f => ok.has(f)).length, y = box.scrollTop;
+  box.innerHTML = it.groups.map(g => `<div class="grp">${local ? "" : `<h3>${esc(g.label)} · <b>${nok(g)}</b> of ${g.files.length} correct</h3>`}<div class="grid">` + g.files.map(f => `<div class="tile ${ok.has(f) ? "ok" : ""}" data-f="${esc(f)}" role="button" tabindex="0" aria-pressed="${ok.has(f)}" title="Click to mark ${ok.has(f) ? "not correct" : "correct"}"><img src="${src(f)}" alt="${esc(g.label)} image for prompt ${it.idx}"><button class="zm" title="Enlarge" aria-label="Enlarge">⤢</button></div>`).join("") + "</div></div>").join("")
+    + (genError[it.key] ? `<p class="err">${esc(genError[it.key])}</p>` : "")
+    + (!n && !genError[it.key] ? `<p>${busy ? "Generating an image for this prompt…" : (local ? "No image has been generated for this prompt yet. Press <kbd>g</kbd> to generate one." : "No hosted model has images for this prompt yet.")}</p>` : "");
+  box.scrollTop = y;
+  const tot = it.groups.reduce((a, g) => a + nok(g), 0);
+  $("#imginfo").textContent += n ? ` · ${tot} marked correct` : "";
+  const t = $("#tally"); if (t) t.innerHTML = n ? `<h2>Correct by model</h2><table class="tally">` + it.groups.map(g => `<tr class="${nok(g) ? "any" : ""}"><td>${esc(g.label)}</td><td>${nok(g)} / ${g.files.length}</td></tr>`).join("") + `</table>` : "";
+}
+// Clicking an image toggles whether it is marked correct; the mark is saved at once and shared by both series.
+async function toggleCorrect(file) {
+  if (!cur) return;
+  const key = cur.key, want = !cur.correct.includes(file);
+  const res = await fetch("/api/correct", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key, file, correct: want }) });
+  if (!res.ok) { $("#saved").textContent = "Could not save the mark: " + res.status; return; }
+  const d = await res.json(); if (!cur || cur.key !== key) return;
+  cur.correct = d.correct; renderImages(); if (zi >= 0) zoom(zi);
+}
+async function generate() {
+  if (!cur || series !== "local" || generating.has(cur.key)) return;
+  const key = cur.key; generating.add(key); delete genError[key]; renderImages();
+  try {
+    const res = await fetch("/api/generate/" + encodeURIComponent(key), { method: "POST" }), d = await res.json();
+    if (!res.ok) throw new Error(d.detail || res.status);
+    if (cur && cur.key === key && series === "local") cur.groups = d.groups;
+  } catch (e) { genError[key] = "Generation failed: " + e.message; }
+  generating.delete(key); if (cur && cur.key === key) renderImages();
+}
+async function answer(v) {
+  if (!cur) return;
+  const key = cur.key, body = { key, series, category: v || null, insufficient: !v, notes: $("#notes").value };
+  const rv = await post(body); if (!rv) return;
+  counts();
+  if (pos + 1 < view.length) show(pos + 1); else { cur.review = rv; render(); $("#saved").textContent = "Saved. That was the last prompt in this view."; }
+}
+// A note typed before an answer exists is kept in this browser until the answer is saved.
+const dk = key => "note:" + (series === "local" ? "" : series + ":") + key;
+function draft(key) { try { return localStorage.getItem(dk(key)); } catch (e) { return null; } }
+function setDraft(key, v) { try { v === null ? localStorage.removeItem(dk(key)) : localStorage.setItem(dk(key), v); } catch (e) {} }
+async function post(body) {
+  const res = await fetch("/api/review", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  if (!res.ok) { $("#saved").textContent = "Save failed: " + res.status; return null; }
+  const rv = await res.json(); ALL.find(i => i.key === body.key).review = rv; setDraft(body.key, null); return rv;
+}
+// A note edited on a prompt that already has an answer is saved when the note box loses focus.
+async function saveNote() {
+  const exp = series === "experiments", r = cur && (cur.review || (exp ? { category: null, insufficient: false, notes: "" } : null)), t = $("#notes"); if (!r || !t || t.value === r.notes) return;
+  const key = cur.key, rv = await post({ key, series, category: r.category, insufficient: r.insufficient, notes: t.value });
+  if (rv && cur.key === key) { cur.review = rv; $("#saved").textContent = "Note saved " + rv.reviewed_at.replace("T", " "); }
+}
+// Enlarged view for the comparison panel: click an image, arrows move through all of the prompt's images, Esc closes.
+let ZOOM = [], zi = -1;
+function zoom(i) {
+  zi = i; const z = $("#zoom");
+  if (i < 0 || !ZOOM[i]) { zi = -1; z.hidden = true; return; }
+  const ok = cur && cur.correct.includes(ZOOM[i].file); z.classList.toggle("ok", !!ok);
+  z.querySelector("img").src = ZOOM[i].src; z.querySelector("div").textContent = `${ZOOM[i].label} · ${i + 1} of ${ZOOM.length} · ${ok ? "✓ marked correct" : "not marked"} · c to toggle, ← → to move, Esc to close`; z.hidden = false;
+}
+$("#zoom").onclick = () => zoom(-1);
+try { $("#per").value = localStorage.getItem("per") || "2"; } catch (e) {}
+$("#per").onchange = e => { try { localStorage.setItem("per", e.target.value); } catch (x) {} $("#imgs").style.setProperty("--per", e.target.value); e.target.blur(); };
+$("#imgs").addEventListener("click", e => {
+  const t = e.target.closest(".tile"); if (!t) return;
+  if (e.target.closest(".zm")) zoom(ZOOM.findIndex(z => z.file === t.dataset.f)); else toggleCorrect(t.dataset.f);
+});
+function step(d) { zoom(-1); show(pos + d); }
+$("#prev").onclick = () => step(-1); $("#next").onclick = () => step(1); $("#gen").onclick = generate;
+$("#fCat").onchange = () => { if ($("#fCat").value && $("#fShow").value === "todo") $("#fShow").value = "done"; refilter(); show(0); };
+$("#fShow").onchange = () => { if ($("#fShow").value === "todo") $("#fCat").value = ""; refilter(); show(0); };
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") { if (e.key === "Escape") e.target.blur(); return; }
+  if (e.target.tagName === "SELECT" || e.metaKey || e.ctrlKey || e.altKey || !cur) return;
+  const k = e.key.toLowerCase();
+  if (zi >= 0 && k === "c") { toggleCorrect(ZOOM[zi].file); return; }
+  if (e.target.classList && e.target.classList.contains("tile") && (k === "enter" || k === " ")) { e.preventDefault(); toggleCorrect(e.target.dataset.f); return; }
+  if (zi >= 0 && (k === "escape" || k === "arrowright" || k === "arrowleft")) { zoom(k === "escape" ? -1 : (zi + (k === "arrowright" ? 1 : ZOOM.length - 1)) % ZOOM.length); return; }
+  if (k >= "1" && k <= "9" && CATS[+k - 1]) answer(CATS[+k - 1].id);
+  else if (k === "x") answer("");
+  else if (k === "j" || k === "arrowright") step(1);
+  else if (k === "k" || k === "arrowleft") step(-1);
+  else if (k === "g") generate();
+  else if (k === "s" && SERIES.length > 1) setSeries(SERIES[(SERIES.findIndex(s => s.id === series) + 1) % SERIES.length].id);
+  else if (k === "n") { e.preventDefault(); $("#notes").focus(); }
+});
+load();
+</script>
+</body>
+</html>

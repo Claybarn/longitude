@@ -1,0 +1,11 @@
+.env
+.DS_Store
+__pycache__/
+data/images/
+data/reviews.tmp
+.venv/
+openai_key
+typesafe
+data/review_app.log
+anthropic_key
+data/*.log

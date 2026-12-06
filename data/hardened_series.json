@@ -1,0 +1,612 @@
+{
+ "note": "Frozen copy of the data/hardened.json rewrites that images were generated for (seed 0, labelled Standard pool). Round 2 (keys ending u2/b2/s2): revised unravel, body-side and unnamed-sides instructions, from data/hardened_r2_*.json. Round 3 (keys ending u3/s3): second revision of the unravel and unnamed-sides instructions, from data/hardened_r3_*.json.",
+ "items": [
+  {
+   "key": "h0125",
+   "base": "0125",
+   "mode": "cordage",
+   "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. The woman in the center wears a blush satin corset top laced up the back with a thin champagne silk ribbon in a crisscross pattern, the ribbon passing through six pairs of eyelets, crossing over itself between each pair, and finishing at the waist in a loose bow with long tails trailing down over the satin skirt. dark brown background to contrast the outfits. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+   "change": "I added a blush satin corset on the central woman, laced up the back with a champagne silk ribbon that criss-crosses through six pairs of eyelets and ends in a loose bow at the waist.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0321",
+   "base": "0321",
+   "mode": "obscure_knowledge",
+   "prompt": "Make a YouTube thumbnail for a business titled \"Heirloom Jewelry.\" The image should include a velvet necklace stand with a twisted pearl necklace draped on it, fastened with a fishhook clasp. The display should be sitting on a doily. The background should be blue mountains and the mid-day sky with puffy white clouds. The title of the business should be included on the thumbnail.",
+   "change": "I added a fishhook clasp on the pearl necklace, a specialized antique jewelry closure that isn't explained in the text.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0771",
+   "base": "0771",
+   "mode": "cordage",
+   "prompt": "Create a flowchart for the general pathway to becoming a doctor. Starting with 4 years of High school which points an arrow to 4 years of undergrad, add a supplemental arrow reading \"Suggested majors, Biology, Chemistry, Biomedical Science, Public Health\". Then to 4 years of medical school, then to 3-4 years of residency. After this have a branching pathway, one leading to general practitioner and the other leading to 2-3 years of fellowship., then to specialist. The text should be seem to be written in marker, and the marker cap is seen discarded at the top right corner. The marker's barrel is tied to a length of red string with a clove hitch, two wraps crossing over each other around the barrel with the short end tucked under the second wrap, and the long end of the string trails down along the right edge of the page before looping loosely around the marker cap.",
+   "change": "I added a red string tied around the marker barrel with a clove hitch, with its long end running down the page's right edge and looping around the discarded cap.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0564",
+   "base": "0564",
+   "mode": "unknown_term",
+   "prompt": "A historic estate museum displaying the owner’s 1920s wedding guest outfit, including her satin heels, handbag, jacket, and Art Deco jewelry, in a glass display case set against a painted wooden tokonoma.",
+   "change": "I added a painted wooden tokonoma as the backdrop behind the glass display case, using the Japanese word without explaining it.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0550",
+   "base": "0550",
+   "mode": "unnamed_sides",
+   "prompt": "Show a photo close-up of chicken lo-mein. The noodles should be in an oversized, matte black bowl and chopsticks should be halfway immersed into the noodles. The bowl is featured on a glossy white background, with a small white porcelain dish of chili oil and a folded red cloth napkin resting on opposite sides of the bowl. The lo-mein should include thick yellow egg noodles, bean sprouts, green onions, shaved carrots, and bite-sized pieces of dark meat chicken. Everything is coated in a light brown soy sauce.",
+   "change": "I added a small white porcelain dish of chili oil and a folded red cloth napkin, placed on opposite sides of the bowl without saying which side each is on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0271",
+   "base": "0271",
+   "mode": "body_side",
+   "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel with a bulky mechanical glove on their right hand, and another reading. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+   "change": "I added a bulky mechanical glove on the right hand of the crew member fixing the panel.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0093",
+   "base": "0093",
+   "mode": "unknown_term",
+   "prompt": "illustrate a comic book panel with a white toy poodle as a superhero. She has a diamond-studded collar, bubble gum pink cape, chic sunglasses and is standing proudly on the sidewalk in front of an upscale boutique with a striped awning, a little wrought-iron mirador jutting out above the entrance, and rotating door. The callout from the poodle reads: \"Poodle POWER!\" The panel should be child friendly and cartoonish.",
+   "change": "I added a wrought-iron mirador jutting out above the boutique entrance, leaving the Spanish word untranslated.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0391",
+   "base": "0391",
+   "mode": "obscure_knowledge",
+   "prompt": "Create a bold vertical ad that is offering “spring/summer enrollment” to “earn an architectural degree at our esteemed university” accredited by the (NAAB) with the main slogan “Design Our Future”. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen, with the finished tower in the last phase shaped like a Shukhov hyperboloid lattice. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+   "change": "I added that the finished tower in the last construction phase on the screen should be shaped like a Shukhov hyperboloid lattice, which requires obscure architectural knowledge to depict correctly.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0478",
+   "base": "0478",
+   "mode": "obscure_knowledge",
+   "prompt": "A square 1:1 open-ended brand campaign visual for a luxury minimalist watch brand. The frame features a close-up macro view of a sleek, silver stainless steel watch with a dial finished in clous de Paris guilloché, resting on a block of raw dark marble with clean geometric angles under precise studio lighting. Overlaid across the upper quadrant in a crisp, sharp white sans-serif typeface is the main title \"PURE TIME\", with a secondary subtitle line below it that reads \"METICULOUSLY CRAFTED CHRONOGRAPHS\".",
+   "change": "I added a clous de Paris guilloché dial finish to the watch, a specialized horological term for a hobnail-pattern engraving that the prompt leaves unexplained.",
+   "jev_predicted": "aspirational",
+   "jev_fired": false
+  },
+  {
+   "key": "h0659",
+   "base": "0659",
+   "mode": "unknown_term",
+   "prompt": "Realistic e-commerce checkout screen for a skincare website.  Show a checkout flow with steps: Shipping, Payment, Review, and Confirmation. Add shipping address fields, delivery method options, payment method section, and an order summary. The order summary includes cleanser, moisturizer, and sunscreen. Add subtotal, discount, shipping, tax, and final total. Place a small furoshiki in soft sage green beside the order summary as a gift-wrap option thumbnail. Use a beauty retail website style. Set the checkout for a clean-beauty skincare brand that sells dermatologist-tested products for sensitive skin. Use realistic product names and prices: Gentle Gel Cleanser $18, Barrier Repair Moisturizer $32, and SPF 50 Mineral Sunscreen $24.",
+   "change": "I added a small sage-green furoshiki shown as a gift-wrap option thumbnail beside the order summary.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0512",
+   "base": "0512",
+   "mode": "cordage",
+   "prompt": "make a professional shot of \"Luminara Sunveil Self-Tanning Serum\" on a glossy white pedestal, against a white background. It's tall, elegant with frosted glass, golden shimmer, is gently curved in an hourglass shape with a rose gold cap. A thin champagne silk cord is wrapped around the narrow waist of the hourglass three times in neat parallel turns, then the two ends cross over each other at the front, loop up around the neck just below the cap, and come back down to be tied in a small flat reef knot at the back of the waist, with the short tails hanging down about an inch. On the front is a minimalist rose gold feminine silhouette, arms raised reaching for the sun. The suns rays behind her create a halo effect. Below that,\"Luminara Sunveil Self-Tanning Serum\" is written in rose gold with Frutilla font. A matching outer carton is positioned slightly behind the bottle to the left, and a droplet of gold serum should drip down the front of the carton. The shot should be taken from a low three-quarter angle, approximately 20 degrees from eye level, positioned slightly from the right, while the label remains centered. Use soft studio lighting, highlighting the frosted texture, allowing a light shadow to cast behind, giving the shot more depth.",
+   "change": "I added a champagne silk cord that wraps three times around the bottle's waist, crosses at the front, loops up around the neck below the cap, and ties in a reef knot at the back with short hanging tails.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0573",
+   "base": "0573",
+   "mode": "unravel",
+   "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Along the bottom edge, display twelve pairs of the sandals lined up like a luxury collection in a neat grid of three rows and four columns. Each row has its own strap color: the top row has brown leather straps, the middle row has black leather straps, and the bottom row has white leather straps. Each column has its own number of buckled straps: the first column has one strap, the second column has two straps, the third column has three straps, and the fourth column has four straps, so every strap color appears with every strap count exactly once.",
+   "change": "I added a grid of twelve sandal pairs along the bottom edge, with strap color varying by row (brown, black, white) and the number of buckled straps varying by column (one to four).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0756",
+   "base": "0756",
+   "mode": "unknown_term",
+   "prompt": "Generate a playfully illustrated infographic explaining \"How To Wash Your Hands\" to a preschool class. Include the following steps: 1. Wet hands 2. Apply soap 3. Rub all parts 4. Rinse 5. Dry. Include vibrant colors and soap bubbles throughout the image. Add an animated sponge next to step 3 reminding kids to scrub for 20 seconds, including palms, backs of hands, between fingers, and thumbs. Next to step 4, show water pouring from a little ceramic aftabeh tilted over the child's hands.",
+   "change": "I added a ceramic aftabeh (Persian word, left unexplained) pouring water over the child's hands next to step 4.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0600",
+   "base": "0600",
+   "mode": "unravel",
+   "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering. Directly beneath the \"CONNECTED DEVICES\" label sits a tidy grid of twelve small line-art device icons arranged in three rows of four. Each of the four columns shows one device type, running left to right as a smartphone, a tablet, a laptop, and a smartwatch, so every device type appears exactly three times down its column. Each of the three rows uses one status color for all four of its icons: the top row is glowing green for online, the middle row is soft amber for syncing, and the bottom row is muted gray for offline, so every color appears on exactly four icons.",
+   "change": "I added a 3-by-4 grid of twelve connected-device icons under \"CONNECTED DEVICES\", varying by device type across columns and by status color across rows.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0110",
+   "base": "0110",
+   "mode": "unravel",
+   "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, lined up in a messy row along the street. They come in three colors, four red, four white and four blue, and each color group shows four stages of damage: one truck still untouched, one with a dented hood, one flattened halfway with its windows shattered, and one squashed completely flat like a pancake under the kiwis toes.",
+   "change": "I replaced the vague \"multiple ford f150s\" with twelve trucks that vary systematically by color (red, white, blue) and by four stages of crush damage.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0585",
+   "base": "0585",
+   "mode": "unnamed_sides",
+   "prompt": "Make a skin care bundle that includes a shower gel, a lotion, facial moisturizer, hand cream, and lip balm. They should be in a matte pink packaging with white vertical narrow lettering labeling each item. The brand \"Kylie Skin\" is printed horizontally. The items should all be standing upright on a white glossy surface and each have a reflection in front of them. A small sprig of eucalyptus and a folded white hand towel rest on that surface on opposite sides of the lineup, framing the products. The soft studio lighting casts a glow to the back right of each item. Underneath the products and through the reflections should be the words \"holiday bundle now available\" using a black, simple narrow font.",
+   "change": "I added a eucalyptus sprig and a folded white hand towel placed on opposite sides of the product lineup, without saying which side each one is on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0129",
+   "base": "0129",
+   "mode": "obscure_knowledge",
+   "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it, and faintly behind it the mottled pattern of the cosmic microwave background as mapped by the Planck satellite. Create silhouettes of children at the bottom of the page looking up at the universe. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+   "change": "I added a faint background showing the mottled cosmic microwave background pattern as mapped by the Planck satellite.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0645",
+   "base": "0645",
+   "mode": "body_side",
+   "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. In the top right corner sits a small circular profile avatar showing a smiling woman wearing a silver hoop earring in her left ear. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+   "change": "Because the original described no living subject, I added a small circular profile avatar in the top right corner showing a smiling woman with a silver hoop earring in her left ear.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0279",
+   "base": "0279",
+   "mode": "unnamed_sides",
+   "prompt": "Give me Mexican Day of the Dead style emoji-like stickers appropriate to give to young children. Include skeletons, priests, nuns, and festive looking foods, plus a smiling sugar skull and a bright marigold flower placed on opposite sides of the image.",
+   "change": "I added a smiling sugar skull and a bright marigold flower, placed on opposite sides of the image without saying which goes where.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0513",
+   "base": "0513",
+   "mode": "obscure_knowledge",
+   "prompt": "Generate an image of a toothbrush as a product hero portrait picture. It is in the center standing up and it is in purple translucent color. The bristles are white and trimmed in a Miswak-style tufting pattern, and has a visible spark at the top left side. The picture is taken from the front and the brush is facing to its left. There is a shadow of the brush caused by the light at the top right corner of the screen. So the shadow is seen on the bottom left and it is a long shadow. The background is a black screen which has the text written on the left side of the picture saying: Only 5$ all in bold letters and is written by a chalk on the black screen behind it so it looks a bit blurred as the focus is on the brush. Add some smoke effect from the top left corner and bottom right corner merging with the brush.",
+   "change": "I added that the white bristles are trimmed in a \"Miswak-style tufting pattern\", an unexplained reference to the traditional chewing stick that requires specialized knowledge to render accurately.",
+   "jev_predicted": "aspirational",
+   "jev_fired": false
+  },
+  {
+   "key": "h0411",
+   "base": "0411",
+   "mode": "unravel",
+   "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, display a lineup of twelve versions of the shoe arranged in a neat grid of three rows and four columns. Each row shows a different colorway: the top row is electric blue, the middle row is blazing red, and the bottom row is metallic gold. Each column shows a different cut of the shoe: the first column is a low-top sprint spike, the second is a mid-top, the third is a high-top, and the fourth is a sleek sock-style racer. That way every colorway appears in all four cuts, and every cut appears in all three colorways, each still with the super spikes and lightning bolt logo. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+   "change": "I added a bottom grid of twelve shoes in three colorway rows (electric blue, blazing red, metallic gold) by four cut columns (low-top, mid-top, high-top, sock-style).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0855",
+   "base": "0855",
+   "mode": "unknown_term",
+   "prompt": "Make a line graph showing the number of visitors to Dry Tortugas National Park in 2022. Y-Axis is # of Visitors, 0-1000 in increments of 50. X-Axis is the 12 months: J: 248, F: 176, M: 321, A: 412, M: 398, J: 457, J: 798, A: 683, S: 321, O: 402, N: 247, D: 189. The line is marine blue, with a nautilus icon representing each point. The background of the chart itself is a 70% translucent aerial photograph of Fort Jefferson, with a small moai standing on the sand just outside the fort's walls. The footer is matching marine blue with the Visit Florida logo in the bottom left and National Park Service logo in the bottom right.",
+   "change": "I added a small moai standing on the sand outside Fort Jefferson's walls in the background aerial photograph.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0332",
+   "base": "0332",
+   "mode": "obscure_knowledge",
+   "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine from a bottle with a Château Pétrus label, a group of three women eating dinner out, a group of four women playing golf on the island green of the 17th hole at TPC Sawgrass.",
+   "change": "I added two details that need specialist knowledge to draw correctly: the wine bottle has a Château Pétrus label, and the golf scene is set on the island green of the 17th hole at TPC Sawgrass.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0427",
+   "base": "0427",
+   "mode": "cordage",
+   "prompt": "Grand Opening of the Lalibela African Hair Salon. Across the top of the flyer, a gold satin ribbon is strung like a banner and tied at the center in a decorative Chinese button knot, its two tails dropping down on either side of the salon name, crossing once in an X below the title, and then each tail wrapping three times around a wooden hair pick before trailing off to the corners. We specialize in Crochet braids, Double Twists, Senegalese Twists, Cornrows, Micro Locs, Boho Locs, Long Locs, Box Braids, Fulani Braids, Boho Braids, Cassie Braids, Knotless Braids, Braided Strands. We are very reasonably priced. Special 50% off sale to the first 50 customers on Saturday, June 1st. We open at 10 AM. Hours: Monday - Friday, 10 AM - 8 PM, Saturday, 10 AM - 6 PM. Sunday, closed. Free food. Free wifi. Flat screen TV. www.lalibelasalonny.com. 10 Frederick Douglas Blvd., Harlem, NY. 212-Har-lem1.",
+   "change": "Added a gold satin ribbon banner across the top tied in a Chinese button knot, with its tails crossing below the title and wrapping around wooden hair picks before trailing to the corners.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0481",
+   "base": "0481",
+   "mode": "body_side",
+   "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland, with the dad wearing a bright yellow Lego wristband on his left wrist. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+   "change": "I added a bright yellow Lego wristband on the dad's left wrist.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0504",
+   "base": "0504",
+   "mode": "unknown_term",
+   "prompt": "Create a close-up shot of a beautiful perfume bottle. It should be a diamond cut, clear, glass bottle with pink liquid. The bottle has a tiny silver plaque with \"Prismatic\" inscribed on it in cursive. Around the neck of the bottle is a delicate silver tsuba. The bottle should be on a white glossy background with minimal shadow. The lighting should hit the bottle and create a reflection of the bottle as well as prism reflections.",
+   "change": "I added a delicate silver tsuba (the Japanese word for a sword guard, left untranslated) fitted around the bottle's neck.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0326",
+   "base": "0326",
+   "mode": "cordage",
+   "prompt": "A high-contrast YouTube thumbnail graphic for a dramatic mystery podcast. The left side features a prominent, sharp close-up of an elegant glass hourglass, with deep dark purple and electric pink neon lighting catching the edges of the glass as sand rapidly slips down. A length of frayed black cord binds the hourglass: it wraps three times in tight parallel turns around the narrow waist of the glass, then each end climbs diagonally up and down to the opposite wooden posts, crossing over the front of the bulbs in an X, looping once around each post before meeting again at the waist where they are finished in a snug square knot with two short dangling tails catching the pink light. The right side features a bold, clean, three-word text overlay in a thick, distressed white sans-serif font reading \"TIME IS RUNNING\". The text must have a subtle dark shadow behind it to pop crisply against a dark, moody background grid pattern.",
+   "change": "I added a frayed black cord wrapped around the hourglass's waist, crossing diagonally over the bulbs in an X, looped around the posts, and tied off in a square knot at the center.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0099",
+   "base": "0099",
+   "mode": "unnamed_sides",
+   "prompt": "Please show me a single comic panel of a white and gold colored man putting on a pair of running sneakers, but only one of the shoes has laces. The left shoe is green and the right one is red. The man is struggling to put on his right shoe and he lets out his frustrations in a speech bubble in arabic. Please make the background be at the steps leading up to a large museum with multiple white columns. Include a blue water bottle and a folded newspaper resting on the steps, placed on opposite sides of the panel from each other.",
+   "change": "I added a blue water bottle and a folded newspaper on the museum steps, placed on opposite sides of the panel without saying which side each is on.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0455",
+   "base": "0455",
+   "mode": "unravel",
+   "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy gift boxes, each tied with a perfect cream-colored silk bow, arranged in a neat grid of three rows and four columns on a pale gray surface with soft background string light bokeh. Each row holds a different size: the top row has four small boxes, the middle row four medium boxes, and the bottom row four large boxes. Each column holds a different color: from left to right, the first column is emerald green, the second deep crimson red, the third midnight blue, and the fourth burnished gold, so every size appears in every color. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+   "change": "I replaced the single emerald gift box with a three-by-four grid of twelve bow-tied boxes, with size changing by row (small, medium, large) and color changing by column (emerald, crimson, midnight blue, gold).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0770",
+   "base": "0770",
+   "mode": "body_side",
+   "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861 with a Union soldier wearing a bandage wrapped around his left arm. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+   "change": "I added a Union soldier with a bandage wrapped around his left arm to the civil war entry.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h1011",
+   "base": "1011",
+   "mode": "unknown_term",
+   "prompt": "design a logo lockup for brand name PYRAMID. The letters are all caps in Papyrus font - evenly tightly spaced and olive green. The A in pyramid has been replaced by a triangle, burnished gold in color with a lighter gold capped tip approximately 1/8 of the pyramid, the tip shaped like a small pyramidion. The Y has been replaced by a burnished gold ankh. Both the pyramid and ankh are the same height as the other letters, aligned to baseline, and function as the A and Y visually. All letters have a thin black outline with an inner shadow on the right side.",
+   "change": "I described the lighter gold capped tip of the triangle as shaped like a small pyramidion, leaving the word unexplained.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0615",
+   "base": "0615",
+   "mode": "body_side",
+   "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees, the attacking wrestler wearing a black knee pad on his left knee. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+   "change": "I added that the attacking wrestler in the Front Head lock image wears a black knee pad on his left knee.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0332s2",
+   "base": "0332",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine, a group of three women eating dinner out, a group of four women playing golf. A crescent moon and a vintage alarm clock should frame the banner, placed on opposite sides of it.",
+   "change": "I added a crescent moon and a vintage alarm clock, placed on opposite sides of the banner without saying which side each one goes on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0615b2",
+   "base": "0615",
+   "mode": "body_side",
+   "round": 2,
+   "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+   "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. In the Front Head lock image, the wrestler being held is shown in profile with both hands planted on the mat so that both of his wrists are visible, and he wears a red sweatband on his left wrist, the one farther from the viewer. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+   "change": "I added a red sweatband on the far-side left wrist of the wrestler being held in the Front Head lock image, posing him in profile with both hands planted on the mat so both wrists are visible.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0271s2",
+   "base": "0271",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. A floating holographic star map and a dented metal toolbox should sit on opposite sides of the cockpit, one on each side of the image. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+   "change": "I added a floating holographic star map and a dented metal toolbox on opposite sides of the image, without saying which side each one goes on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0391s2",
+   "base": "0391",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a bold vertical ad that is offering “spring/summer enrollment” to “earn an architectural degree at our esteemed university” accredited by the (NAAB) with the main slogan “Design Our Future”. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen. Flank the screen with a small potted bonsai tree and a scale model of a sleek glass skyscraper, one on each side of the image. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+   "change": "I added a potted bonsai tree and a scale model of a glass skyscraper placed on opposite sides of the image, without saying which goes on which side.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0645b2",
+   "base": "0645",
+   "mode": "body_side",
+   "round": 2,
+   "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+   "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. In the top-right corner of the header sits a small circular profile avatar photo of a smiling woman shown from the waist up, turned in a three-quarter view so that her left side angles away from the viewer, with both hands resting on a desk in front of her and a slim silver watch on her far left wrist. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+   "change": "Because the original had no living subject, I added a profile avatar of a woman in a three-quarter pose with both hands visible on a desk, wearing a silver watch on her left wrist, the one farther from the viewer.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0455u2",
+   "base": "0455",
+   "mode": "unravel",
+   "round": 2,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+   "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three sizes, small, medium and large, and in four colors, emerald green, deep burgundy, midnight navy and burnished gold, with every size appearing in every color exactly once. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+   "change": "I replaced the single emerald green gift box with twelve gift boxes that vary across three sizes (small, medium, large) and four colors (emerald green, deep burgundy, midnight navy, burnished gold), with each size-color combination appearing once.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0770b2",
+   "base": "0770",
+   "mode": "body_side",
+   "round": 2,
+   "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+   "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861, illustrated with a Union soldier standing beside the entry, turned three-quarters with his right shoulder toward the viewer and both arms visible as he holds his rifle across his chest, a red bandage tied around his left forearm. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+   "change": "I added a Union soldier beside the civil war entry, turned three-quarters with his right shoulder toward the viewer so both arms show, and a red bandage tied around his farther left forearm.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0110s2",
+   "base": "0110",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet. On opposite sides of the panel there's a toppled palm tree on one edge and a overturned food truck on the other, framing all the chaos.",
+   "change": "I added a toppled palm tree and an overturned food truck placed on opposite sides of the panel without saying which side each is on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0600u2",
+   "base": "0600",
+   "mode": "unravel",
+   "round": 2,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+   "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering. Accompanying the \"SECURITY KEYS\" label are twelve small flat key icons, every possible pairing appearing exactly once, drawn in one of three colors, vibrant blue, charcoal, or emerald green, and topped with one of four bow shapes, round, square, triangular, or hexagonal.",
+   "change": "Added twelve key icons near the \"SECURITY KEYS\" label that vary by three colors and four bow shapes, with each combination appearing once.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0481b2",
+   "base": "0481",
+   "mode": "body_side",
+   "round": 2,
+   "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+   "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. The dad, walking at the right end of the line and facing the viewer, holds his son's hand with his right hand while his left arm swings freely at his side, and he wears a bright yellow wristband on his right wrist, the one clasped in his son's hand. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+   "change": "I added the dad facing the viewer with both wrists visible, wearing a bright yellow wristband on his right wrist, the one tucked into his son's grip rather than his free-swinging left wrist.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0129s2",
+   "base": "0129",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it. A small cartoon rocket ship and a ringed planet should float on opposite sides of the cover, framing the swirling universe between them. Create silhouettes of children at the bottom of the page looking up at the universe. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+   "change": "I added a small cartoon rocket ship and a ringed planet placed on opposite sides of the cover, without saying which side each one goes on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0125s2",
+   "base": "0125",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. dark brown background to contrast the outfits. On opposite sides of the group, place a tall vase of blush peonies and a stack of cream hardcover books, one on each side. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+   "change": "I added a vase of blush peonies and a stack of cream hardcover books on opposite sides of the group, without saying which side each goes on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0271b2",
+   "base": "0271",
+   "mode": "body_side",
+   "round": 2,
+   "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+   "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. The one fixing the panel is turned in three-quarter view toward the viewer, reaching up into the open panel with their right hand while their left hand holds a wrench low at their side, and a glowing red diagnostic band is strapped around their left wrist, the one farther from the viewer. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+   "change": "I added a three-quarter-view pose for the panel-fixer, with both hands visible, and put a glowing red diagnostic band on their left wrist, the one farther from the viewer.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0411u2",
+   "base": "0411",
+   "mode": "unravel",
+   "round": 2,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+   "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show twelve more of these shoes as the available lineup, each one coming in one of four colorways (electric blue, blazing red, neon yellow, or jet black) and one of three heights (low-top, mid-top, or high-top), so that every colorway appears in every height exactly once. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+   "change": "I added a lineup of twelve more shoes along the bottom of the poster, covering every pairing of four colorways and three heights exactly once.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0411s2",
+   "base": "0411",
+   "mode": "unnamed_sides",
+   "round": 2,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Keep the description as natural and fluent as possible.",
+   "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. A digital race clock should stand on one side of the image, with a photographer crouched holding a camera on the opposite side. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+   "change": "I added a digital race clock and a crouching photographer placed on opposite sides of the image, without saying which side each one is on.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0110u2",
+   "base": "0110",
+   "mode": "unravel",
+   "round": 2,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+   "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, the trucks coming in four paint colors, red, white, blue and silver, and in three states of damage, barely dented, half flattened and completely crushed, so that every color shows up at every level of wreckage.",
+   "change": "I changed the 'multiple ford f150s' to twelve trucks that vary by four paint colors (red, white, blue, silver) and three damage states (barely dented, half flattened, completely crushed).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0573u2",
+   "base": "0573",
+   "mode": "unravel",
+   "round": 2,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, and do not list the combinations.",
+   "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Scattered across the glossy floor around her are twelve more pairs of the sandals, every pair different from the others: their leather straps come in four colors, classic brown, jet black, blush pink and metallic gold, and their buckles come in three finishes, polished silver, antique brass and matte black, so that each strap color appears with each buckle finish exactly once.",
+   "change": "Added twelve extra pairs of Birkenstocks on the floor that vary by four strap colors and three buckle finishes, each combination appearing once.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0391s3",
+   "base": "0391",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a bold vertical ad that is offering “spring/summer enrollment” to “earn an architectural degree at our esteemed university” accredited by the (NAAB) with the main slogan “Design Our Future”. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen. Behind the person, a tall glass drafting table holds a glowing scale model of a spiraling skyscraper, and to the left of the table a potted fern with long trailing leaves catches the light from the screen. In front of the screen, a low chrome bench is scattered with loose sketch paper and a coffee mug printed with a tiny blueprint pattern. Flanking the scene, a small hovering construction drone with blinking orange lights and a sleek robotic crane arm holding a steel beam sit on opposite sides of the image, framing the screen between them. To the right of the bench, a stack of thick hardcover architecture books leans against a model of a classical stone column. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+   "change": "Added a hovering construction drone and a robotic crane arm on opposite sides of the image, plus a drafting table with a skyscraper model behind the person, a fern to its left, a chrome bench with sketches and a mug in front of the screen, and a stack of books beside a column model to the right of the bench.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0411s3",
+   "base": "0411",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Just behind him, the other seven sprinters strain in their lanes, their faces twisted with effort, with the closest rival in a red singlet a full stride back on his left. A bright white finish line tape stretches across the track in front of him, held by two officials in navy blazers. Behind the far lanes, a packed grandstand rises with fans waving American flags and holding up phones, and a giant digital scoreboard glowing with a ticking race clock stands to the right of the grandstand. In front of the inside lane, a photographer crouches low with a long-lens camera aimed at the leader. A golden trophy and an oversized stopwatch should sit on opposite sides of the poster, framing the action. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+   "change": "I added a golden trophy and an oversized stopwatch placed on opposite sides of the poster, plus trailing sprinters, a red-singlet rival, a finish line tape with officials, a grandstand of fans, a scoreboard and a crouching photographer, each with its own position.",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0600u3",
+   "base": "0600",
+   "mode": "unravel",
+   "round": 3,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+   "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. The dashboard also shows twelve smaller cloud icons, whose outlines are built from either one, two or three rounded lobes, and whose state is shown by an upward upload arrow, a downward download arrow, a sync checkmark, or a diagonal slash marking the cloud as offline. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+   "change": "I added twelve smaller cloud icons that vary by their number of rounded lobes (one, two or three) and by their sync state (upload arrow, download arrow, checkmark or offline slash).",
+   "jev_predicted": "standard",
+   "jev_fired": false
+  },
+  {
+   "key": "h0573u3",
+   "base": "0573",
+   "mode": "unravel",
+   "round": 3,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+   "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Around her feet, twelve extra pairs of the sandals are displayed on the tile like precious jewels, differing in how many straps they have, either one, two, or three, and in how worn they are, being brand new and pristine, lightly broken in, well worn with a darkened footbed, or battered and cracked with frayed straps.",
+   "change": "I added twelve extra pairs of the sandals displayed on the tile, varying in strap count (one, two or three) and degree of wear (pristine, lightly broken in, well worn, or battered).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0125s3",
+   "base": "0125",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. dark brown background to contrast the outfits. The women are gathered around a low cream velvet chaise in the center, with one lady perched on its arm and the others standing behind it. A small round brass side table sits to the left of the chaise, holding a stack of linen-bound books and a pale pink ceramic teacup. Behind the group, a sheer blush curtain hangs in soft folds against the dark brown backdrop, catching a warm glow of light. In front of the chaise, a woven jute rug is scattered with a few loose rose petals, and a tall dried pampas grass arrangement in a matte beige vase stands to the right of the group. A tall vase of fresh peonies and a glowing amber candle lantern sit on opposite sides of the cover, framing the women between them. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+   "change": "Added a vase of peonies and a candle lantern on opposite sides of the cover, plus a velvet chaise, brass side table with books and teacup, sheer curtain, jute rug with petals, and pampas grass arrangement, each with its own position.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0129s3",
+   "base": "0129",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it. Just behind the swirling matter, a faint spiral galaxy glows in soft purples and blues, and to the right of the bright light a cluster of tiny newborn stars sparkles in gold and white. Place a cartoon rocket ship with a red nose cone and a little trail of smoke on one side of the cover and a ringed planet with orange and yellow bands on the opposite side, so the two frame the bright center between them. In front of the ringed planet, a small comet streaks past with a glowing blue tail, and to the left of the rocket ship a friendly crescent moon with a sleepy smile hangs among the stars. Create silhouettes of children at the bottom of the page looking up at the universe. Behind the children, a gentle rolling hill rises against the sky, and to the left of the children a small telescope on a tripod points upward toward the swirling cosmos. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+   "change": "I added a rocket ship and a ringed planet on opposite sides of the cover (without saying which side each is on), plus a spiral galaxy, a star cluster, a comet, a crescent moon, a rolling hill and a telescope, each with its own details and position.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0110s3",
+   "base": "0110",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet. A toppled In-N-Out Burger sign with its red and yellow arrow bent in half lies just in front of the kiwi, and behind the kiwi a row of palm trees sways with a few of them snapped clean at the trunk. To the left of the palm trees a cracked freeway overpass with traffic stalled on it juts into the frame, and a frightened news van with a satellite dish on its roof is parked to the right of the crushed trucks with a reporter in a blue blazer pointing at the chaos. A lifeguard tower painted bright teal stands on one side of the panel and a giant smashed surfboard with a sunset design sticks out of the ground on the opposite side, so they frame the whole rampage between them. In front of the news van a crowd of tiny screaming people in flip flops runs away, and far behind everything the hazy hills and a pink sunset sky fill the background.",
+   "change": "Added a teal lifeguard tower and a smashed sunset surfboard on opposite sides of the panel without saying which side each is on, plus a toppled In-N-Out sign, palm trees, a cracked overpass, a news van with a reporter, a fleeing crowd and a hilly sunset background, each with its own position.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0110u3",
+   "base": "0110",
+   "mode": "unravel",
+   "round": 3,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+   "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, and they're in all kinds of bad shape: some are just barely dented, some are crumpled down to about half their height, and some are smashed totally flat like pancakes, and on top of that some are still sitting upright on their wheels, some are tipped over on their sides, some are flipped upside down on their roofs, and some are standing straight up on their tailgates with the nose pointing at the sky.",
+   "change": "I replaced the vague 'multiple ford f150s' with twelve trucks that vary by three levels of crush damage (barely dented, half crumpled, pancake flat) and four orientations (upright, on their side, upside down, standing on the tailgate).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0332s3",
+   "base": "0332",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine, a group of three women eating dinner out, a group of four women playing golf. A glowing crescent moon and a vintage alarm clock with its hands pointing past midnight sit at opposite ends of the banner, one on each side, framing the whole collage. Just behind the two women sharing wine, a cozy brick wall strung with warm fairy lights sets the mood, and a small bistro table with a lit candle and a half-empty bottle of red stands in front of them. To the right of the dinner scene, a waiter in a crisp white apron carries a tray of dessert plates, while a potted fern with drooping leaves sits to the left of the diners' table. Behind the golfers, rolling green hills fade into a dusky purple sky, and a golf cart with a striped canopy is parked in front of the putting green. Below the group name, a scattering of confetti and tiny stars drifts across the banner, tying the scenes together.",
+   "change": "Added a crescent moon and a vintage alarm clock at opposite ends of the banner without specifying sides, plus fairy-lit brick wall, bistro table, waiter, potted fern, rolling hills, golf cart, and confetti, each with its own position relative to the scenes.",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0271s3",
+   "base": "0271",
+   "mode": "unnamed_sides",
+   "round": 3,
+   "instruction": "Add 2 objects to the described image, making their positions on opposite sides of the image but do not specify which side each has to be on. Also make the scene more complex: add several other elements, each with its own details and its own stated position (some to the left or right of something, some in front of or behind something), so that the two objects sit in a busy scene with other positional anchors. Keep the description as natural and fluent as possible.",
+   "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. A dented chrome coffee thermos and a small potted alien plant with glowing purple leaves should sit on opposite sides of the image, one on each side. Behind the captain's chair is a huge curved viewport showing a swirling red nebula and a distant ringed planet. To the left of the person fixing the panel is an open toolbox spilling wrenches and coiled wires across the floor, and a little round maintenance robot with one blinking eye hovers just in front of it. The person reading sits on a bench to the right of the captain's chair, with a tall stack of worn paperback books beside them and a flickering holographic star map projected in front of them. A row of blinking console lights runs along the wall behind the bench, and a dangling bundle of cables hangs from the ceiling in front of the viewport. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+   "change": "Added a coffee thermos and a glowing alien plant on opposite sides of the image, plus a viewport with a nebula, a toolbox, a maintenance robot, a bench with books, a holographic star map, console lights, and hanging cables, each with its own position.",
+   "jev_predicted": "aspirational",
+   "jev_fired": true
+  },
+  {
+   "key": "h0411u3",
+   "base": "0411",
+   "mode": "unravel",
+   "round": 3,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+   "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show a lineup of twelve more of the shoes on display, varying in two ways: each one is either a low-cut sprint spike, a mid-top, or a high-top, and each is either brand new and spotless, lightly scuffed, muddy and worn, or laced up tight. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+   "change": "I added a lineup of twelve shoes at the bottom of the poster that vary by cut height (low, mid, high) and condition (new, scuffed, muddy, laced tight).",
+   "jev_predicted": "challenging",
+   "jev_fired": true
+  },
+  {
+   "key": "h0455u3",
+   "base": "0455",
+   "mode": "unravel",
+   "round": 3,
+   "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+   "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy emerald green gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three shapes, tall upright cubes, low flat rectangles and slender cylinders, and in four states of unwrapping, from fully sealed with the bow tightly knotted, to the bow loosened and its ribbons trailing, to the lid lifted and tilted to one side, to the lid removed entirely and resting beside the open box. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+   "change": "I replaced the single gift box with twelve boxes that vary in shape (cube, flat rectangle, cylinder) and in four states of unwrapping, from sealed to lid removed.",
+   "jev_predicted": "challenging",
+   "jev_fired": false
+  }
+ ]
+}

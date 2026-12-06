@@ -1,0 +1,2477 @@
+{
+ "0513": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.38,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.14,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.52,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0954": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.63,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.77,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.94,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0645": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.34,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.01,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0296": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.66,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.55,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.7,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.69,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0099": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.45,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.69,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.81,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0375": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.25,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.59,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0481": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.4,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.25,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0615": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.5,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.64,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.46,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0504": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.49,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0455": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.32,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0525": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.65,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.46,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.82,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0824": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.51,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.71,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.37,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.71,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.64,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0573": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.4,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.49,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.55,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.38,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  }
+ },
+ "1018": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.6,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.64,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.49,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.46,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0035": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.6,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.86,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.73,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.14,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.97,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0089": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.62,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0600": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0110": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.57,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.72,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.87,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0945": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.62,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.37,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.34,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.83,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0564": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.37,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.39,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0427": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.32,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0125": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.32,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.34,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.52,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.47,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.53,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0770": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0129": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.49,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.54,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0719": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "c_suppress_assoc": {
+   "question": "To create the described image, would we have to suppress common associations (e.g. children and Disney)?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.65,
+   "model": "jev-1.14.0"
+  },
+  "a_suppress_foreground": {
+   "question": "Would we have to suppress showing detail in the foreground of the described image because the layout would not allow for it?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "a_implied_actor": {
+   "question": "Does an action in the prompt imply the existence of something or someone that is not explicitly stated? For example, saying there is a snapping twig would require the existence of someone or something to do that snapping.",
+   "p": 0.55,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.66,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  }
+ },
+ "1006": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.37,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.78,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "1011": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.45,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.68,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0093": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0332": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.79,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0934": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.43,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.92,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.82,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0756": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.4,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.15,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.45,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0567": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.38,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.59,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.8,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.84,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0512": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.56,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.5,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0958": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.36,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.25,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.51,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.98,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  }
+ },
+ "1003": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.3,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.5,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.43,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.22,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0771": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0279": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.21,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0326": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.33,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0478": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.48,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.01,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.07,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0271": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.43,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.42,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.55,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0391": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.46,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.43,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.46,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.67,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.89,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0321": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.19,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.25,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.39,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0659": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.24,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.16,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.01,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.28,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0855": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.18,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.39,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.41,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.26,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.04,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.38,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0864": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.34,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.45,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.66,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.79,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.05,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0903": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.35,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.5,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.1,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.17,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0411": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.31,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.29,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.23,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.54,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.12,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0208": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.14,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.25,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.13,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.09,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.95,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.7,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0585": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.14,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.32,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.02,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.11,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.06,
+   "model": "jev-1.14.0"
+  }
+ },
+ "0550": {
+  "c_two_actions": {
+   "question": "Is there ambiguity in the description of a person\u2019s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "c_unravel": {
+   "question": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+   "p": 0.27,
+   "model": "jev-1.14.0"
+  },
+  "a_obscure_knowledge": {
+   "question": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+   "p": 0.2,
+   "model": "jev-1.14.0"
+  },
+  "a_cordage": {
+   "question": "Does the described image involve a complicated description of cordage?",
+   "p": 0.08,
+   "model": "jev-1.14.0"
+  },
+  "a_unknown_term": {
+   "question": "Does the prompt use a technical term or foreign-language word that most people would not know, and that must be understood to create the described image?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "c_side_unnamed": {
+   "question": "Does the prompt say that a subject is on \u201cone side\u201d or on \u201cthe other side\u201d without stating which side (left or right) that is?",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  },
+  "c_busy_scene": {
+   "question": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+   "p": 0.44,
+   "model": "jev-1.14.0"
+  },
+  "a_body_side": {
+   "question": "Does this image description refer to a left or right part of a body? Do not consider scene placement directions (image left, to the right of, etc).",
+   "p": 0.03,
+   "model": "jev-1.14.0"
+  }
+ }
+}

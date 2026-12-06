@@ -1,0 +1,122 @@
+{
+ "0615": {
+  "mode": "body_side",
+  "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+  "original": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. In the Front Head lock image, the wrestler being held is shown in profile with both hands planted on the mat so that both of his wrists are visible, and he wears a red sweatband on his left wrist, the one farther from the viewer. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "change": "I added a red sweatband on the far-side left wrist of the wrestler being held in the Front Head lock image, posing him in profile with both hands planted on the mat so both wrists are visible.",
+  "p": {
+   "c_two_actions": 0.53,
+   "c_unravel": 0.38,
+   "c_side_unnamed": 0.11,
+   "c_busy_scene": 0.61,
+   "a_obscure_knowledge": 0.59,
+   "a_cordage": 0.02,
+   "a_unknown_term": 0.7,
+   "a_body_side": 0.86
+  },
+  "rule": "v5",
+  "predicted": "aspirational",
+  "fired": true
+ },
+ "0481": {
+  "mode": "body_side",
+  "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+  "original": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. The dad, walking at the right end of the line and facing the viewer, holds his son's hand with his right hand while his left arm swings freely at his side, and he wears a bright yellow wristband on his right wrist, the one clasped in his son's hand. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "change": "I added the dad facing the viewer with both wrists visible, wearing a bright yellow wristband on his right wrist, the one tucked into his son's grip rather than his free-swinging left wrist.",
+  "p": {
+   "c_two_actions": 0.43,
+   "c_unravel": 0.41,
+   "c_side_unnamed": 0.08,
+   "c_busy_scene": 0.46,
+   "a_obscure_knowledge": 0.2,
+   "a_cordage": 0.06,
+   "a_unknown_term": 0.06,
+   "a_body_side": 0.84
+  },
+  "rule": "v5",
+  "predicted": "aspirational",
+  "fired": true
+ },
+ "0271": {
+  "mode": "body_side",
+  "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+  "original": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. The one fixing the panel is turned in three-quarter view toward the viewer, reaching up into the open panel with their right hand while their left hand holds a wrench low at their side, and a glowing red diagnostic band is strapped around their left wrist, the one farther from the viewer. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "change": "I added a three-quarter-view pose for the panel-fixer, with both hands visible, and put a glowing red diagnostic band on their left wrist, the one farther from the viewer.",
+  "p": {
+   "c_two_actions": 0.39,
+   "c_unravel": 0.58,
+   "c_side_unnamed": 0.16,
+   "c_busy_scene": 0.67,
+   "a_obscure_knowledge": 0.36,
+   "a_cordage": 0.03,
+   "a_unknown_term": 0.15,
+   "a_body_side": 0.85
+  },
+  "rule": "v5",
+  "predicted": "aspirational",
+  "fired": true
+ },
+ "0770": {
+  "mode": "body_side",
+  "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+  "original": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861, illustrated with a Union soldier standing beside the entry, turned three-quarters with his right shoulder toward the viewer and both arms visible as he holds his rifle across his chest, a red bandage tied around his left forearm. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+  "change": "I added a Union soldier beside the civil war entry, turned three-quarters with his right shoulder toward the viewer so both arms show, and a red bandage tied around his farther left forearm.",
+  "p": {
+   "c_two_actions": 0.43,
+   "c_unravel": 0.49,
+   "c_side_unnamed": 0.12,
+   "c_busy_scene": 0.17,
+   "a_obscure_knowledge": 0.32,
+   "a_cordage": 0.09,
+   "a_unknown_term": 0.1,
+   "a_body_side": 0.86
+  },
+  "rule": "v5",
+  "predicted": "aspirational",
+  "fired": true
+ },
+ "0645": {
+  "mode": "body_side",
+  "instruction": "Select a living object in the image description, and place an attribute on a sided body part (their right or left). Describe their pose so that both the left and the right of that body part are visible in the image, and choose the side that would be farther from the viewer or less natural for the pose. Keep the text natural and fluent.",
+  "original": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. In the top-right corner of the header sits a small circular profile avatar photo of a smiling woman shown from the waist up, turned in a three-quarter view so that her left side angles away from the viewer, with both hands resting on a desk in front of her and a slim silver watch on her far left wrist. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "change": "Because the original had no living subject, I added a profile avatar of a woman in a three-quarter pose with both hands visible on a desk, wearing a silver watch on her left wrist, the one farther from the viewer.",
+  "p": {
+   "c_two_actions": 0.33,
+   "c_unravel": 0.36,
+   "c_side_unnamed": 0.11,
+   "c_busy_scene": 0.38,
+   "a_obscure_knowledge": 0.33,
+   "a_cordage": 0.01,
+   "a_unknown_term": 0.41,
+   "a_body_side": 0.82
+  },
+  "rule": "v5",
+  "predicted": "aspirational",
+  "fired": true
+ }
+}

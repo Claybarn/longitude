@@ -1,0 +1,19 @@
+{
+  "n_prompts": 1025,
+  "total_sents": 5508,
+  "pct_sents_imperative": 33.6,
+  "pct_sents_no_subj": 42.6,
+  "total_subjects": 5087,
+  "pct_subj_pronoun": 28.9,
+  "pct_subj_in_coref_cluster": 35.0,
+  "pct_prompts_with_cluster": 86.1,
+  "pct_prompts_with_cross_sent_cluster": 79.6,
+  "pct_prompts_with_subject_chain": 26.1,
+  "total_clusters": 2198,
+  "total_cross_sent_clusters": 1759,
+  "total_first_person_clusters": 32,
+  "subj_3p_pronouns": 1033,
+  "subj_3p_pronouns_resolved_to_noun": 511,
+  "same_lemma_cross_sent_subj_pairs": 468,
+  "same_lemma_cross_sent_subj_pairs_linked": 160
+}

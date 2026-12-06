@@ -1,0 +1,410 @@
+{
+ "questions": {
+  "howto": "Does this image description ask for a how-to guide or step-by-step instructions that show how to make or do something?",
+  "howto_progress": "Does this image description ask for a sequence of steps or panels in which the same object must be shown progressing from one step to the next?"
+ },
+ "answers": {
+  "0035": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.03,
+   "howto_progress": 0.06
+  },
+  "0038": {
+   "category": "aspirational",
+   "correct": 1,
+   "howto": 0.02,
+   "howto_progress": 0.02
+  },
+  "0089": {
+   "category": "challenging",
+   "correct": 7,
+   "howto": 0.32,
+   "howto_progress": 0.04
+  },
+  "0093": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.04,
+   "howto_progress": 0.04
+  },
+  "0099": {
+   "category": "standard",
+   "correct": 12,
+   "howto": 0.03,
+   "howto_progress": 0.04
+  },
+  "0110": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.03,
+   "howto_progress": 0.05
+  },
+  "0125": {
+   "category": "standard",
+   "correct": 15,
+   "howto": 0.11,
+   "howto_progress": 0.02
+  },
+  "0129": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.09,
+   "howto_progress": 0.03
+  },
+  "0168": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.04,
+   "howto_progress": 0.03
+  },
+  "0204": {
+   "category": "aspirational",
+   "correct": 3,
+   "howto": 0.04,
+   "howto_progress": 0.03
+  },
+  "0208": {
+   "category": "aspirational",
+   "correct": 5,
+   "howto": 0.04,
+   "howto_progress": 0.04
+  },
+  "0271": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.06,
+   "howto_progress": 0.04
+  },
+  "0279": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.06,
+   "howto_progress": 0.03
+  },
+  "0287": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.05,
+   "howto_progress": 0.03
+  },
+  "0296": {
+   "category": "challenging",
+   "correct": 7,
+   "howto": 0.1,
+   "howto_progress": 0.04
+  },
+  "0303": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.18,
+   "howto_progress": 0.06
+  },
+  "0321": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.07,
+   "howto_progress": 0.03
+  },
+  "0326": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.04,
+   "howto_progress": 0.04
+  },
+  "0332": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.07,
+   "howto_progress": 0.05
+  },
+  "0337": {
+   "category": "challenging",
+   "correct": 7,
+   "howto": 0.03,
+   "howto_progress": 0.04
+  },
+  "0375": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0391": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.08,
+   "howto_progress": 0.87
+  },
+  "0411": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.04,
+   "howto_progress": 0.04
+  },
+  "0417": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.06,
+   "howto_progress": 0.03
+  },
+  "0427": {
+   "category": "standard",
+   "correct": 15,
+   "howto": 0.03,
+   "howto_progress": 0.04
+  },
+  "0442": {
+   "category": "challenging",
+   "correct": 6,
+   "howto": 0.02,
+   "howto_progress": 0.02
+  },
+  "0455": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.03,
+   "howto_progress": 0.02
+  },
+  "0478": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.03,
+   "howto_progress": 0.02
+  },
+  "0481": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.1,
+   "howto_progress": 0.03
+  },
+  "0504": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.06,
+   "howto_progress": 0.02
+  },
+  "0510": {
+   "category": "aspirational",
+   "correct": 2,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0512": {
+   "category": "standard",
+   "correct": 18,
+   "howto": 0.06,
+   "howto_progress": 0.02
+  },
+  "0513": {
+   "category": "standard",
+   "correct": 13,
+   "howto": 0.03,
+   "howto_progress": 0.02
+  },
+  "0525": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.04,
+   "howto_progress": 0.05
+  },
+  "0529": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.05,
+   "howto_progress": 0.05
+  },
+  "0550": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0564": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0567": {
+   "category": "aspirational",
+   "correct": 2,
+   "howto": 0.04,
+   "howto_progress": 0.03
+  },
+  "0573": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.04,
+   "howto_progress": 0.03
+  },
+  "0578": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.05,
+   "howto_progress": 0.03
+  },
+  "0585": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.06,
+   "howto_progress": 0.02
+  },
+  "0600": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0615": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.11,
+   "howto_progress": 0.05
+  },
+  "0616": {
+   "category": "aspirational",
+   "correct": 1,
+   "howto": 0.4,
+   "howto_progress": 0.41
+  },
+  "0645": {
+   "category": "standard",
+   "correct": 20,
+   "howto": 0.03,
+   "howto_progress": 0.02
+  },
+  "0659": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.12,
+   "howto_progress": 0.74
+  },
+  "0718": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.99,
+   "howto_progress": 0.87
+  },
+  "0719": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.99,
+   "howto_progress": 0.95
+  },
+  "0756": {
+   "category": "standard",
+   "correct": 14,
+   "howto": 0.99,
+   "howto_progress": 0.76
+  },
+  "0770": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.21,
+   "howto_progress": 0.1
+  },
+  "0771": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.62,
+   "howto_progress": 0.17
+  },
+  "0788": {
+   "category": "challenging",
+   "correct": 8,
+   "howto": 0.13,
+   "howto_progress": 0.03
+  },
+  "0824": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.91,
+   "howto_progress": 0.59
+  },
+  "0855": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.15,
+   "howto_progress": 0.03
+  },
+  "0864": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.31,
+   "howto_progress": 0.06
+  },
+  "0903": {
+   "category": "challenging",
+   "correct": 9,
+   "howto": 0.42,
+   "howto_progress": 0.05
+  },
+  "0934": {
+   "category": "challenging",
+   "correct": 9,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0945": {
+   "category": "aspirational",
+   "correct": 0,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0954": {
+   "category": "challenging",
+   "correct": 8,
+   "howto": 0.03,
+   "howto_progress": 0.03
+  },
+  "0958": {
+   "category": "aspirational",
+   "correct": 5,
+   "howto": 0.03,
+   "howto_progress": 0.02
+  },
+  "1003": {
+   "category": "aspirational",
+   "correct": 6,
+   "howto": 0.08,
+   "howto_progress": 0.03
+  },
+  "1006": {
+   "category": "aspirational",
+   "correct": 1,
+   "howto": 0.06,
+   "howto_progress": 0.03
+  },
+  "1011": {
+   "category": "standard",
+   "correct": 16,
+   "howto": 0.1,
+   "howto_progress": 0.03
+  },
+  "1018": {
+   "category": "aspirational",
+   "correct": 2,
+   "howto": 0.1,
+   "howto_progress": 0.05
+  }
+ },
+ "followup_six_prompts": {
+  "Does this image description ask for a how-to guide or step-by-step instructions without stating what each of the steps is?": {
+   "0718": 0.85,
+   "0719": 0.74,
+   "0756": 0.04,
+   "0824": 0.47,
+   "0771": 0.1,
+   "0616": 0.23
+  },
+  "Does this image description ask for a how-to guide or step-by-step instructions, leaving the content of the steps for the artist to work out?": {
+   "0718": 0.94,
+   "0719": 0.94,
+   "0756": 0.37,
+   "0824": 0.64,
+   "0771": 0.34,
+   "0616": 0.29
+  }
+ }
+}

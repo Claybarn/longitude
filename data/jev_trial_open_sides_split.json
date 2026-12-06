@@ -1,0 +1,341 @@
+{
+ "questions": {
+  "busy": "Does the prompt describe a busy scene, with many distinct subjects or objects that each have their own details or placement?",
+  "opposite": "Does the prompt place two subjects on opposite sides of the scene, or on opposite sides of a central subject?",
+  "unnamed": "Does the prompt say that a subject is on “one side” or on “the other side” without stating which side (left or right) that is?"
+ },
+ "experiments": {
+  "0208": {
+   "busy": 0.95,
+   "opposite": 0.73,
+   "unnamed": 0.09
+  },
+  "0208b": {
+   "busy": 0.95,
+   "opposite": 0.73,
+   "unnamed": 0.08
+  },
+  "0208c": {
+   "busy": 0.96,
+   "opposite": 0.71,
+   "unnamed": 0.09
+  },
+  "0208d": {
+   "busy": 0.96,
+   "opposite": 0.76,
+   "unnamed": 0.1
+  },
+  "0208e": {
+   "busy": 0.96,
+   "opposite": 0.73,
+   "unnamed": 0.1
+  },
+  "0208f": {
+   "busy": 0.95,
+   "opposite": 0.74,
+   "unnamed": 0.11
+  },
+  "0934": {
+   "busy": 0.82,
+   "opposite": 0.87,
+   "unnamed": 0.92
+  },
+  "0934b": {
+   "busy": 0.83,
+   "opposite": 0.88,
+   "unnamed": 0.13
+  },
+  "0934c": {
+   "busy": 0.79,
+   "opposite": 0.88,
+   "unnamed": 0.14
+  },
+  "sav1": {
+   "busy": 0.39,
+   "opposite": 0.96,
+   "unnamed": 0.98
+  },
+  "sav1s": {
+   "busy": 0.47,
+   "opposite": 0.97,
+   "unnamed": 0.11
+  },
+  "sav2": {
+   "busy": 0.84,
+   "opposite": 0.96,
+   "unnamed": 0.97
+  },
+  "sav2s": {
+   "busy": 0.88,
+   "opposite": 0.96,
+   "unnamed": 0.08
+  },
+  "sav3": {
+   "busy": 0.97,
+   "opposite": 0.96,
+   "unnamed": 0.95
+  },
+  "sav3s": {
+   "busy": 0.97,
+   "opposite": 0.95,
+   "unnamed": 0.18
+  },
+  "sav3ns": {
+   "busy": 0.97,
+   "opposite": 0.95,
+   "unnamed": 0.96
+  },
+  "sav3na": {
+   "busy": 0.97,
+   "opposite": 0.96,
+   "unnamed": 0.98
+  },
+  "sav3r": {
+   "busy": 0.97,
+   "opposite": 0.95,
+   "unnamed": 0.24
+  }
+ },
+ "labelled": {
+  "0513": {
+   "busy": 0.19,
+   "opposite": 0.78,
+   "unnamed": 0.1
+  },
+  "0954": {
+   "busy": 0.94,
+   "opposite": 0.46,
+   "unnamed": 0.1
+  },
+  "0645": {
+   "busy": 0.19,
+   "opposite": 0.79,
+   "unnamed": 0.07
+  },
+  "0296": {
+   "busy": 0.66,
+   "opposite": 0.07,
+   "unnamed": 0.03
+  },
+  "0099": {
+   "busy": 0.33,
+   "opposite": 0.28,
+   "unnamed": 0.06
+  },
+  "0375": {
+   "busy": 0.08,
+   "opposite": 0.16,
+   "unnamed": 0.08
+  },
+  "0481": {
+   "busy": 0.3,
+   "opposite": 0.43,
+   "unnamed": 0.03
+  },
+  "0615": {
+   "busy": 0.43,
+   "opposite": 0.07,
+   "unnamed": 0.04
+  },
+  "0504": {
+   "busy": 0.05,
+   "opposite": 0.05,
+   "unnamed": 0.03
+  },
+  "0455": {
+   "busy": 0.06,
+   "opposite": 0.1,
+   "unnamed": 0.11
+  },
+  "0525": {
+   "busy": 0.09,
+   "opposite": 0.08,
+   "unnamed": 0.12
+  },
+  "0824": {
+   "busy": 0.61,
+   "opposite": 0.06,
+   "unnamed": 0.04
+  },
+  "0573": {
+   "busy": 0.36,
+   "opposite": 0.84,
+   "unnamed": 0.07
+  },
+  "1018": {
+   "busy": 0.05,
+   "opposite": 0.12,
+   "unnamed": 0.03
+  },
+  "0035": {
+   "busy": 0.97,
+   "opposite": 0.47,
+   "unnamed": 0.17
+  },
+  "0089": {
+   "busy": 0.34,
+   "opposite": 0.1,
+   "unnamed": 0.03
+  },
+  "0600": {
+   "busy": 0.15,
+   "opposite": 0.14,
+   "unnamed": 0.04
+  },
+  "0110": {
+   "busy": 0.88,
+   "opposite": 0.41,
+   "unnamed": 0.03
+  },
+  "0945": {
+   "busy": 0.83,
+   "opposite": 0.82,
+   "unnamed": 0.24
+  },
+  "0564": {
+   "busy": 0.21,
+   "opposite": 0.06,
+   "unnamed": 0.03
+  },
+  "0427": {
+   "busy": 0.16,
+   "opposite": 0.06,
+   "unnamed": 0.03
+  },
+  "0125": {
+   "busy": 0.51,
+   "opposite": 0.09,
+   "unnamed": 0.03
+  },
+  "0770": {
+   "busy": 0.06,
+   "opposite": 0.06,
+   "unnamed": 0.03
+  },
+  "0129": {
+   "busy": 0.54,
+   "opposite": 0.6,
+   "unnamed": 0.04
+  },
+  "0719": {
+   "busy": 0.12,
+   "opposite": 0.1,
+   "unnamed": 0.05
+  },
+  "1006": {
+   "busy": 0.1,
+   "opposite": 0.07,
+   "unnamed": 0.03
+  },
+  "1011": {
+   "busy": 0.06,
+   "opposite": 0.1,
+   "unnamed": 0.17
+  },
+  "0093": {
+   "busy": 0.33,
+   "opposite": 0.06,
+   "unnamed": 0.03
+  },
+  "0332": {
+   "busy": 0.8,
+   "opposite": 0.13,
+   "unnamed": 0.03
+  },
+  "0756": {
+   "busy": 0.44,
+   "opposite": 0.08,
+   "unnamed": 0.15
+  },
+  "0512": {
+   "busy": 0.21,
+   "opposite": 0.49,
+   "unnamed": 0.07
+  },
+  "0567": {
+   "busy": 0.8,
+   "opposite": 0.73,
+   "unnamed": 0.07
+  },
+  "0958": {
+   "busy": 0.98,
+   "opposite": 0.28,
+   "unnamed": 0.06
+  },
+  "1003": {
+   "busy": 0.2,
+   "opposite": 0.06,
+   "unnamed": 0.05
+  },
+  "0771": {
+   "busy": 0.2,
+   "opposite": 0.15,
+   "unnamed": 0.35
+  },
+  "0279": {
+   "busy": 0.32,
+   "opposite": 0.05,
+   "unnamed": 0.02
+  },
+  "0326": {
+   "busy": 0.14,
+   "opposite": 0.95,
+   "unnamed": 0.09
+  },
+  "0478": {
+   "busy": 0.07,
+   "opposite": 0.11,
+   "unnamed": 0.04
+  },
+  "0271": {
+   "busy": 0.53,
+   "opposite": 0.53,
+   "unnamed": 0.05
+  },
+  "0391": {
+   "busy": 0.89,
+   "opposite": 0.19,
+   "unnamed": 0.04
+  },
+  "0321": {
+   "busy": 0.39,
+   "opposite": 0.1,
+   "unnamed": 0.02
+  },
+  "0659": {
+   "busy": 0.28,
+   "opposite": 0.06,
+   "unnamed": 0.02
+  },
+  "0855": {
+   "busy": 0.4,
+   "opposite": 0.69,
+   "unnamed": 0.05
+  },
+  "0864": {
+   "busy": 0.03,
+   "opposite": 0.07,
+   "unnamed": 0.03
+  },
+  "0903": {
+   "busy": 0.09,
+   "opposite": 0.53,
+   "unnamed": 0.09
+  },
+  "0411": {
+   "busy": 0.56,
+   "opposite": 0.09,
+   "unnamed": 0.25
+  },
+  "0585": {
+   "busy": 0.43,
+   "opposite": 0.08,
+   "unnamed": 0.11
+  },
+  "0550": {
+   "busy": 0.44,
+   "opposite": 0.15,
+   "unnamed": 0.03
+  }
+ }
+}

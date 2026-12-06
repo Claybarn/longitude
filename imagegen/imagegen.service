@@ -1,0 +1,18 @@
+[Unit]
+Description=Image generation API (Z-Image-Turbo on ROCm)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/imagegen
+EnvironmentFile=%h/imagegen/.env
+# Device 0 is the RX 7900 XTX; device 1 is the Ryzen's integrated graphics.
+Environment=HIP_VISIBLE_DEVICES=0
+Environment=HF_HUB_OFFLINE=1
+# Skip MIOpen's exhaustive kernel search, which stalls the first request at each new size for a minute or more.
+Environment=MIOPEN_FIND_MODE=FAST
+ExecStart=%h/imagegen/.venv/bin/uvicorn server:app --host 0.0.0.0 --port 8188
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

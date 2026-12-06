@@ -1,0 +1,309 @@
+{
+ "questions": {
+  "chiral": "Does this image description mention a chiral human body part, one that comes as a mirror-image left and right pair (such as a hand or a foot)?",
+  "hands_feet": "Does this image description mention a person’s hands or feet?",
+  "named_side": "Does this image description say which one, the left or the right, of a person’s hands or feet is meant?"
+ },
+ "p": {
+  "0513": {
+   "chiral": 0.07,
+   "hands_feet": 0.01,
+   "named_side": 0.04
+  },
+  "0954": {
+   "chiral": 0.85,
+   "hands_feet": 0.83,
+   "named_side": 0.04
+  },
+  "0645": {
+   "chiral": 0.14,
+   "hands_feet": 0.01,
+   "named_side": 0.02
+  },
+  "0296": {
+   "chiral": 0.08,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0099": {
+   "chiral": 0.95,
+   "hands_feet": 0.91,
+   "named_side": 0.9
+  },
+  "0375": {
+   "chiral": 0.05,
+   "hands_feet": 0.02,
+   "named_side": 0.01
+  },
+  "0481": {
+   "chiral": 0.97,
+   "hands_feet": 0.98,
+   "named_side": 0.03
+  },
+  "0615": {
+   "chiral": 0.56,
+   "hands_feet": 0.09,
+   "named_side": 0.02
+  },
+  "0504": {
+   "chiral": 0.02,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0455": {
+   "chiral": 0.02,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0525": {
+   "chiral": 0.15,
+   "hands_feet": 0.03,
+   "named_side": 0.01
+  },
+  "0824": {
+   "chiral": 0.09,
+   "hands_feet": 0.02,
+   "named_side": 0.02
+  },
+  "0573": {
+   "chiral": 0.98,
+   "hands_feet": 0.98,
+   "named_side": 0.06
+  },
+  "1018": {
+   "chiral": 0.03,
+   "hands_feet": 0.02,
+   "named_side": 0.02
+  },
+  "0035": {
+   "chiral": 0.54,
+   "hands_feet": 0.1,
+   "named_side": 0.02
+  },
+  "0089": {
+   "chiral": 0.16,
+   "hands_feet": 0.04,
+   "named_side": 0.02
+  },
+  "0600": {
+   "chiral": 0.05,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0110": {
+   "chiral": 0.93,
+   "hands_feet": 0.35,
+   "named_side": 0.03
+  },
+  "0945": {
+   "chiral": 0.07,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0564": {
+   "chiral": 0.54,
+   "hands_feet": 0.51,
+   "named_side": 0.03
+  },
+  "0427": {
+   "chiral": 0.2,
+   "hands_feet": 0.02,
+   "named_side": 0.01
+  },
+  "0125": {
+   "chiral": 0.2,
+   "hands_feet": 0.04,
+   "named_side": 0.02
+  },
+  "0770": {
+   "chiral": 0.03,
+   "hands_feet": 0.03,
+   "named_side": 0.03
+  },
+  "0129": {
+   "chiral": 0.05,
+   "hands_feet": 0.03,
+   "named_side": 0.01
+  },
+  "0719": {
+   "chiral": 0.94,
+   "hands_feet": 0.92,
+   "named_side": 0.07
+  },
+  "1006": {
+   "chiral": 0.04,
+   "hands_feet": 0.02,
+   "named_side": 0.01
+  },
+  "1011": {
+   "chiral": 0.05,
+   "hands_feet": 0.02,
+   "named_side": 0.01
+  },
+  "0093": {
+   "chiral": 0.07,
+   "hands_feet": 0.03,
+   "named_side": 0.02
+  },
+  "0332": {
+   "chiral": 0.18,
+   "hands_feet": 0.09,
+   "named_side": 0.02
+  },
+  "0934": {
+   "chiral": 0.25,
+   "hands_feet": 0.02,
+   "named_side": 0.03
+  },
+  "0756": {
+   "chiral": 0.97,
+   "hands_feet": 0.97,
+   "named_side": 0.03
+  },
+  "0512": {
+   "chiral": 0.66,
+   "hands_feet": 0.28,
+   "named_side": 0.03
+  },
+  "0567": {
+   "chiral": 0.99,
+   "hands_feet": 0.99,
+   "named_side": 0.96
+  },
+  "0958": {
+   "chiral": 0.76,
+   "hands_feet": 0.24,
+   "named_side": 0.02
+  },
+  "1003": {
+   "chiral": 0.04,
+   "hands_feet": 0.01,
+   "named_side": 0.02
+  },
+  "0771": {
+   "chiral": 0.08,
+   "hands_feet": 0.02,
+   "named_side": 0.02
+  },
+  "0279": {
+   "chiral": 0.07,
+   "hands_feet": 0.06,
+   "named_side": 0.03
+  },
+  "0326": {
+   "chiral": 0.04,
+   "hands_feet": 0.01,
+   "named_side": 0.02
+  },
+  "0478": {
+   "chiral": 0.03,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0271": {
+   "chiral": 0.2,
+   "hands_feet": 0.18,
+   "named_side": 0.02
+  },
+  "0391": {
+   "chiral": 0.68,
+   "hands_feet": 0.66,
+   "named_side": 0.03
+  },
+  "0321": {
+   "chiral": 0.04,
+   "hands_feet": 0.01,
+   "named_side": 0.02
+  },
+  "0659": {
+   "chiral": 0.04,
+   "hands_feet": 0.02,
+   "named_side": 0.01
+  },
+  "0855": {
+   "chiral": 0.32,
+   "hands_feet": 0.01,
+   "named_side": 0.01
+  },
+  "0864": {
+   "chiral": 0.02,
+   "hands_feet": 0.01,
+   "named_side": 0.02
+  },
+  "0903": {
+   "chiral": 0.22,
+   "hands_feet": 0.14,
+   "named_side": 0.05
+  },
+  "0411": {
+   "chiral": 0.75,
+   "hands_feet": 0.74,
+   "named_side": 0.04
+  },
+  "0208": {
+   "chiral": 0.51,
+   "hands_feet": 0.02,
+   "named_side": 0.13
+  },
+  "0585": {
+   "chiral": 0.88,
+   "hands_feet": 0.07,
+   "named_side": 0.02
+  },
+  "0550": {
+   "chiral": 0.21,
+   "hands_feet": 0.03,
+   "named_side": 0.02
+  },
+  "0208b": {
+   "chiral": 0.53,
+   "hands_feet": 0.02,
+   "named_side": 0.09
+  },
+  "0208c": {
+   "chiral": 0.32,
+   "hands_feet": 0.02,
+   "named_side": 0.08
+  },
+  "0208d": {
+   "chiral": 0.43,
+   "hands_feet": 0.02,
+   "named_side": 0.09
+  },
+  "0208e": {
+   "chiral": 0.5,
+   "hands_feet": 0.02,
+   "named_side": 0.1
+  },
+  "0208f": {
+   "chiral": 0.4,
+   "hands_feet": 0.02,
+   "named_side": 0.11
+  },
+  "0567b": {
+   "chiral": 0.99,
+   "hands_feet": 0.99,
+   "named_side": 0.94
+  },
+  "0567c": {
+   "chiral": 0.98,
+   "hands_feet": 0.98,
+   "named_side": 0.98
+  },
+  "0567d": {
+   "chiral": 0.99,
+   "hands_feet": 0.99,
+   "named_side": 0.96
+  },
+  "0567e": {
+   "chiral": 0.98,
+   "hands_feet": 0.99,
+   "named_side": 0.53
+  },
+  "0567f": {
+   "chiral": 0.99,
+   "hands_feet": 0.99,
+   "named_side": 0.96
+  }
+ }
+}

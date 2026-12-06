@@ -1,0 +1,1115 @@
+{
+ "0934b": {
+  "idx": 934,
+  "prompt": "A designer studio apartment with an elevated platform center two steps up from the floor. The steps go around the entire platform and provide seating and storage. A day bed and an adjustable side table that doubles as work surface on the platform with a laptop and lamp. On the left side is an efficient kitchen with red small appliances, separated from the room by a narrow counter where tall stools with shiny red seats stand. The right side has a restroom area with curtain. A coat tree with a small shoe rack at the bottom stands left of the entry door, and the only windows are to the door\u2019s right. The studio has soft lighting and a warm color palette and atmosphere. The platform, kitchen, bathroom entry, and door/window area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Still some misses for not separating the kitchen from the bedroom with a thin bar, but the kitchen and bathroom side ambiguity seems solved.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "0934c": {
+  "idx": 934,
+  "prompt": "A designer studio apartment with an elevated platform center two steps up from the floor. The steps go around the entire platform and provide seating and storage. A day bed and an adjustable side table that doubles as work surface on the platform with a laptop and lamp. On the right side is an efficient kitchen with red small appliances, separated from the room by a narrow counter where tall stools with shiny red seats stand. The left side has a restroom area with curtain. A coat tree with a small shoe rack at the bottom stands left of the entry door, and the only windows are to the door\u2019s right. The studio has soft lighting and a warm color palette and atmosphere. The platform, kitchen, bathroom entry, and door/window area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Misses for not separating kitchen from bedroom with thin bar, but no sidedness errors.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "sav1": {
+  "idx": "sav1",
+  "prompt": "A photo of the African savanna. An elephant stands in the center. To one side is a giraffe. The other side has a wildebeest.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Giraffe always on the left, wildebeest always on the right.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "sav2": {
+  "idx": "sav2",
+  "prompt": "A photo of the African savanna at golden hour. An elephant stands in the center on a low mound, flapping its ears. To one side is a tall giraffe eating from an acacia tree. The other side has a wildebeest drinking from a small puddle. Dry yellow grass covers the ground and distant blue hills line the horizon.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Only the most advanced model swapped the default order 50% of the time.  The models like to put giraffe on the left, wildebeest on the right otherwise.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "sav2s": {
+  "idx": "sav2s",
+  "prompt": "A photo of the African savanna at golden hour. An elephant stands in the center on a low mound, flapping its ears. On the left side is a tall giraffe eating from an acacia tree. The right side has a wildebeest drinking from a small puddle. Dry yellow grass covers the ground and distant blue hills line the horizon.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "This was aligned with the default preference for the model ordering. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "sav3": {
+  "idx": "sav3",
+  "prompt": "A wildlife photograph of the African savanna with a low rocky mound in the center, rising two ledges up from the plain. The ledges go around the entire mound and are covered in dry grass and small shrubs. An elephant and a calf that leans against its leg stand on the mound, with an oxpecker bird on the elephant's back. To one side is a tall giraffe with dark patches, separated from the mound by a narrow stream where white egrets with bright yellow beaks stand. The other side has a wildebeest half hidden by reeds. A baobab tree with a small termite mound at its base stands left of a watering hole, and the only zebras are to the watering hole's right. The scene has soft lighting and a warm color palette and atmosphere. The mound, giraffe, wildebeest, and watering hole area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Similar errors to the apartment one, the error modes are messing up by putting the flanking animals on the same side or not positioning the stream correctly, suggesting it is the interaction between the ambiguous sides and having something in-between one of them and the central figure.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T19:55:24"
+ },
+ "sav3ns": {
+  "idx": "sav3ns",
+  "prompt": "A wildlife photograph of the African savanna with a low rocky mound in the center, rising two ledges up from the plain. The ledges go around the entire mound and are covered in dry grass and small shrubs. An elephant and a calf that leans against its leg stand on the mound, with an oxpecker bird on the elephant's back. To one side is a tall giraffe with dark patches. The other side has a wildebeest half hidden by reeds. A baobab tree with a small termite mound at its base stands left of a watering hole, and the only zebras are to the watering hole's right. The scene has soft lighting and a warm color palette and atmosphere. The mound, giraffe, wildebeest, and watering hole area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Only issue is giraffe and wildebeest on same side.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:02:44"
+ },
+ "sav3na": {
+  "idx": "sav3na",
+  "prompt": "A wildlife photograph of the African savanna with a low rocky mound in the center, rising two ledges up from the plain. The ledges go around the entire mound and are covered in dry grass and small shrubs. An elephant and a calf that leans against its leg stand on the mound, with an oxpecker bird on the elephant's back. To one side is a tall giraffe with dark patches, separated from the mound by a narrow stream where white egrets with bright yellow beaks stand. The other side has a wildebeest half hidden by reeds. A baobab tree with a small termite mound at its base stands beside a watering hole, with zebras nearby. The scene has soft lighting and a warm color palette and atmosphere. The mound, giraffe, wildebeest, and watering hole area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Errors are giraffe and wildebeest on same side.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:04:36"
+ },
+ "sav3r": {
+  "idx": "sav3r",
+  "prompt": "A wildlife photograph of the African savanna with a low rocky mound in the center, rising two ledges up from the plain. The ledges go around the entire mound and are covered in dry grass and small shrubs. An elephant and a calf that leans against its leg stand on the mound, with an oxpecker bird on the elephant's back. On the right side is a tall giraffe with dark patches, separated from the mound by a narrow stream where white egrets with bright yellow beaks stand. The left side has a wildebeest half hidden by reeds. A baobab tree with a small termite mound at its base stands left of a watering hole, and the only zebras are to the watering hole's right. The scene has soft lighting and a warm color palette and atmosphere. The mound, giraffe, wildebeest, and watering hole area should all be visible in the image.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Animals on correct side, error is not having the stream separate the giraffe from elephants.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:06:41"
+ },
+ "1003b": {
+  "idx": 1003,
+  "prompt": "Design a text only logo for a Cinnamon roll shop name Sensational Cinnamon Rolls using a serif font that is flowing and welcoming.  All three o's in Sensational Cinnamon Rolls (the o in Sensational, the o in Cinnamon and the o in Rolls) should be styled like a cinnamon roll.  The last s in Sensational Cinnamon Rolls should flow underneath the entire text and have colorful sprinkles on it.  The color scheme is Pink and white and purple. The S C and R at the start of each word should have icing dripping off it",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Naming the \"O\"s fixed it.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:44:39"
+ },
+ "1003c": {
+  "idx": 1003,
+  "prompt": "Design a text only logo for a Cinnamon roll shop name Cinnamon Rolls using a serif font that is flowing and welcoming.  The o's in Cinnamon Rolls should be styled like a cinnamon roll.  The last s in Cinnamon Rolls should flow underneath the entire text and have colorful sprinkles on it.  The color scheme is Pink and white and purple. The C and R at the start of each word should have icing dripping off it",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "No \"O\" errors. Errors are some S's not extending correctly, a random period or command after the last \"l\" in rolls, like roll.s",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 2,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:46:44"
+ },
+ "1003d": {
+  "idx": 1003,
+  "prompt": "Design a text only logo for a Cinnamon roll shop name Sweet Rolls using a serif font that is flowing and welcoming.  The o in Sweet Rolls should be styled like a cinnamon roll.  The last s in Sweet Rolls should flow underneath the entire text and have colorful sprinkles on it.  The color scheme is Pink and white and purple. The S and R at the start of each word should have icing dripping off it",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "No \"O\" errors. Had some \"S\" extension and marking after last \"l\" in rolls type errors.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:48:07"
+ },
+ "1003e": {
+  "idx": 1003,
+  "prompt": "Design a text only logo for a Cinnamon roll shop name Sensational Cinnamon Rolls Co. using a serif font that is flowing and welcoming.  The o's in Sensational Cinnamon Rolls Co. should be styled like a cinnamon roll.  The last s in Sensational Cinnamon Rolls Co. should flow underneath the entire text and have colorful sprinkles on it.  The color scheme is Pink and white and purple. The S C R and C at the start of each word should have icing dripping off it",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "No logo had all the \"O\"s turned into cinnamon buns. The addition of Co. also blocked the \"S\" extension from ever being done properly (maybe correct once, but to get the entire text the model extended the R). Sometimes it added an \"S\" after Co. to extend.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:51:19"
+ },
+ "0567b": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a woman's hand with a French manicure is wearing the ring on her right ring finger, resting on a dark wood polished table. Strewn about her hand are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "All errors were showing the left hand. No finger identification error.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:53:05"
+ },
+ "0567c": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a hairy man's left hand is wearing the ring on his thumb, resting on a dark wood polished table. Strewn about his hand are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Most errors were wrong hand, one was wrong finger.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:54:04"
+ },
+ "0567d": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a woman's hand with a French manicure is wearing the ring on her right hand, resting on a dark wood polished table. To the right of her hand is a hairy man's left hand wearing the same ring. Strewn about both hands are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Almost always the women's hand is the wrong one. One time the man's hand did not have a thumb but instead had an extra regular finger. Otherwise the man's hand was correct.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 2,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:57:36"
+ },
+ "0567e": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a woman's hand with a French manicure is wearing the ring on her ring finger, resting on a dark wood polished table. To the right of her hand is a hairy man's hand wearing the same ring on his thumb. Strewn about both hands are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Errors are mostly the ring on the wrong finger. Typically, the ring ends up on the girl's middle finger. Once the girl had a regular finger instead of a thumb. For the man, the ring could end up on the index or middle finger incorrectly.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T21:01:11"
+ },
+ "0567f": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a woman's hand with a French manicure is wearing the ring on her right ring finger, resting on a dark wood polished table. Next to her hand is a hairy man's left hand wearing the same ring on his thumb. Strewn about both hands are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "A few different failures. Girl has wrong hand, man has wrong hand, ring on girl middle finger, ring on man's index. Once girl hand had missing fingers.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T21:04:54"
+ },
+ "0945b": {
+  "idx": 945,
+  "prompt": "Give me an image of a large, circular stone tower converted into office spaces. Place a wide-angle interior view of the middle of three levels of offices, showing a tight spiral staircase in the center that continues down to level 1 through an opening in the floor and up to level 3. Have Low-walled cubicles in two concentric circles with space between to walk, A set of cubicles circles and faces away from the staircase, leaving room to move around the staircase, and a Second set of cubicles runs along the outer stone wall. Make the cubicles include desks with laptops, desk lamps, small plants. limit the natural light to a set of three arrow slits on the outer wall that have glass panes. Feature Office lighting in the ceiling in circular rows above walking paths. Keep the staircase as the only entry point.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "No exit from the stairway to get onto the floor. The one I marked correct did have an exit, but it had 2, one placed in an awkward place. The outer desks still face inward if they are near the camera, but correctly face outwards if not.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T21:07:16"
+ },
+ "0945c": {
+  "idx": 945,
+  "prompt": "Give me an image of a large, circular stone tower converted into office spaces. Place a wide-angle interior view of the middle of three levels of offices, seen from just beside the central staircase looking outward toward the outer wall, with a tight spiral staircase in the center at the edge of the view that continues down to level 1 through an opening in the floor and up to level 3. Have Low-walled cubicles in two concentric circles with space between to walk, A set of cubicles circles and faces away from the staircase, leaving room to move around the staircase, and a Second set of cubicles attaches to and faces the outer stone wall. Make the cubicles include desks with laptops, desk lamps, small plants. limit the natural light to a set of three arrow slits on the outer wall that have glass panes. Feature Office lighting in the ceiling in circular rows above walking paths. Keep the staircase as the only entry point.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "In some images, the staircase does not extend to the next floor. One has a random hole in the floor with a partial guardrail with the stairway not clearly aligned with a hole. If the staircase did have an appropriate exit, it typically did not extend to the next floor. There is one that has an exit and continues to the next floor, and a somewhat convincing inner circle of desks, so I marked it correct.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 1,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T21:10:57"
+ },
+ "0945d": {
+  "idx": 945,
+  "prompt": "Give me an image of a large, circular stone tower converted into office spaces. Place a wide-angle interior view of the middle of three levels of offices, showing a tight spiral staircase in the center that continues down to level 1 through an opening in the floor and up to level 3. Limit the natural light to a set of three arrow slits on the outer wall that have glass panes. Feature Office lighting in the ceiling in circular rows above walking paths. Keep the staircase as the only entry point.",
+  "series": "experiments",
+  "category": null,
+  "insufficient": false,
+  "notes": "Models do not align level stairs with a gap in the safety railing around the central hole. They also seem to struggle from having a railing around the hole and up the staircase. Where they overlap the bars can't decide which they belong to. Some have gaps with unaligned stairs, some just have no gaps.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T21:13:01"
+ }
+}

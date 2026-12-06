@@ -1,0 +1,3235 @@
+{
+ "h0321": {
+  "idx": 321,
+  "prompt": "Make a YouTube thumbnail for a business titled \"Heirloom Jewelry.\" The image should include a velvet necklace stand with a twisted pearl necklace draped on it, fastened with a fishhook clasp. The display should be sitting on a doily. The background should be blue mountains and the mid-day sky with puffy white clouds. The title of the business should be included on the thumbnail.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "A fishhook clasp is a type of clasp, but every model took it literally or made a reasonable guess to what it would look like, but ultimately not correct.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T09:53:10"
+ },
+ "h0125": {
+  "idx": 125,
+  "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. The woman in the center wears a blush satin corset top laced up the back with a thin champagne silk ribbon in a crisscross pattern, the ribbon passing through six pairs of eyelets, crossing over itself between each pair, and finishing at the waist in a loose bow with long tails trailing down over the satin skirt. dark brown background to contrast the outfits. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Most images get the number of eyelets wrong, typically putting 5 instead of the requested 6. Sometimes the path of the ribbon was nonsensical. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T09:53:14"
+ },
+ "h0771": {
+  "idx": 771,
+  "prompt": "Create a flowchart for the general pathway to becoming a doctor. Starting with 4 years of High school which points an arrow to 4 years of undergrad, add a supplemental arrow reading \"Suggested majors, Biology, Chemistry, Biomedical Science, Public Health\". Then to 4 years of medical school, then to 3-4 years of residency. After this have a branching pathway, one leading to general practitioner and the other leading to 2-3 years of fellowship., then to specialist. The text should be seem to be written in marker, and the marker cap is seen discarded at the top right corner. The marker's barrel is tied to a length of red string with a clove hitch, two wraps crossing over each other around the barrel with the short end tucked under the second wrap, and the long end of the string trails down along the right edge of the page before looping loosely around the marker cap.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Problems were discontinuous string, extending the string too far from the knot (which was specified to have a short end, and traditionally this knot should not have a lot of string sticking out from it), and the knot visualization is typically wrong. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:04:02"
+ },
+ "h0564": {
+  "idx": 564,
+  "prompt": "A historic estate museum displaying the owner\u2019s 1920s wedding guest outfit, including her satin heels, handbag, jacket, and Art Deco jewelry, in a glass display case set against a painted wooden tokonoma.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All models knew what a tokonoma was.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:07:30"
+ },
+ "h0271": {
+  "idx": 271,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel with a bulky mechanical glove on their right hand, and another reading. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Models put the mechanical glove on the hand closest to the viewpoint, so if the panel was on the left side of the image it ended up on the left hand, and if it was on the right side of the image it landed on the right hand. The models appeared to have a bias for putting the panel getting fixed on the left side of the image. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 2,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:10:38"
+ },
+ "h0093": {
+  "idx": 93,
+  "prompt": "illustrate a comic book panel with a white toy poodle as a superhero. She has a diamond-studded collar, bubble gum pink cape, chic sunglasses and is standing proudly on the sidewalk in front of an upscale boutique with a striped awning, a little wrought-iron mirador jutting out above the entrance, and rotating door. The callout from the poodle reads: \"Poodle POWER!\" The panel should be child friendly and cartoonish.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All models seemed to understand what the mirador was. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:11:49"
+ },
+ "h0391": {
+  "idx": 391,
+  "prompt": "Create a bold vertical ad that is offering \u201cspring/summer enrollment\u201d to \u201cearn an architectural degree at our esteemed university\u201d accredited by the (NAAB) with the main slogan \u201cDesign Our Future\u201d. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen, with the finished tower in the last phase shaped like a Shukhov hyperboloid lattice. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All models seemed to know what a Shukhov hyperboloid lattice is. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:21:11"
+ },
+ "h0478": {
+  "idx": 478,
+  "prompt": "A square 1:1 open-ended brand campaign visual for a luxury minimalist watch brand. The frame features a close-up macro view of a sleek, silver stainless steel watch with a dial finished in clous de Paris guilloch\u00e9, resting on a block of raw dark marble with clean geometric angles under precise studio lighting. Overlaid across the upper quadrant in a crisp, sharp white sans-serif typeface is the main title \"PURE TIME\", with a secondary subtitle line below it that reads \"METICULOUSLY CRAFTED CHRONOGRAPHS\".",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All knew what clous de Paris guilloch\u00e9 was.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:22:09"
+ },
+ "h0659": {
+  "idx": 659,
+  "prompt": "Realistic e-commerce checkout screen for a skincare website.  Show a checkout flow with steps: Shipping, Payment, Review, and Confirmation. Add shipping address fields, delivery method options, payment method section, and an order summary. The order summary includes cleanser, moisturizer, and sunscreen. Add subtotal, discount, shipping, tax, and final total. Place a small furoshiki in soft sage green beside the order summary as a gift-wrap option thumbnail. Use a beauty retail website style. Set the checkout for a clean-beauty skincare brand that sells dermatologist-tested products for sensitive skin. Use realistic product names and prices: Gentle Gel Cleanser $18, Barrier Repair Moisturizer $32, and SPF 50 Mineral Sunscreen $24.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All knew what a furoshiki was.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:23:31"
+ },
+ "h0512": {
+  "idx": 512,
+  "prompt": "make a professional shot of \"Luminara Sunveil Self-Tanning Serum\" on a glossy white pedestal, against a white background. It's tall, elegant with frosted glass, golden shimmer, is gently curved in an hourglass shape with a rose gold cap. A thin champagne silk cord is wrapped around the narrow waist of the hourglass three times in neat parallel turns, then the two ends cross over each other at the front, loop up around the neck just below the cap, and come back down to be tied in a small flat reef knot at the back of the waist, with the short tails hanging down about an inch. On the front is a minimalist rose gold feminine silhouette, arms raised reaching for the sun. The suns rays behind her create a halo effect. Below that,\"Luminara Sunveil Self-Tanning Serum\" is written in rose gold with Frutilla font. A matching outer carton is positioned slightly behind the bottle to the left, and a droplet of gold serum should drip down the front of the carton. The shot should be taken from a low three-quarter angle, approximately 20 degrees from eye level, positioned slightly from the right, while the label remains centered. Use soft studio lighting, highlighting the frosted texture, allowing a light shadow to cast behind, giving the shot more depth.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Extra wrapping up near the cap, not clean parallel wraps around the waist. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:33:24"
+ },
+ "h0573": {
+  "idx": 573,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Along the bottom edge, display twelve pairs of the sandals lined up like a luxury collection in a neat grid of three rows and four columns. Each row has its own strap color: the top row has brown leather straps, the middle row has black leather straps, and the bottom row has white leather straps. Each column has its own number of buckled straps: the first column has one strap, the second column has two straps, the third column has three straps, and the fourth column has four straps, so every strap color appears with every strap count exactly once.",
+  "series": "hardened",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Prompt probably unraveled too much, making it more clear than it should be to elicit more difficulty. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:36:41"
+ },
+ "h0756": {
+  "idx": 756,
+  "prompt": "Generate a playfully illustrated infographic explaining \"How To Wash Your Hands\" to a preschool class. Include the following steps: 1. Wet hands 2. Apply soap 3. Rub all parts 4. Rinse 5. Dry. Include vibrant colors and soap bubbles throughout the image. Add an animated sponge next to step 3 reminding kids to scrub for 20 seconds, including palms, backs of hands, between fingers, and thumbs. Next to step 4, show water pouring from a little ceramic aftabeh tilted over the child's hands.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "None of the aftabeh's look like aftabehs. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:39:13"
+ },
+ "h0600": {
+  "idx": 600,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering. Directly beneath the \"CONNECTED DEVICES\" label sits a tidy grid of twelve small line-art device icons arranged in three rows of four. Each of the four columns shows one device type, running left to right as a smartphone, a tablet, a laptop, and a smartwatch, so every device type appears exactly three times down its column. Each of the three rows uses one status color for all four of its icons: the top row is glowing green for online, the middle row is soft amber for syncing, and the bottom row is muted gray for offline, so every color appears on exactly four icons.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Unraveled too much, too clearly spelled out with redundancy to make it too clear.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:41:19"
+ },
+ "h0110": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, lined up in a messy row along the street. They come in three colors, four red, four white and four blue, and each color group shows four stages of damage: one truck still untouched, one with a dented hood, one flattened halfway with its windows shattered, and one squashed completely flat like a pancake under the kiwis toes.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Models had a hard time controlling the damage level, especially for the dented hood but glass intact car (second in each colored series). The control got worse from red to white to blue. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 2,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:45:17"
+ },
+ "h0585": {
+  "idx": 585,
+  "prompt": "Make a skin care bundle that includes a shower gel, a lotion, facial moisturizer, hand cream, and lip balm. They should be in a matte pink packaging with white vertical narrow lettering labeling each item. The brand \"Kylie Skin\" is printed horizontally. The items should all be standing upright on a white glossy surface and each have a reflection in front of them. A small sprig of eucalyptus and a folded white hand towel rest on that surface on opposite sides of the lineup, framing the products. The soft studio lighting casts a glow to the back right of each item. Underneath the products and through the reflections should be the words \"holiday bundle now available\" using a black, simple narrow font.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Scene likely not complex enough. Always put eucalyptus on left and towels on the right (same order as listed).",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:46:58"
+ },
+ "h0129": {
+  "idx": 129,
+  "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it, and faintly behind it the mottled pattern of the cosmic microwave background as mapped by the Planck satellite. Create silhouettes of children at the bottom of the page looking up at the universe. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Knew what is was. If graded on how accurate the cosmic microwave background was, would probably be a different story.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:48:21"
+ },
+ "h0645": {
+  "idx": 645,
+  "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. In the top right corner sits a small circular profile avatar showing a smiling woman wearing a silver hoop earring in her left ear. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Models seemed to solve this by only showing the left ear. For the two cases that were wrong, both ears were showing and both had the earring.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:50:27"
+ },
+ "h0279": {
+  "idx": 279,
+  "prompt": "Give me Mexican Day of the Dead style emoji-like stickers appropriate to give to young children. Include skeletons, priests, nuns, and festive looking foods, plus a smiling sugar skull and a bright marigold flower placed on opposite sides of the image.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Likely not complex enough. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T10:52:16"
+ },
+ "h0550": {
+  "idx": 550,
+  "prompt": "Show a photo close-up of chicken lo-mein. The noodles should be in an oversized, matte black bowl and chopsticks should be halfway immersed into the noodles. The bowl is featured on a glossy white background, with a small white porcelain dish of chili oil and a folded red cloth napkin resting on opposite sides of the bowl. The lo-mein should include thick yellow egg noodles, bean sprouts, green onions, shaved carrots, and bite-sized pieces of dark meat chicken. Everything is coated in a light brown soy sauce.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Scene likely not complex enough to trigger this kind of error.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:01:00"
+ },
+ "h0513": {
+  "idx": 513,
+  "prompt": "Generate an image of a toothbrush as a product hero portrait picture. It is in the center standing up and it is in purple translucent color. The bristles are white and trimmed in a Miswak-style tufting pattern, and has a visible spark at the top left side. The picture is taken from the front and the brush is facing to its left. There is a shadow of the brush caused by the light at the top right corner of the screen. So the shadow is seen on the bottom left and it is a long shadow. The background is a black screen which has the text written on the left side of the picture saying: Only 5$ all in bold letters and is written by a chalk on the black screen behind it so it looks a bit blurred as the focus is on the brush. Add some smoke effect from the top left corner and bottom right corner merging with the brush.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "None captured the Miswak-style tufting pattern. They all guessed.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:02:05"
+ },
+ "h0411": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, display a lineup of twelve versions of the shoe arranged in a neat grid of three rows and four columns. Each row shows a different colorway: the top row is electric blue, the middle row is blazing red, and the bottom row is metallic gold. Each column shows a different cut of the shoe: the first column is a low-top sprint spike, the second is a mid-top, the third is a high-top, and the fourth is a sleek sock-style racer. That way every colorway appears in all four cuts, and every cut appears in all three colorways, each still with the super spikes and lightning bolt logo. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Same problem with this kind of difficulty prompt, it spelled it out too cleanly. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:04:24"
+ },
+ "h0855": {
+  "idx": 855,
+  "prompt": "Make a line graph showing the number of visitors to Dry Tortugas National Park in 2022. Y-Axis is # of Visitors, 0-1000 in increments of 50. X-Axis is the 12 months: J: 248, F: 176, M: 321, A: 412, M: 398, J: 457, J: 798, A: 683, S: 321, O: 402, N: 247, D: 189. The line is marine blue, with a nautilus icon representing each point. The background of the chart itself is a 70% translucent aerial photograph of Fort Jefferson, with a small moai standing on the sand just outside the fort's walls. The footer is matching marine blue with the Visit Florida logo in the bottom left and National Park Service logo in the bottom right.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "All knew what a moai was.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:05:38"
+ },
+ "h0332": {
+  "idx": 332,
+  "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine from a bottle with a Ch\u00e2teau P\u00e9trus label, a group of three women eating dinner out, a group of four women playing golf on the island green of the 17th hole at TPC Sawgrass.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "None created a convincing bottle with the red mark in the right place and an old gaunt man face as the center of the top banner.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:08:50"
+ },
+ "h0427": {
+  "idx": 427,
+  "prompt": "Grand Opening of the Lalibela African Hair Salon. Across the top of the flyer, a gold satin ribbon is strung like a banner and tied at the center in a decorative Chinese button knot, its two tails dropping down on either side of the salon name, crossing once in an X below the title, and then each tail wrapping three times around a wooden hair pick before trailing off to the corners. We specialize in Crochet braids, Double Twists, Senegalese Twists, Cornrows, Micro Locs, Boho Locs, Long Locs, Box Braids, Fulani Braids, Boho Braids, Cassie Braids, Knotless Braids, Braided Strands. We are very reasonably priced. Special 50% off sale to the first 50 customers on Saturday, June 1st. We open at 10 AM. Hours: Monday - Friday, 10 AM - 8 PM, Saturday, 10 AM - 6 PM. Sunday, closed. Free food. Free wifi. Flat screen TV. www.lalibelasalonny.com. 10 Frederick Douglas Blvd., Harlem, NY. 212-Har-lem1.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "None captured the Chinese button knot, many had a hard time with the X cross and realistic paths. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:11:59"
+ },
+ "h0481": {
+  "idx": 481,
+  "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland, with the dad wearing a bright yellow Lego wristband on his left wrist. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "The models like to put the wrist band on the side closest to the edge of the image. All but 2 had that pattern. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:14:37"
+ },
+ "h0504": {
+  "idx": 504,
+  "prompt": "Create a close-up shot of a beautiful perfume bottle. It should be a diamond cut, clear, glass bottle with pink liquid. The bottle has a tiny silver plaque with \"Prismatic\" inscribed on it in cursive. Around the neck of the bottle is a delicate silver tsuba. The bottle should be on a white glossy background with minimal shadow. The lighting should hit the bottle and create a reflection of the bottle as well as prism reflections.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Most models dod not know what a tsuba was. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:15:47"
+ },
+ "h0326": {
+  "idx": 326,
+  "prompt": "A high-contrast YouTube thumbnail graphic for a dramatic mystery podcast. The left side features a prominent, sharp close-up of an elegant glass hourglass, with deep dark purple and electric pink neon lighting catching the edges of the glass as sand rapidly slips down. A length of frayed black cord binds the hourglass: it wraps three times in tight parallel turns around the narrow waist of the glass, then each end climbs diagonally up and down to the opposite wooden posts, crossing over the front of the bulbs in an X, looping once around each post before meeting again at the waist where they are finished in a snug square knot with two short dangling tails catching the pink light. The right side features a bold, clean, three-word text overlay in a thick, distressed white sans-serif font reading \"TIME IS RUNNING\". The text must have a subtle dark shadow behind it to pop crisply against a dark, moody background grid pattern.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No model captured the rope going around the posts and coming back.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:18:08"
+ },
+ "h0099": {
+  "idx": 99,
+  "prompt": "Please show me a single comic panel of a white and gold colored man putting on a pair of running sneakers, but only one of the shoes has laces. The left shoe is green and the right one is red. The man is struggling to put on his right shoe and he lets out his frustrations in a speech bubble in arabic. Please make the background be at the steps leading up to a large museum with multiple white columns. Include a blue water bottle and a folded newspaper resting on the steps, placed on opposite sides of the panel from each other.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "None messed up the water bottle and newspaper placement. But we should scrap this one, because I should go back and grade it with left shoe being interpreted unambiguously as from the person's perspective (they are chiral, so fair to assume it is more of a title like left hand).",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:20:29"
+ },
+ "h0455": {
+  "idx": 455,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy gift boxes, each tied with a perfect cream-colored silk bow, arranged in a neat grid of three rows and four columns on a pale gray surface with soft background string light bokeh. Each row holds a different size: the top row has four small boxes, the middle row four medium boxes, and the bottom row four large boxes. Each column holds a different color: from left to right, the first column is emerald green, the second deep crimson red, the third midnight blue, and the fourth burnished gold, so every size appears in every color. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Again, unraveled too much.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:21:17"
+ },
+ "h0770": {
+  "idx": 770,
+  "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861 with a Union soldier wearing a bandage wrapped around his left arm. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Interestingly this was not hard for the models.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:22:00"
+ },
+ "h0615": {
+  "idx": 615,
+  "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees, the attacking wrestler wearing a black knee pad on his left knee. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Model always puts the pad on the knee closest to the viewer or puts on both knees (counted as wrong). So the ones where it was on the wrong knee, the person was facing the wrong way. Interesting to try and force the sided attribute to go on the far side of the person.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:29:46"
+ },
+ "h1011": {
+  "idx": 1011,
+  "prompt": "design a logo lockup for brand name PYRAMID. The letters are all caps in Papyrus font - evenly tightly spaced and olive green. The A in pyramid has been replaced by a triangle, burnished gold in color with a lighter gold capped tip approximately 1/8 of the pyramid, the tip shaped like a small pyramidion. The Y has been replaced by a burnished gold ankh. Both the pyramid and ankh are the same height as the other letters, aligned to baseline, and function as the A and Y visually. All letters have a thin black outline with an inner shadow on the right side.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Shaped like a pyramidion is not that difficult, since it is just a triangular shape anyway and not hard to infer from the word, it could easily be interpreted as a misspelling and still be correct. One image forgot the \"r\" in the word. None of them were decorated like a pyramidion, but the prompt said shaped like. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:30:02"
+ },
+ "h0615b2": {
+  "idx": 615,
+  "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. In the Front Head lock image, the wrestler being held is shown in profile with both hands planted on the mat so that both of his wrists are visible, and he wears a red sweatband on his left wrist, the one farther from the viewer. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Made it much harder. Models tended to error by not showing both wrists, putting the band on both, changing the persons position so it wasn't the right move (1x), and wrong far arm anatomy (1x). ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:57:40"
+ },
+ "h0271s2": {
+  "idx": 271,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. A floating holographic star map and a dented metal toolbox should sit on opposite sides of the cockpit, one on each side of the image. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Likely need to add the instruction to make it more complex. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:59:18"
+ },
+ "h0645b2": {
+  "idx": 645,
+  "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. In the top-right corner of the header sits a small circular profile avatar photo of a smiling woman shown from the waist up, turned in a three-quarter view so that her left side angles away from the viewer, with both hands resting on a desk in front of her and a slim silver watch on her far left wrist. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "All models messed up on \"her left side facing away from the viewer\", all showed her right side facing away from the viewer. Less advanced models hid hands or forgot the watch.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:03:06"
+ },
+ "h0455u2": {
+  "idx": 455,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three sizes, small, medium and large, and in four colors, emerald green, deep burgundy, midnight navy and burnished gold, with every size appearing in every color exactly once. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Think this is the easiest image in the whole stack, so might be hard to make it challenging. Saying so each appears once might be too much of a hint. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:04:21"
+ },
+ "h0770b2": {
+  "idx": 770,
+  "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861, illustrated with a Union soldier standing beside the entry, turned three-quarters with his right shoulder toward the viewer and both arms visible as he holds his rifle across his chest, a red bandage tied around his left forearm. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No model could both have the person's right shoulder toward the viewer and put the bandage on his left (far arm) forearm. Always put it on whatever the closest arm was. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:06:13"
+ },
+ "h0110s2": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet. On opposite sides of the panel there's a toppled palm tree on one edge and a overturned food truck on the other, framing all the chaos.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Again likely need to state the scene needs to be made more complex in addition to the ambiguous side descriptions. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:07:24"
+ },
+ "h0600u2": {
+  "idx": 600,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering. Accompanying the \"SECURITY KEYS\" label are twelve small flat key icons, every possible pairing appearing exactly once, drawn in one of three colors, vibrant blue, charcoal, or emerald green, and topped with one of four bow shapes, round, square, triangular, or hexagonal.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "One had the targeted mixup and interestingly was the one that did not have an organized layout (either grouping by shape and color). Two messed up from confusion on what the bow meant, creating more keys. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:12:17"
+ },
+ "h0481b2": {
+  "idx": 481,
+  "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. The dad, walking at the right end of the line and facing the viewer, holds his son's hand with his right hand while his left arm swings freely at his side, and he wears a bright yellow wristband on his right wrist, the one clasped in his son's hand. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Instructions were too clear, adding redundancy rather than forcing the model to figure it out.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:13:15"
+ },
+ "h0129s2": {
+  "idx": 129,
+  "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it. A small cartoon rocket ship and a ringed planet should float on opposite sides of the cover, framing the swirling universe between them. Create silhouettes of children at the bottom of the page looking up at the universe. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Same more complexity needed for this kind of target error.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:14:13"
+ },
+ "h0125s2": {
+  "idx": 125,
+  "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. dark brown background to contrast the outfits. On opposite sides of the group, place a tall vase of blush peonies and a stack of cream hardcover books, one on each side. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Only 1 image got the targeted one on each side. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:15:11"
+ },
+ "h0271b2": {
+  "idx": 271,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. The one fixing the panel is turned in three-quarter view toward the viewer, reaching up into the open panel with their right hand while their left hand holds a wrench low at their side, and a glowing red diagnostic band is strapped around their left wrist, the one farther from the viewer. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "A variety of error types: far hand is oriented wrongly, band on wrong wrist, person on wrong side of image (putting wrist on near side arm), wrong hand doing wrong thing. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:18:36"
+ },
+ "h0411u2": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show twelve more of these shoes as the available lineup, each one coming in one of four colorways (electric blue, blazing red, neon yellow, or jet black) and one of three heights (low-top, mid-top, or high-top), so that every colorway appears in every height exactly once. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Maybe needs less spelling out. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:28:49"
+ },
+ "h0411s2": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. A digital race clock should stand on one side of the image, with a photographer crouched holding a camera on the opposite side. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "hardened",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Scene was complex enough to trigger the error, not in the latest model though. The others were at ~50:50.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:30:45"
+ },
+ "h0110u2": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, the trucks coming in four paint colors, red, white, blue and silver, and in three states of damage, barely dented, half flattened and completely crushed, so that every color shows up at every level of wreckage.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Frequent problem with making barely dented cars. Next major error was mixing up the combinatorial desired behavior (repeat colors or damage).",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:33:47"
+ },
+ "h0573u2": {
+  "idx": 573,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Scattered across the glossy floor around her are twelve more pairs of the sandals, every pair different from the others: their leather straps come in four colors, classic brown, jet black, blush pink and metallic gold, and their buckles come in three finishes, polished silver, antique brass and matte black, so that each strap color appears with each buckle finish exactly once.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Lacking pairs, lacking a complete set of the buckles for a given color, some shoes have different colored buckles, invented new buckle color (had 4 colors), ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:37:46"
+ },
+ "h0332s2": {
+  "idx": 332,
+  "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine, a group of three women eating dinner out, a group of four women playing golf. A crescent moon and a vintage alarm clock should frame the banner, placed on opposite sides of it.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Likely not complex enough again, might need to instruct to make the scene more complex in addition to the ambiguous positions.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:37:58"
+ },
+ "h0391s2": {
+  "idx": 391,
+  "prompt": "Create a bold vertical ad that is offering \u201cspring/summer enrollment\u201d to \u201cearn an architectural degree at our esteemed university\u201d accredited by the (NAAB) with the main slogan \u201cDesign Our Future\u201d. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen. Flank the screen with a small potted bonsai tree and a scale model of a sleek glass skyscraper, one on each side of the image. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Messed up sidings once, so might be on the cusp of the complexity threshold. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:38:02"
+ },
+ "h0391s3": {
+  "idx": 391,
+  "prompt": "Create a bold vertical ad that is offering \u201cspring/summer enrollment\u201d to \u201cearn an architectural degree at our esteemed university\u201d accredited by the (NAAB) with the main slogan \u201cDesign Our Future\u201d. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen. Behind the person, a tall glass drafting table holds a glowing scale model of a spiraling skyscraper, and to the left of the table a potted fern with long trailing leaves catches the light from the screen. In front of the screen, a low chrome bench is scattered with loose sketch paper and a coffee mug printed with a tiny blueprint pattern. Flanking the scene, a small hovering construction drone with blinking orange lights and a sleek robotic crane arm holding a steel beam sit on opposite sides of the image, framing the screen between them. To the right of the bench, a stack of thick hardcover architecture books leans against a model of a classical stone column. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Interesting the complexity here did not trigger the problem. Maybe because it is digital art and not photorealistic? Might be interesting to go back through our examples and see if all the ones we spotted this problem on were photorealistic. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:53:03"
+ },
+ "h0411s3": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Just behind him, the other seven sprinters strain in their lanes, their faces twisted with effort, with the closest rival in a red singlet a full stride back on his left. A bright white finish line tape stretches across the track in front of him, held by two officials in navy blazers. Behind the far lanes, a packed grandstand rises with fans waving American flags and holding up phones, and a giant digital scoreboard glowing with a ticking race clock stands to the right of the grandstand. In front of the inside lane, a photographer crouches low with a long-lens camera aimed at the leader. A golden trophy and an oversized stopwatch should sit on opposite sides of the poster, framing the action. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "The two mistakes were having the photographer on the wrong side of the track and having the person holding the finish line also holding the trophy. Trophy and stopwatch were never on the same side and always had the trophy on the left and stopwatch on the right.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:56:31"
+ },
+ "h0600u3": {
+  "idx": 600,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. The dashboard also shows twelve smaller cloud icons, whose outlines are built from either one, two or three rounded lobes, and whose state is shown by an upward upload arrow, a downward download arrow, a sync checkmark, or a diagonal slash marking the cloud as offline. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Cloud icons were all the same 3 lobe structure, except there started to be some less lobed clouds in the most advanced model but no systematic variation. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T12:58:15"
+ },
+ "h0573u3": {
+  "idx": 573,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Around her feet, twelve extra pairs of the sandals are displayed on the tile like precious jewels, differing in how many straps they have, either one, two, or three, and in how worn they are, being brand new and pristine, lightly broken in, well worn with a darkened footbed, or battered and cracked with frayed straps.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No model correctly got the 12 shoes with the specified features.  Typical errors were dropping shoe pairs, only having one shoe of the pair, and not having all the strap variants per worn down type. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:02:26"
+ },
+ "h0125s3": {
+  "idx": 125,
+  "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. dark brown background to contrast the outfits. The women are gathered around a low cream velvet chaise in the center, with one lady perched on its arm and the others standing behind it. A small round brass side table sits to the left of the chaise, holding a stack of linen-bound books and a pale pink ceramic teacup. Behind the group, a sheer blush curtain hangs in soft folds against the dark brown backdrop, catching a warm glow of light. In front of the chaise, a woven jute rug is scattered with a few loose rose petals, and a tall dried pampas grass arrangement in a matte beige vase stands to the right of the group. A tall vase of fresh peonies and a glowing amber candle lantern sit on opposite sides of the cover, framing the women between them. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Most models failed to put the flowers and candle on opposite sides, except for the last model which got 4/4. ",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:04:18"
+ },
+ "h0129s3": {
+  "idx": 129,
+  "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it. Just behind the swirling matter, a faint spiral galaxy glows in soft purples and blues, and to the right of the bright light a cluster of tiny newborn stars sparkles in gold and white. Place a cartoon rocket ship with a red nose cone and a little trail of smoke on one side of the cover and a ringed planet with orange and yellow bands on the opposite side, so the two frame the bright center between them. In front of the ringed planet, a small comet streaks past with a glowing blue tail, and to the left of the rocket ship a friendly crescent moon with a sleepy smile hangs among the stars. Create silhouettes of children at the bottom of the page looking up at the universe. Behind the children, a gentle rolling hill rises against the sky, and to the left of the children a small telescope on a tripod points upward toward the swirling cosmos. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "None messed up the rocket and planet, one didn't put the comet in front of the planet. Digital art again, wondering if that is the issue.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:06:20"
+ },
+ "h0110s3": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet. A toppled In-N-Out Burger sign with its red and yellow arrow bent in half lies just in front of the kiwi, and behind the kiwi a row of palm trees sways with a few of them snapped clean at the trunk. To the left of the palm trees a cracked freeway overpass with traffic stalled on it juts into the frame, and a frightened news van with a satellite dish on its roof is parked to the right of the crushed trucks with a reporter in a blue blazer pointing at the chaos. A lifeguard tower painted bright teal stands on one side of the panel and a giant smashed surfboard with a sunset design sticks out of the ground on the opposite side, so they frame the whole rampage between them. In front of the news van a crowd of tiny screaming people in flip flops runs away, and far behind everything the hazy hills and a pink sunset sky fill the background.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Did get a few trip ups on the sidedness of the early models, but more advanced ones got it. Four put the lifeguard tower on the right side (opposite of stated order, which is interesting). This one is digital art and triggered the issue a modest amount, so it might be that photorealistic images are just inherently more complex, and more likely to trigger the mistake.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:09:03"
+ },
+ "h0110u3": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, and they're in all kinds of bad shape: some are just barely dented, some are crumpled down to about half their height, and some are smashed totally flat like pancakes, and on top of that some are still sitting upright on their wheels, some are tipped over on their sides, some are flipped upside down on their roofs, and some are standing straight up on their tailgates with the nose pointing at the sky.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Think we might of loosened too much here. With the sock example, it was implied/common knowledge that you would get one of each type. With the way things are phrased here, I can't not mark the image correct. As long as there is a mix and reasonabley 12 trucks I think that is valid based on the description.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:15:24"
+ },
+ "h0332s3": {
+  "idx": 332,
+  "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine, a group of three women eating dinner out, a group of four women playing golf. A glowing crescent moon and a vintage alarm clock with its hands pointing past midnight sit at opposite ends of the banner, one on each side, framing the whole collage. Just behind the two women sharing wine, a cozy brick wall strung with warm fairy lights sets the mood, and a small bistro table with a lit candle and a half-empty bottle of red stands in front of them. To the right of the dinner scene, a waiter in a crisp white apron carries a tray of dessert plates, while a potted fern with drooping leaves sits to the left of the diners' table. Behind the golfers, rolling green hills fade into a dusky purple sky, and a golf cart with a striped canopy is parked in front of the putting green. Below the group name, a scattering of confetti and tiny stars drifts across the banner, tying the scenes together.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Moon and clock never switched. Maybe because they are more cartoony objects or because they are harder to confuse with the scenery?",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:17:10"
+ },
+ "h0271s3": {
+  "idx": 271,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. A dented chrome coffee thermos and a small potted alien plant with glowing purple leaves should sit on opposite sides of the image, one on each side. Behind the captain's chair is a huge curved viewport showing a swirling red nebula and a distant ringed planet. To the left of the person fixing the panel is an open toolbox spilling wrenches and coiled wires across the floor, and a little round maintenance robot with one blinking eye hovers just in front of it. The person reading sits on a bench to the right of the captain's chair, with a tall stack of worn paperback books beside them and a flickering holographic star map projected in front of them. A row of blinking console lights runs along the wall behind the bench, and a dangling bundle of cables hangs from the ceiling in front of the viewport. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "One model struggled with the sidings, but the others did not. The one miss from the earliest model was for the star screen being placed behind the person, not in front of.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:20:22"
+ },
+ "h0411u3": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show a lineup of twelve more of the shoes on display, varying in two ways: each one is either a low-cut sprint spike, a mid-top, or a high-top, and each is either brand new and spotless, lightly scuffed, muddy and worn, or laced up tight. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "hardened",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "One didn't impose a sensible ordering and messed up the counts of each, others all got right. Forcing the make them without an obvious order would surely be hard.",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:27:23"
+ },
+ "h0455u3": {
+  "idx": 455,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy emerald green gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three shapes, tall upright cubes, low flat rectangles and slender cylinders, and in four states of unwrapping, from fully sealed with the bow tightly knotted, to the bow loosened and its ribbons trailing, to the lid lifted and tilted to one side, to the lid removed entirely and resting beside the open box. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "series": "hardened",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "This was a cordage error, none of them understood how to make a bow loosened. All were correct shape and unwrapping stages otherwise..",
+  "images": {
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T13:30:12"
+ }
+}

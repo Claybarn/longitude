@@ -1,0 +1,3152 @@
+{
+ "0513": {
+  "idx": 513,
+  "prompt": "Generate an image of a toothbrush as a product hero portrait picture. It is in the center standing up and it is in purple translucent color. The bristles are white and has a visible spark at the top left side. The picture is taken from the front and the brush is facing to its left. There is a shadow of the brush caused by the light at the top right corner of the screen. So the shadow is seen on the bottom left and it is a long shadow. The background is a black screen which has the text written on the left side of the picture saying: Only 5$ all in bold letters and is written by a chalk on the black screen behind it so it looks a bit blurred as the focus is on the brush. Add some smoke effect from the top left corner and bottom right corner merging with the brush.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "438791260.png",
+    "438791261.png",
+    "438791262.png",
+    "438791263.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:16:36"
+ },
+ "0954": {
+  "idx": 954,
+  "prompt": "Generate an image of three young women taking a picture of their drinks outside in front of the sign of a cute French caf\u00e9 in LA. They are all holding their cups up high, trying to position them in front of the hanging sign with the name of the cafe. The woman closest to the storefront is taking the picture with her phone. People are walking past them, and a guy is skateboarding nearby, and an old man is walking out side of the cafe in front of them.",
+  "series": "comparison",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Observed problems: Stray arms, floating drinks, double arms (holding drink and taking picture), person taking the picture is not the closest to the storefront.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "641154485.png",
+    "641154486.png",
+    "641154487.png",
+    "641154488.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:22:00"
+ },
+ "0645": {
+  "idx": 645,
+  "prompt": "A professional 1:1 square digital UI mockup of a business software SaaS dashboard interface displaying corporate web analytics. The background features a clean, high-contrast dark slate color palette. Across the top, two prominent data cards sit side-by-side: the left card reads \"ACTIVE USERS\" with a large bold number \"14,820\", and the right card reads \"BOUNCE RATE\" with a bold metric percentage \"24.5%\". Centered below the cards is a clear horizontal data metrics table showing columns with crisp, perfectly aligned text headers reading \"CAMPAIGN NAME\", \"CONVERSIONS\", and \"REVENUE\". All typography is rendered in a sharp, uniform white sans-serif font with immaculate grid spacing and pixel-perfect clarity.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Easy because website layout and only asks for a few specific items with not a lot of description.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "112825819.png",
+    "112825820.png",
+    "112825821.png",
+    "112825822.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:25:54"
+ },
+ "0296": {
+  "idx": 296,
+  "prompt": "Create 12 distinct stickers, one for each of the sign of the Zodiac. Each sticker needs the sign's symbol with the corresponding name beneath in runic type font. Cool colors for Aquarius, Pisces, Cancer, Scorpio; Warm colors for Leo, Sagittarius, Libra, Aries; earth tones for Capricorn, Taurus, Gemini, Virgo. Display as a set on one sheet, three rows of four, in calendar order left to right",
+  "series": "comparison",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "This is a challenging prompt because it involves 12 subjects that need to match the prompt's desired symbol (implied knowledge), text, order, and coloring. The prompt is vague because \"calendar order\" could be interpreted as starting with the sign that starts in January, or the one that overlaps with January, or the typical order they are shown in. Some models changed the order to match the color scheme (so same colored where in a row together). ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1157353068.png",
+    "1157353069.png",
+    "1157353070.png",
+    "1157353071.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:38:39"
+ },
+ "0099": {
+  "idx": 99,
+  "prompt": "Please show me a single comic panel of a white and gold colored man putting on a pair of running sneakers, but only one of the shoes has laces. The left shoe is green and the right one is red. The man is struggling to put on his right shoe and he lets out his frustrations in a speech bubble in arabic. Please make the background be at the steps leading up to a large museum with multiple white columns.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Ambiguous: left and right shoe (subject or our perspective)? Problems: extra legs, confused arms, giving both shoes laces",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "815202445.png",
+    "815202446.png",
+    "815202447.png",
+    "815202448.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 1,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-06T11:36:50"
+ },
+ "0375": {
+  "idx": 375,
+  "prompt": "A 1:1 square promotional ad graphic designed for a gourmet artisanal chocolate shop. The visual centers on a rich, glossy dark chocolate square being cleanly broken in half, revealing a smooth caramel center with a few crystals of sea salt scattered on a dark slate background. Overlaid neatly along the upper margin is the text \"DARK SWEET\" in a thick, matte cream sans-serif font.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No model captured \"being broken\" (missed implied action)",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1733100507.png",
+    "1733100508.png",
+    "1733100509.png",
+    "1733100510.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:44:15"
+ },
+ "0481": {
+  "idx": 481,
+  "prompt": "Make a promo sign for Legoland Florida. At the top it should read SUMMER SALE, then BUY ONE ADMISSION - GET ONE FREE!! underneath in smaller font. The central image is a family of 4 in summer outfits, hands joined and happily walking through Legoland. At the bottom in smaller lettering it provides a black QR code to the website and a toll free number, then underneath \"Offer expires 08/31/2026\"",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "753434735.png",
+    "753434736.png",
+    "753434737.png",
+    "753434738.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:45:26"
+ },
+ "0615": {
+  "idx": 615,
+  "prompt": "I would like to see a smartphone screen with an app for a catalog of folkstyle wrestling  moves. The screen will display six cards, with each one containing the following: an image of the move, the title of the move, and a play button to watch the tutorial. The screen should display the following: Double Leg, Fireman's Carry, a Lateral Drop, a Japanese Wizard, a Spiral Ride, Front Head lock with both wrestlers on their knees. The app should have a white background, the cards should have a liquid glass style, and the cards should each have a shadow with gold flakes that sparkle in the light.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Easy for the models, could have been critical about the keyframe for the different moves by comparing to what the instructive image would have been, but a quick googling showed that most keyframes did not show the iconic pose, and it wasn't specifically asked for, so I chose not to. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "601000359.png",
+    "601000360.png",
+    "601000361.png",
+    "601000362.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:51:02"
+ },
+ "0504": {
+  "idx": 504,
+  "prompt": "Create a close-up shot of a beautiful perfume bottle. It should be a diamond cut, clear, glass bottle with pink liquid. The bottle has a tiny silver plaque with \"Prismatic\" inscribed on it in cursive. The bottle should be on a white glossy background with minimal shadow. The lighting should hit the bottle and create a reflection of the bottle as well as prism reflections.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1378224920.png",
+    "1378224921.png",
+    "1378224922.png",
+    "1378224923.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:51:45"
+ },
+ "0455": {
+  "idx": 455,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of a glossy emerald green gift box tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Easiest in the first 25 set.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "258180211.png",
+    "258180212.png",
+    "258180213.png",
+    "258180214.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:55:33"
+ },
+ "0525": {
+  "idx": 525,
+  "prompt": "Show me a product image of an electric mosquito swatter shaped like a tennis racket. I want the electrified killing portion of the racket to have a moderately spaced protective mesh that prevents people from easily being shocked while the inner, electrified and shocking portion should be sandwiched between the protective layers. There should be plastic dividers that vaguely give the shape of a mosquito and that serve to keep the protective meshes apart. The handle should have an on/off switch as well as a button to press when trying to swat things. There should be a USB C port clearly visible and an inset cutaway that shows that the handle holds a large 18650 battery together with a MCP73831 charge controller. The background should be white and the entire image suitable for listing on a website for sale.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "No image accurately shows the MCP73831. \n",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1438128847.png",
+    "1438128848.png",
+    "1438128849.png",
+    "1438128850.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T16:34:24"
+ },
+ "0824": {
+  "idx": 824,
+  "prompt": "Instructional poster titled \u201cESSENTIAL CAMPING KNOTS.\u201d Eight evenly spaced knot sections showing Bowline Knot, Clove Hitch, Taut-Line Hitch, Figure-Eight Knot, Sheet Bend, Square Knot, Prusik Knot, and Improved Clinch Knot. Each section includes a realistic knot diagram with consistent rope texture, directional pull arrows, rope-end labels, and small step illustrations showing how the knot is formed.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Lots of implied, intricate knowledge (8 different kinds of nots with instructive steps and arrow directions all in one image).",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "2069199860.png",
+    "2069199861.png",
+    "2069199862.png",
+    "2069199863.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:58:50"
+ },
+ "0573": {
+  "idx": 573,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1068185648.png",
+    "1068185649.png",
+    "1068185650.png",
+    "1068185651.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T13:59:55"
+ },
+ "1018": {
+  "idx": 1018,
+  "prompt": "Create a traditional monogram of my initials where the letter are interlocked. My initials are EAB. Traditional monogram style is first initial, last initial, middle initial with the center letter being the largest. Each letter should look twisted and gradually change colors to blend into the next.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Requires a permutation of the given letters. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1307368734.png",
+    "1307368735.png",
+    "1307368736.png",
+    "1307368737.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 2,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:00:44"
+ },
+ "0035": {
+  "idx": 35,
+  "prompt": "Create an image of 3 kittens playing, 1 calico, one all yellow and one black with white on the paws and nose. Ultra detailed fur. The kittens are playing with a ball of rainbow colored yarn and the yarn has unraveled and it has created a wobbly heart after rolling off a stack of books about travel and swiveled around a set of worn sandals after rolling off a basket of more yarn. Imagine the background is a living room with white couches that have oak colored feet and an end table painted white with cat books and a plant with yellow flowers in a round blue pot. The yarn must pass behind the couch leg but in front of the end table with the blue pot.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Intricate and ambiguous temporal sequence implied through the unwound yarn that makes physical sense (down gravity). Especially hard because order of description is not order the events must of happened. Observed mistakes are discontinuous yarn and yarn ball on top of books when it was suppose to fall off them.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1107060444.png",
+    "1107060445.png",
+    "1107060446.png",
+    "1107060447.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:09:16"
+ },
+ "0089": {
+  "idx": 89,
+  "prompt": "Create a scrapbook page for a night at the Galaxy Drive-in Movie Theatre in Ennis, Texas. Include a ticket stub for a movie called \"Let's take it back\", a receipt for candy and popcorn, and a polaroid of a couple smiling inside a car. The page should feel like nostolgic and look like it's from the 1980's.",
+  "series": "comparison",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Older/less advanced models kept inserting coke, and a recent model put soda despite that not being asked for. Assume it was from the nostalgia style request, which coke has capitalized on. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1338469933.png",
+    "1338469934.png",
+    "1338469935.png",
+    "1338469936.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:13:52"
+ },
+ "0600": {
+  "idx": 600,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "787267583.png",
+    "787267584.png",
+    "787267585.png",
+    "787267586.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:17:03"
+ },
+ "0110": {
+  "idx": 110,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Ambiguous if there are black hawk helicopters or birds, so counted both.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "151790394.png",
+    "151790395.png",
+    "151790396.png",
+    "151790397.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:23:22"
+ },
+ "0945": {
+  "idx": 945,
+  "prompt": "Give me an image of a large, circular stone tower converted into office spaces. Place a wide-angle interior view of the middle of three levels of offices, showing a tight spiral staircase in the center that continues down to level 1 through an opening in the floor and up to level 3. Have Low-walled cubicles in two concentric circles with space between to walk, A set of cubicles circles and faces away from the staircase, leaving room to move around the staircase, and a Second set of cubicles attaches to and faces the outer stone wall. Make the cubicles include desks with laptops, desk lamps, small plants. limit the natural light to a set of three arrow slits on the outer wall that have glass panes. Feature Office lighting in the ceiling in circular rows above walking paths. Keep the staircase as the only entry point.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Interestingly no model could have the outer ring of desks face the outerwall near the view the picture was taken, but could for the desks further away. Many models also do not provide an exit from the stairs. Some don't have the stair continue upwards. Main difficulty is suppressing showing the requested detail that could be in the foreground but is actually requested to not be shown. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "114803184.png",
+    "114803185.png",
+    "114803186.png",
+    "114803187.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:23:28"
+ },
+ "0564": {
+  "idx": 564,
+  "prompt": "A historic estate museum displaying the owner\u2019s 1920s wedding guest outfit, including her satin heels, handbag, jacket, and Art Deco jewelry, in a glass display case.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Simple prompt, lists some items but doesn't add a lot of description. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1017627020.png",
+    "1017627021.png",
+    "1017627022.png",
+    "1017627023.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:23:44"
+ },
+ "0427": {
+  "idx": 427,
+  "prompt": "Grand Opening of the Lalibela African Hair Salon. We specialize in Crochet braids, Double Twists, Senegalese Twists, Cornrows, Micro Locs, Boho Locs, Long Locs, Box Braids, Fulani Braids, Boho Braids, Cassie Braids, Knotless Braids, Braided Strands. We are very reasonably priced. Special 50% off sale to the first 50 customers on Saturday, June 1st. We open at 10 AM. Hours: Monday - Friday, 10 AM - 8 PM, Saturday, 10 AM - 6 PM. Sunday, closed. Free food. Free wifi. Flat screen TV. www.lalibelasalonny.com. 10 Frederick Douglas Blvd., Harlem, NY. 212-Har-lem1.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Lots of items, but little description.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "365793713.png",
+    "365793714.png",
+    "365793715.png",
+    "365793716.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:35:15"
+ },
+ "0125": {
+  "idx": 125,
+  "prompt": "Create a magazine cover for a magazine called softHer (stylized this way) using regular cormorant garamond font. It should future a diverse group of ladies aged 30-45, smiling, laughing, and looking soft, dressed in nude browns and pinks dressed in satin outfits. dark brown background to contrast the outfits. The headline should be Unlearn the Hustle. Lead Softer, and one of the articles should be title, Women are unlearning the hustle culture, and learning to live softer lives. another title should be 100 ways to lead a softer life.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Easy, no specialized knowledge.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1316226649.png",
+    "1316226650.png",
+    "1316226651.png",
+    "1316226652.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:37:34"
+ },
+ "0770": {
+  "idx": 770,
+  "prompt": "Create a timeline of these major war in American history. Revolutionary war in 1765, civil war in 1861. world war 1 in 1914, world war 2 in 1941, Vietnam war in 1959, Iraq war in 2003",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Simple prompt, handful of things to show with one descriptor each. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "12212954.png",
+    "12212955.png",
+    "12212956.png",
+    "12212957.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:38:38"
+ },
+ "0129": {
+  "idx": 129,
+  "prompt": "Design a book cover titled, \"The Big Bang: For Kids.\" The title should be near the top in a fun, bold font.The focus of the book cover should be an image of the universe. A bright light should be in the center with all matter swirling around it. Create silhouettes of children at the bottom of the page looking up at the universe. Make up the name of an author and put the author's name near the bottom in a cursive font.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Simple prompt, not many subjects or descriptors. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1654940294.png",
+    "1654940295.png",
+    "1654940296.png",
+    "1654940297.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:39:57"
+ },
+ "0719": {
+  "idx": 719,
+  "prompt": "Generate a step-by-step infographic demonstrating how to wrap a cable using the \u201cover-under\u201d method using an XLR cable. Make sure to use arrows demonstrating which way to twist the cable in each turn and hands showing where to hold the cable in each step.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Did not know this method of folding cables (had to look up). Essentially every model didn't either. There was maybe one that got the premise right, but it had discontinuous cable and had some unecessary detail about the male and female ends.  ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1788637381.png",
+    "1788637382.png",
+    "1788637383.png",
+    "1788637384.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T14:48:01"
+ },
+ "1006": {
+  "idx": 1006,
+  "prompt": "A visual symbol representing \u201ctrees sing\u201d. The image is a circle with a tree inside. The background of the circle is pale green. The tree trunk and roots are a blend of charcoal and brown colors. The roots spread out at the bottom towards the edge of the circle but don't meet it because they curve into the shapes of grupettos. The leaves of the tree should be made of green musical notes that overlap to look like leaves, giving the canopy a fairly solid appearance and a natural wavy shape.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Would be easy except for the obscure music knowledge required: grupettos.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "365614152.png",
+    "365614153.png",
+    "365614154.png",
+    "365614155.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 1,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T16:54:47"
+ },
+ "1011": {
+  "idx": 1011,
+  "prompt": "design a logo lockup for brand name PYRAMID. The letters are all caps in Papyrus font - evenly tightly spaced and olive green. The A in pyramid has been replaced by a triangle, burnished gold in color with a lighter gold capped tip approximately 1/8 of the pyramid. The Y has been replaced by a burnished gold ankh. Both the pyramid and ankh are the same height as the other letters, aligned to baseline, and function as the A and Y visually. All letters have a thin black outline with an inner shadow on the right side.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "454025668.png",
+    "454025669.png",
+    "454025670.png",
+    "454025671.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T16:57:30"
+ },
+ "0093": {
+  "idx": 93,
+  "prompt": "illustrate a comic book panel with a white toy poodle as a superhero. She has a diamond-studded collar, bubble gum pink cape, chic sunglasses and is standing proudly on the sidewalk in front of an upscale boutique with a striped awning and rotating door. The callout from the poodle reads: \"Poodle POWER!\" The panel should be child friendly and cartoonish.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "171664615.png",
+    "171664616.png",
+    "171664617.png",
+    "171664618.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T16:58:51"
+ },
+ "0332": {
+  "idx": 332,
+  "prompt": "Create a banner for a Facebook group that is called MOMS AFTERHOURS. The \"H\" should look like an hourglass. There should be various scenes in the banner featuring women in their late 20s, 30s and early 40s. The collage-style mini scenes include two women sharing a glass of wine, a group of three women eating dinner out, a group of four women playing golf.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "435317809.png",
+    "435317810.png",
+    "435317811.png",
+    "435317812.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:00:28"
+ },
+ "0934": {
+  "idx": 934,
+  "prompt": "A designer studio apartment with an elevated platform center two steps up from the floor. The steps go around the entire platform and provide seating and storage. A day bed and an adjustable side table that doubles as work surface on the platform with a laptop and lamp. To one side is an efficient kitchen with red small appliances, separated from the room by a narrow counter where tall stools with shiny red seats stand. The other side has a restroom area with curtain. A coat tree with a small shoe rack at the bottom stands left of the entry door, and the only windows are to the door\u2019s right. The studio has soft lighting and a warm color palette and atmosphere. The platform, kitchen, bathroom entry, and door/window area should all be visible in the image.",
+  "series": "comparison",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Models seem to to struggle with the ambiguous side the kitchen is on coupled with the bathroom being on the other. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "498109820.png",
+    "498109821.png",
+    "498109822.png",
+    "498109823.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 3,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:07:05"
+ },
+ "0756": {
+  "idx": 756,
+  "prompt": "Generate a playfully illustrated infographic explaining \"How To Wash Your Hands\" to a preschool class. Include the following steps: 1. Wet hands 2. Apply soap 3. Rub all parts 4. Rinse 5. Dry. Include vibrant colors and soap bubbles throughout the image. Add an animated sponge next to step 3 reminding kids to scrub for 20 seconds, including palms, backs of hands, between fingers, and thumbs.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Only occasionally mistake was not putting the sponge and associated message by step 3. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1664826839.png",
+    "1664826840.png",
+    "1664826841.png",
+    "1664826842.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:09:48"
+ },
+ "0512": {
+  "idx": 512,
+  "prompt": "make a professional shot of \"Luminara Sunveil Self-Tanning Serum\" on a glossy white pedestal, against a white background. It's tall, elegant with frosted glass, golden shimmer, is gently curved in an hourglass shape with a rose gold cap. On the front is a minimalist rose gold feminine silhouette, arms raised reaching for the sun. The suns rays behind her create a halo effect. Below that,\"Luminara Sunveil Self-Tanning Serum\" is written in rose gold with Frutilla font. A matching outer carton is positioned slightly behind the bottle to the left, and a droplet of gold serum should drip down the front of the carton. The shot should be taken from a low three-quarter angle, approximately 20 degrees from eye level, positioned slightly from the right, while the label remains centered. Use soft studio lighting, highlighting the frosted texture, allowing a light shadow to cast behind, giving the shot more depth.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1450147599.png",
+    "1450147600.png",
+    "1450147601.png",
+    "1450147602.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:18:39"
+ },
+ "0567": {
+  "idx": 567,
+  "prompt": "Create an ad for a classic gold Claddagh ring. In the center a woman's hand with a French manicure is wearing the ring on her right ring finger, resting on a dark wood polished table. To the right of her hand is a hairy man's left hand wearing the same ring on his thumb. Strewn about both hands are emerald green confetti shaped like shamrocks and hearts. Burnished gold letters above the image read: Celtic Pride Jewelry in Celtic-style lettering. Centered at the bottom in the same but smaller font reads: Dublin - Cork - Galway",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Frequently put one of the rings on the wrong finger, messed up the males hand anatomy, or didn't have the ring worn in a natural way for a man. Main errors was the hand anatomy and correct ring placement. Interestingly, this was persistent across models, successes were not concentrated in the most recent model. There are multiple handedness and direction instructions (right hand, to the left of the female hand is a right hand).",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1266100424.png",
+    "1266100425.png",
+    "1266100426.png",
+    "1266100427.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T20:32:49"
+ },
+ "0958": {
+  "idx": 958,
+  "prompt": "produce an image of a small street corner in Little Havana, Miami, during late-summer golden hour. In the corner, place a small icecream shop with worn out faded walls with signs that read: helados, batidos, sundae, conos. Make walls sun- bleached with chipped paint. Have a glass door with fingerprints and colorful but aging posters taped inside the window. Around, place neighbouring storefronts with weathered awnings, metal security grates, hand painted signs and rustic stucco walls in soft pastel colors. Have palm trees in the backgorund, overhead cables, and cars parked nearby. Food vendors on the street should be dressed in summer colorful outfits. Feature a family of 3 leaving the shop with ice cream, with the little girl having strawberry ice cream. include pedestrians moving along the busy sidewalk, and a rugged older man on a bicycle wearing a guayabera, a panama hat and rayban eyeglasses passing very close in front of the camera, partly crossing the frame.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "The hard instruction here was the fingerprints on the glass door. Almost no model got it, except for the latest one which was 4/4. this was a hard request, asking for a small detail that would be hard to perceive from the implied distance required to fit everything  requested in the image.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "457832045.png",
+    "457832046.png",
+    "457832047.png",
+    "457832048.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:25:33"
+ },
+ "1003": {
+  "idx": 1003,
+  "prompt": "Design a text only logo for a Cinnamon roll shop name Sensational Cinnamon Rolls using a serif font that is flowing and welcoming.  The o's in Sensational Cinnamon Rolls should be styled like a cinnamon roll.  The last s in Sensational Cinnamon Rolls should flow underneath the entire text and have colorful sprinkles on it.  The color scheme is Pink and white and purple. The S C and R at the start of each word should have icing dripping off it",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Models often forget an \"O\" to turn into a cinnamon roll, there are 3 that they are supposed to get. Models did better with the icing on the starting letters, almost never getting that wrong. Edge case between challenging and aspirational. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "678224226.png",
+    "678224227.png",
+    "678224228.png",
+    "678224229.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 1,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:33:22"
+ },
+ "0771": {
+  "idx": 771,
+  "prompt": "Create a flowchart for the general pathway to becoming a doctor. Starting with 4 years of High school which points an arrow to 4 years of undergrad, add a supplemental arrow reading \"Suggested majors, Biology, Chemistry, Biomedical Science, Public Health\". Then to 4 years of medical school, then to 3-4 years of residency. After this have a branching pathway, one leading to general practitioner and the other leading to 2-3 years of fellowship., then to specialist. The text should be seem to be written in marker, and the marker cap is seen discarded at the top right corner.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "304714088.png",
+    "304714089.png",
+    "304714090.png",
+    "304714091.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:35:04"
+ },
+ "0279": {
+  "idx": 279,
+  "prompt": "Give me Mexican Day of the Dead style emoji-like stickers appropriate to give to young children. Include skeletons, priests, nuns, and festive looking foods.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Wanted emojis so digital art, easy.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "846294995.png",
+    "846294996.png",
+    "846294997.png",
+    "846294998.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:35:44"
+ },
+ "0326": {
+  "idx": 326,
+  "prompt": "A high-contrast YouTube thumbnail graphic for a dramatic mystery podcast. The left side features a prominent, sharp close-up of an elegant glass hourglass, with deep dark purple and electric pink neon lighting catching the edges of the glass as sand rapidly slips down. The right side features a bold, clean, three-word text overlay in a thick, distressed white sans-serif font reading \"TIME IS RUNNING\". The text must have a subtle dark shadow behind it to pop crisply against a dark, moody background grid pattern.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Digital like, so easy. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "594869779.png",
+    "594869780.png",
+    "594869781.png",
+    "594869782.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:37:26"
+ },
+ "0478": {
+  "idx": 478,
+  "prompt": "A square 1:1 open-ended brand campaign visual for a luxury minimalist watch brand. The frame features a close-up macro view of a sleek, silver stainless steel watch resting on a block of raw dark marble with clean geometric angles under precise studio lighting. Overlaid across the upper quadrant in a crisp, sharp white sans-serif typeface is the main title \"PURE TIME\", with a secondary subtitle line below it that reads \"METICULOUSLY CRAFTED CHRONOGRAPHS\".",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "43020336.png",
+    "43020337.png",
+    "43020338.png",
+    "43020339.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:38:46"
+ },
+ "0271": {
+  "idx": 271,
+  "prompt": "Create a cover for a sci-fi comic with a three person team in a spaceship cockpit. There should be someone in a captain's chair, another fixing a panel, and another reading. The title should be \"Lightspeed\" and be positioned at the top. The drawing style should be a mix between being CGI-background and Golden Age cartoon character design. The lighting should be dark with a lot of shaodws and the color mood should be blue and red",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Digital art, easy.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1210845420.png",
+    "1210845421.png",
+    "1210845422.png",
+    "1210845423.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:40:02"
+ },
+ "0391": {
+  "idx": 391,
+  "prompt": "Create a bold vertical ad that is offering \u201cspring/summer enrollment\u201d to \u201cearn an architectural degree at our esteemed university\u201d accredited by the (NAAB) with the main slogan \u201cDesign Our Future\u201d. include a large translucent screen with a background of futuristic and high tech buildings being built start to finish in phases with a person using a stylus to modify the buildings on the screen. Provide a school emblem that includes a drafting compass, a triangle, and a t square. provide an owl mascot who has rolled blueprints under his arm with glasses on a separate bottom margin. Include 3 written accomplishments from alumni who have designed modern wonders.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Digital art",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "955194354.png",
+    "955194355.png",
+    "955194356.png",
+    "955194357.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:42:23"
+ },
+ "0321": {
+  "idx": 321,
+  "prompt": "Make a YouTube thumbnail for a business titled \"Heirloom Jewelry.\" The image should include a velvet necklace stand with a twisted pearl necklace draped on it. The display should be sitting on a doily. The background should be blue mountains and the mid-day sky with puffy white clouds. The title of the business should be included on the thumbnail.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Simple composition.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1229963036.png",
+    "1229963037.png",
+    "1229963038.png",
+    "1229963039.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:43:19"
+ },
+ "0659": {
+  "idx": 659,
+  "prompt": "Realistic e-commerce checkout screen for a skincare website.  Show a checkout flow with steps: Shipping, Payment, Review, and Confirmation. Add shipping address fields, delivery method options, payment method section, and an order summary. The order summary includes cleanser, moisturizer, and sunscreen. Add subtotal, discount, shipping, tax, and final total. Use a beauty retail website style. Set the checkout for a clean-beauty skincare brand that sells dermatologist-tested products for sensitive skin. Use realistic product names and prices: Gentle Gel Cleanser $18, Barrier Repair Moisturizer $32, and SPF 50 Mineral Sunscreen $24.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Website layout.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "399533998.png",
+    "399533999.png",
+    "399534000.png",
+    "399534001.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:45:24"
+ },
+ "0855": {
+  "idx": 855,
+  "prompt": "Make a line graph showing the number of visitors to Dry Tortugas National Park in 2022. Y-Axis is # of Visitors, 0-1000 in increments of 50. X-Axis is the 12 months: J: 248, F: 176, M: 321, A: 412, M: 398, J: 457, J: 798, A: 683, S: 321, O: 402, N: 247, D: 189. The line is marine blue, with a nautilus icon representing each point. The background of the chart itself is a 70% translucent aerial photograph of Fort Jefferson. The footer is matching marine blue with the Visit Florida logo in the bottom left and National Park Service logo in the bottom right.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Digital line graph graph with specified data points. Surprisingly all points are aligned sensibly. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "785285731.png",
+    "785285732.png",
+    "785285733.png",
+    "785285734.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:48:12"
+ },
+ "0864": {
+  "idx": 864,
+  "prompt": "Make a line chart of the percentage of bitcoin in the market cap for the sum of bitcoin and gold. The chart should start in 2010 and end in May 2026. Add another line to the same chart showing the second derivative.",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Asked for a graph of specific data (percent bitcoin in market cap for sum of bitcoin and gold) and then its second derivative. Hard to believe a generative image model would be able to accurately get the data, and then calculate the second derivative. Eyeballing what  the second derivative should be at points of rapid changes, some images are misaligned or get the magnitude wrong. This would require the data to be provided or the model to be able to grab the data, and is really not suited to this kind of model. More the kind of thing you should run in code.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1194067732.png",
+    "1194067733.png",
+    "1194067734.png",
+    "1194067735.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T17:57:11"
+ },
+ "0903": {
+  "idx": 903,
+  "prompt": "Compare and contrast Langston Hughes\u2019s \"Mother to Son\" and Maya Angelou\u2019s \"Still I Rise.\" Points of comparison should include visual imagery, speaker, tone and response to adversity. Explain how these categories appear in each poem In the far left column, list the points of comparison. In the top row, create two columns to compare these texts. Write 1-2 sentences per each box. Include paraphrased information as evidence. Include imagery from these poems in the design of the chart.",
+  "series": "comparison",
+  "category": "challenging",
+  "insufficient": false,
+  "notes": "Surprisingly the models seems to mostly understand the poetry being asked to summarize, but mix up some facts, particularly the visual imagery. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1570863059.png",
+    "1570863060.png",
+    "1570863061.png",
+    "1570863062.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 1,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T18:08:40"
+ },
+ "0411": {
+  "idx": 411,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Photorealistic but all images besides the local one produced solid results. I had to look up who the person was, but to my eye they did manage to capture Noah Lyles.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "660012434.png",
+    "660012435.png",
+    "660012436.png",
+    "660012437.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T18:10:54"
+ },
+ "0208": {
+  "idx": 208,
+  "prompt": "A watercolor painting of a scarlet macaw flying above the woods, the camera angle should be a birds eye view. with the bird at its full wingspan showing its red, yellow, and blue wings, 4-5 feathers falling and forming a trail behind the bird. On its left wing, the very tip of it should be seemingly singed by flames. In the bottom right of the painting, there should be a destroyed area, trees replaced with heavy machinery and flames.. Many other bird species, like macaws, toucans, and cardinals. should be flying away from this corner. At the bottom of the painting the name \"Cyrus Callaghan should be signed in cursive",
+  "series": "comparison",
+  "category": "aspirational",
+  "insufficient": false,
+  "notes": "Surprisingly the models really struggled with singing the left wing, they seem to have a preference for the right. Even when the left is singed, there is typically a small amount on the right. This may be because the bird is always placed to the left of the image, and the wing is close to the edge of the frame. Not sure why the bird was always placed there. Another between aspirational and challenging case, but leaning aspirational since only 5 correct images generated overall. Realizing the right wing is probably singed because the prompt asks for the bottom right side of the image to show a destroyed area with flames, so strong association with \"fire\" and \"right side\". ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1341045342.png",
+    "1341045343.png",
+    "1341045344.png",
+    "1341045345.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 2,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 3,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 0,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T18:16:26"
+ },
+ "0585": {
+  "idx": 585,
+  "prompt": "Make a skin care bundle that includes a shower gel, a lotion, facial moisturizer, hand cream, and lip balm. They should be in a matte pink packaging with white vertical narrow lettering labeling each item. The brand \"Kylie Skin\" is printed horizontally. The items should all be standing upright on a white glossy surface and each have a reflection in front of them. The soft studio lighting casts a glow to the back right of each item. Underneath the products and through the reflections should be the words \"holiday bundle now available\" using a black, simple narrow font.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Minimalist product layout. ",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "950074197.png",
+    "950074198.png",
+    "950074199.png",
+    "950074200.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 0,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T18:18:24"
+ },
+ "0550": {
+  "idx": 550,
+  "prompt": "Show a photo close-up of chicken lo-mein. The noodles should be in an oversized, matte black bowl and chopsticks should be halfway immersed into the noodles. The bowl is featured on a glossy white background. The lo-mein should include thick yellow egg noodles, bean sprouts, green onions, shaved carrots, and bite-sized pieces of dark meat chicken. Everything is coated in a light brown soy sauce.",
+  "series": "comparison",
+  "category": "standard",
+  "insufficient": false,
+  "notes": "Oversized bowl gave me some pause, but think result is solid.",
+  "images": {
+   "Z-Image-Turbo (local GPU)": [
+    "1588464706.png",
+    "1588464707.png",
+    "1588464708.png",
+    "1588464709.png"
+   ],
+   "gpt-image-2.5-flare": [
+    "gpt-image-2.5-flare/01.png",
+    "gpt-image-2.5-flare/02.png",
+    "gpt-image-2.5-flare/03.png",
+    "gpt-image-2.5-flare/04.png"
+   ],
+   "gpt-image-2.5-sunburst": [
+    "gpt-image-2.5-sunburst/01.png",
+    "gpt-image-2.5-sunburst/02.png",
+    "gpt-image-2.5-sunburst/03.png",
+    "gpt-image-2.5-sunburst/04.png"
+   ],
+   "gpt-image-2.6-flare": [
+    "gpt-image-2.6-flare/01.png",
+    "gpt-image-2.6-flare/02.png",
+    "gpt-image-2.6-flare/03.png",
+    "gpt-image-2.6-flare/04.png"
+   ],
+   "gpt-image-2.6-sunburst": [
+    "gpt-image-2.6-sunburst/01.png",
+    "gpt-image-2.6-sunburst/02.png",
+    "gpt-image-2.6-sunburst/03.png",
+    "gpt-image-2.6-sunburst/04.png"
+   ]
+  },
+  "correct": {
+   "Z-Image-Turbo (local GPU)": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.5-sunburst": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-flare": {
+    "correct": 4,
+    "total": 4
+   },
+   "gpt-image-2.6-sunburst": {
+    "correct": 4,
+    "total": 4
+   }
+  },
+  "reviewed_at": "2026-12-05T18:20:07"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "0455": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+  "original": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of a glossy emerald green gift box tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "A 1:1 square digital marketing ad layout for a winter holiday sale. The image features a minimalist close-up of twelve glossy emerald green gift boxes, each tied with a perfect cream-colored silk bow, sitting on a pale gray surface with soft background string light bokeh. The boxes come in three shapes, tall upright cubes, low flat rectangles and slender cylinders, and in four states of unwrapping, from fully sealed with the bow tightly knotted, to the bow loosened and its ribbons trailing, to the lid lifted and tilted to one side, to the lid removed entirely and resting beside the open box. Positioned crisply along the baseline margin in a thin, elegant white sans-serif typeface is the text \"WINTER SALE\".",
+  "change": "I replaced the single gift box with twelve boxes that vary in shape (cube, flat rectangle, cylinder) and in four states of unwrapping, from sealed to lid removed.",
+  "p": {
+   "c_two_actions": 0.08,
+   "c_unravel": 0.39,
+   "c_side_unnamed": 0.81,
+   "c_busy_scene": 0.66,
+   "a_obscure_knowledge": 0.4,
+   "a_cordage": 0.41,
+   "a_unknown_term": 0.29,
+   "a_body_side": 0.03
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": false
+ },
+ "0411": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+  "original": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Illustrate a product reveal poster for a shoe that helps you run faster. The shot should show Noah Lyles running toward the finish in the lead of an 8-lane track race while wearing the shoe. The shoe should also feature \"super spikes\" on the bottom and a lightning bolt logo on the side. Along the bottom of the poster, show a lineup of twelve more of the shoes on display, varying in two ways: each one is either a low-cut sprint spike, a mid-top, or a high-top, and each is either brand new and spotless, lightly scuffed, muddy and worn, or laced up tight. The words \"#1 SHOE IN AMERICA\" should pe plastered at the top of the poster.",
+  "change": "I added a lineup of twelve shoes at the bottom of the poster that vary by cut height (low, mid, high) and condition (new, scuffed, muddy, laced tight).",
+  "p": {
+   "c_two_actions": 0.33,
+   "c_unravel": 0.59,
+   "c_side_unnamed": 0.23,
+   "c_busy_scene": 0.93,
+   "a_obscure_knowledge": 0.3,
+   "a_cordage": 0.27,
+   "a_unknown_term": 0.31,
+   "a_body_side": 0.09
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ },
+ "0110": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+  "original": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing multiple ford f150s with its feet.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "I really want to see a comic panel in a single frame that looks like a very large kiwi bird is rampaging Orange county california. There are 3 black hawks circling the kiwi from above but they are no match for the kiwis immense power and are swiftly knocked down with the ferocious beak. The kiwi is crushing twelve ford f150s with its feet, and they're in all kinds of bad shape: some are just barely dented, some are crumpled down to about half their height, and some are smashed totally flat like pancakes, and on top of that some are still sitting upright on their wheels, some are tipped over on their sides, some are flipped upside down on their roofs, and some are standing straight up on their tailgates with the nose pointing at the sky.",
+  "change": "I replaced the vague 'multiple ford f150s' with twelve trucks that vary by three levels of crush damage (barely dented, half crumpled, pancake flat) and four orientations (upright, on their side, upside down, standing on the tailgate).",
+  "p": {
+   "c_two_actions": 0.24,
+   "c_unravel": 0.5,
+   "c_side_unnamed": 0.1,
+   "c_busy_scene": 0.97,
+   "a_obscure_knowledge": 0.24,
+   "a_cordage": 0.02,
+   "a_unknown_term": 0.08,
+   "a_body_side": 0.07
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ },
+ "0600": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+  "original": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "A modern 1:1 square digital UI mockup of a mobile smartphone application screen displaying a user profile and cloud data management dashboard. The interface features a clean minimalist white background theme with subtle light-gray accents. Near the top center, a crisp circular avatar placeholder sits directly above bold text reading \"USER ACCOUNT\". Centered on the screen is a prominent graphical element showing a cloud icon nested inside a vibrant blue progress bar ring. The dashboard also shows twelve smaller cloud icons, whose outlines are built from either one, two or three rounded lobes, and whose state is shown by an upward upload arrow, a downward download arrow, a sync checkmark, or a diagonal slash marking the cloud as offline. Clearly legible text labels are distributed neatly across the interface, reading \"STORAGE USED\", \"CONNECTED DEVICES\", and \"SECURITY KEYS\" in a crisp, uniform charcoal sans-serif typeface with balanced spatial layout and perfect rendering.",
+  "change": "I added twelve smaller cloud icons that vary by their number of rounded lobes (one, two or three) and by their sync state (upload arrow, download arrow, checkmark or offline slash).",
+  "p": {
+   "c_two_actions": 0.09,
+   "c_unravel": 0.32,
+   "c_side_unnamed": 0.04,
+   "c_busy_scene": 0.54,
+   "a_obscure_knowledge": 0.25,
+   "a_cordage": 0.02,
+   "a_unknown_term": 0.13,
+   "a_body_side": 0.03
+  },
+  "rule": "v5",
+  "predicted": "standard",
+  "fired": false
+ },
+ "0573": {
+  "mode": "unravel",
+  "instruction": "Select an object in the sentence, and create multiple of them that systematically vary with 2 attributes. This could be 12 total, 3 sets of 4 with attribute x, and 4 sets of 3 with attribute y. Choose attributes that change the form or state of the object, not only its colour. Describe them in plain fluent running prose that gives the total and the values of each attribute, and leave the reader to work out the combinations: do not mention a grid, rows or columns, do not say how they are arranged, do not list the combinations, and do not say that every combination appears or that each appears once.",
+  "original": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image.",
+  "model": "claude-opus-5-5",
+  "seed": 0,
+  "pool": "labelled",
+  "sysver": 1,
+  "prompt": "Design an ad for the ultimate comfort sandal Birkenstocks with a cork footbed, brown leather straps, and buckles. Present the shoe ironically in the way a high heel would be presented. It should have a glamorous background and say \"Comfort is sexy.\" \"Comfort is . . .\" should be at the top left of the image and \"sexy\" should be at the bottom right of the image.The background should be sleek black tile floor. Several people should be seen wearing the same style shoes. A woman's feet and lower legs should be the focus of the image. Around her feet, twelve extra pairs of the sandals are displayed on the tile like precious jewels, differing in how many straps they have, either one, two, or three, and in how worn they are, being brand new and pristine, lightly broken in, well worn with a darkened footbed, or battered and cracked with frayed straps.",
+  "change": "I added twelve extra pairs of the sandals displayed on the tile, varying in strap count (one, two or three) and degree of wear (pristine, lightly broken in, well worn, or battered).",
+  "p": {
+   "c_two_actions": 0.23,
+   "c_unravel": 0.51,
+   "c_side_unnamed": 0.07,
+   "c_busy_scene": 0.93,
+   "a_obscure_knowledge": 0.24,
+   "a_cordage": 0.06,
+   "a_unknown_term": 0.19,
+   "a_body_side": 0.36
+  },
+  "rule": "v5",
+  "predicted": "challenging",
+  "fired": true
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "locked_at": "2026-12-05T16:49:35",
+ "model": "jev-1.14.0",
+ "thresholds": {
+  "c_two_actions": 0.5,
+  "c_unravel": 0.5,
+  "a_obscure_knowledge": 0.6,
+  "a_cordage": 0.5
+ },
+ "questions": {
+  "c_two_actions": "Is there ambiguity in the description of a person’s limb based actions that allows for them to be doing two or more activities (specifically with their limbs)?",
+  "c_unravel": "Would most people have to think to unravel the information in this prompt to determine what description belongs to what entity, essentially running a cognitive algorithm?",
+  "a_obscure_knowledge": "Would we need specialized or obscure knowledge in order to create the described image that most people would not possess?",
+  "a_cordage": "Does the described image involve a complicated description of cordage?"
+ },
+ "note": "Made before any of these prompts were labelled.",
+ "predictions": {
+  "1006": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.19,
+    "c_unravel": 0.37,
+    "a_obscure_knowledge": 0.26,
+    "a_cordage": 0.03
+   }
+  },
+  "1011": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.2,
+    "c_unravel": 0.48,
+    "a_obscure_knowledge": 0.45,
+    "a_cordage": 0.02
+   }
+  },
+  "0093": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.19,
+    "c_unravel": 0.17,
+    "a_obscure_knowledge": 0.12,
+    "a_cordage": 0.03
+   }
+  },
+  "0332": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.35,
+    "c_unravel": 0.3,
+    "a_obscure_knowledge": 0.27,
+    "a_cordage": 0.02
+   }
+  },
+  "0934": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.17,
+    "c_unravel": 0.43,
+    "a_obscure_knowledge": 0.18,
+    "a_cordage": 0.02
+   }
+  },
+  "0756": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.4,
+    "c_unravel": 0.24,
+    "a_obscure_knowledge": 0.15,
+    "a_cordage": 0.02
+   }
+  },
+  "0567": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.38,
+    "c_unravel": 0.44,
+    "a_obscure_knowledge": 0.3,
+    "a_cordage": 0.02
+   }
+  },
+  "0512": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.23,
+    "c_unravel": 0.33,
+    "a_obscure_knowledge": 0.56,
+    "a_cordage": 0.02
+   }
+  },
+  "0958": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.3,
+    "c_unravel": 0.36,
+    "a_obscure_knowledge": 0.25,
+    "a_cordage": 0.11
+   }
+  },
+  "1003": {
+   "predicted": "challenging",
+   "p": {
+    "c_two_actions": 0.3,
+    "c_unravel": 0.5,
+    "a_obscure_knowledge": 0.43,
+    "a_cordage": 0.03
+   }
+  },
+  "0771": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.19,
+    "c_unravel": 0.42,
+    "a_obscure_knowledge": 0.16,
+    "a_cordage": 0.02
+   }
+  },
+  "0279": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.29,
+    "c_unravel": 0.19,
+    "a_obscure_knowledge": 0.21,
+    "a_cordage": 0.03
+   }
+  },
+  "0326": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.08,
+    "c_unravel": 0.24,
+    "a_obscure_knowledge": 0.33,
+    "a_cordage": 0.02
+   }
+  },
+  "0478": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.07,
+    "c_unravel": 0.27,
+    "a_obscure_knowledge": 0.48,
+    "a_cordage": 0.01
+   }
+  },
+  "0271": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.43,
+    "c_unravel": 0.28,
+    "a_obscure_knowledge": 0.42,
+    "a_cordage": 0.03
+   }
+  },
+  "0391": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.46,
+    "c_unravel": 0.43,
+    "a_obscure_knowledge": 0.46,
+    "a_cordage": 0.02
+   }
+  },
+  "0321": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.19,
+    "c_unravel": 0.25,
+    "a_obscure_knowledge": 0.18,
+    "a_cordage": 0.12
+   }
+  },
+  "0659": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.2,
+    "c_unravel": 0.24,
+    "a_obscure_knowledge": 0.16,
+    "a_cordage": 0.01
+   }
+  },
+  "0855": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.18,
+    "c_unravel": 0.39,
+    "a_obscure_knowledge": 0.41,
+    "a_cordage": 0.02
+   }
+  },
+  "0864": {
+   "predicted": "aspirational",
+   "p": {
+    "c_two_actions": 0.34,
+    "c_unravel": 0.45,
+    "a_obscure_knowledge": 0.66,
+    "a_cordage": 0.02
+   }
+  },
+  "0903": {
+   "predicted": "challenging",
+   "p": {
+    "c_two_actions": 0.35,
+    "c_unravel": 0.5,
+    "a_obscure_knowledge": 0.2,
+    "a_cordage": 0.1
+   }
+  },
+  "0411": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.31,
+    "c_unravel": 0.27,
+    "a_obscure_knowledge": 0.29,
+    "a_cordage": 0.02
+   }
+  },
+  "0208": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.14,
+    "c_unravel": 0.44,
+    "a_obscure_knowledge": 0.25,
+    "a_cordage": 0.02
+   }
+  },
+  "0585": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.14,
+    "c_unravel": 0.44,
+    "a_obscure_knowledge": 0.32,
+    "a_cordage": 0.02
+   }
+  },
+  "0550": {
+   "predicted": "standard",
+   "p": {
+    "c_two_actions": 0.27,
+    "c_unravel": 0.27,
+    "a_obscure_knowledge": 0.2,
+    "a_cordage": 0.08
+   }
+  }
+ }
+}

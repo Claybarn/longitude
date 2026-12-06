@@ -1,0 +1,91 @@
+{
+ "rule": "v5",
+ "seed": 0,
+ "note": "Two unlabelled prompts per failure mode, sampled before labelling; order shuffled.",
+ "items": [
+  {
+   "key": "0510",
+   "mode": "Details must be unravelled",
+   "predicted": "challenging",
+   "all_modes": "Details must be unravelled"
+  },
+  {
+   "key": "0616",
+   "mode": "Unknown technical or foreign term",
+   "predicted": "aspirational",
+   "all_modes": "Unknown technical or foreign term"
+  },
+  {
+   "key": "0337",
+   "mode": "Unknown technical or foreign term",
+   "predicted": "aspirational",
+   "all_modes": "Unknown technical or foreign term"
+  },
+  {
+   "key": "0718",
+   "mode": "Obscure knowledge needed",
+   "predicted": "aspirational",
+   "all_modes": "Obscure knowledge needed"
+  },
+  {
+   "key": "0442",
+   "mode": "Unnamed sides in a busy scene",
+   "predicted": "challenging",
+   "all_modes": "Unnamed sides in a busy scene"
+  },
+  {
+   "key": "0287",
+   "mode": "Two limb actions at once",
+   "predicted": "challenging",
+   "all_modes": "Two limb actions at once"
+  },
+  {
+   "key": "0529",
+   "mode": "Obscure knowledge needed",
+   "predicted": "aspirational",
+   "all_modes": "Obscure knowledge needed"
+  },
+  {
+   "key": "0788",
+   "mode": "Left or right part of a body",
+   "predicted": "aspirational",
+   "all_modes": "Left or right part of a body"
+  },
+  {
+   "key": "0417",
+   "mode": "Complicated cordage",
+   "predicted": "aspirational",
+   "all_modes": "Details must be unravelled; Complicated cordage"
+  },
+  {
+   "key": "0204",
+   "mode": "Left or right part of a body",
+   "predicted": "aspirational",
+   "all_modes": "Left or right part of a body"
+  },
+  {
+   "key": "0168",
+   "mode": "Complicated cordage",
+   "predicted": "aspirational",
+   "all_modes": "Complicated cordage"
+  },
+  {
+   "key": "0303",
+   "mode": "Two limb actions at once",
+   "predicted": "challenging",
+   "all_modes": "Two limb actions at once"
+  },
+  {
+   "key": "0038",
+   "mode": "Details must be unravelled",
+   "predicted": "challenging",
+   "all_modes": "Details must be unravelled"
+  },
+  {
+   "key": "0578",
+   "mode": "Unnamed sides in a busy scene",
+   "predicted": "challenging",
+   "all_modes": "Unnamed sides in a busy scene"
+  }
+ ]
+}
