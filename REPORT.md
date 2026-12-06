@@ -8,7 +8,7 @@ Generative image models have developed rapidly in recent years. Yet, any user wo
 
 ## Prompt difficulty
 
-The provided data set of ~1k prompts was sampled in a random order to avoid potential latent structure. The first 25 prompts of this random order were delivered to the Z-Image-Turbo model running on a local GPU. The model failed to produce satisfactory results for almost all prompts (data not shown). An attempt to produce the images with gpt-image-2.6-sunburst proved much more fruitful. This discrepancy revealed that models of different capabilities could be used to quantify the difficulty of a given prompt. For consistency, we chose to use 4 models from the company (OpenAI) of varying abilities: gpt-image-2.6-sunburst, gpt-image-2.6-flare, gpt-image-2.5-sunburst, and gpt-image-2.5-flare. To reduce sensitivity to model stochasticity, we generate 4 images for each prompt from the 4 models, for a total of 16. The images were then marked as correct if they satisfied the prompt request. Correctness was judged by the presence of the requested features, subjects, and specified locations. For example, the first 4 sampled prompts showed errors such as incorrect text, placing a person in the wrong location, generating erroneous human anatomy (particularly limbs), or failing to match the requested color and ordering of elements in the scene. We found that thresholds of greater than or equal to 12, 7 to 11 (inclusive), and less than or equal to 6 mapped to our impression of “standard”, “challenging”, and “aspirational” respectively. Note the quality of each image was judged conservatively, and in practice some users likely would have been satisfied with some of the produced image marked incorrect (e.g. chocolate not shown “being broken”, just showed the cracked open chocolate with no other errors).
+The provided data set of ~1k prompts was sampled in a random order to avoid potential latent structure. The first 25 prompts of this random order were delivered to the Z-Image-Turbo model running on a local GPU. The model failed to produce satisfactory results for almost all prompts (data not shown). An attempt to produce the images with gpt-image-2.6-sunburst proved much more fruitful. This discrepancy revealed that models of different capabilities could be used to quantify the difficulty of a given prompt. For consistency, we chose to use 4 models from the same company (OpenAI) of varying abilities: gpt-image-2.6-sunburst, gpt-image-2.6-flare, gpt-image-2.5-sunburst, and gpt-image-2.5-flare. To reduce sensitivity to model stochasticity, we generate 4 images for each prompt from the 4 models, for a total of 16. The images were then marked as correct if they satisfied the prompt request. Correctness was judged by the presence of the requested features, subjects, and specified locations. For example, the first 4 sampled prompts showed errors such as incorrect text, placing a person in the wrong location, generating erroneous human anatomy (particularly limbs), or failing to match the requested color and ordering of elements in the scene. We found that thresholds of greater than or equal to 12, 7 to 11 (inclusive), and less than or equal to 6 mapped to our impression of “standard”, “challenging”, and “aspirational” respectively. Note the quality of each image was judged conservatively, and in practice some users likely would have been satisfied with some of the produced images marked incorrect (e.g. chocolate not shown “being broken”, just showed the cracked open chocolate with no other errors).
 
 ## Automated classification
 
@@ -43,7 +43,7 @@ When applied to the labelled set of 25, we achieve an accuracy of 84% (95% confi
 | **Aspirational** | 2 | 1 | **5** | **62%** |
 | **Precision** | **82%** | **67%** | **100%** |  |
 
-As the questions were developed against this set of 25 labels, this performance is likely an upperbound. For statistical rigor, we labelled another set of 25 (blind to our predictions) and tested the performance of our classifier. We achieve an accuracy of 76% (95% confidence interval: 57-89%). See below for the full confusion matrix:
+As the questions were developed against this set of 25 labels, this performance is likely an upper bound. For statistical rigor, we labelled another set of 25 (blind to our predictions) and tested the performance of our classifier. We achieve an accuracy of 76% (95% confidence interval: 57-89%). See below for the full confusion matrix:
 
 | Actual ↓ / Predicted → | Standard | Challenging | Aspirational | Recall |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ These experiments allowed us to expand our set of questions used in our classifi
 
 ## Final classifier
 
-Based on the results of the root cause analysis, the classifier was expanded to include more questions. To capture the failure mode of modifying every occurrence of a particular letter in text, a sequential workflow of Jev, Claude Opus 5.5, and a python script was employed. As it was found to only capture one case in the whole ~1k prompt dataset, its description has been omitted for brevity, but is available upon request. The question used in the final classifier can be found below:
+Based on the results of the root cause analysis, the classifier was expanded to include more questions. To capture the failure mode of modifying every occurrence of a particular letter in text, a sequential workflow of Jev, Claude Opus 5.5, and a python script was employed. As it was found to only capture one case in the whole ~1k prompt dataset, its description has been omitted for brevity, but is available upon request. The questions used in the final classifier can be found below:
 
 | Question | Difficulty Level |
 |---|---|
@@ -94,7 +94,7 @@ When applying this classifier on the set of 50 labelled prompts, we achieve a pe
 | **Aspirational** | 2 | 1 | **11** | **79%** |
 | **Precision** | **91%** | **80%** | **100%** |  |
 
-There is a long tail of error modes. To assess the precision of our new classifier on a heldout set, we applied our predictions to the full ~1k set of prompts, and sample 2 prompts from each failure mode the questions were designed to catch for image generation and manual evaluation. Over this set, we find a precision of 36% for exact categories, and 79% for predicting if the prompt is more difficult than a standard prompt.
+There is a long tail of error modes. To assess the precision of our new classifier on a heldout set, we applied our predictions to the full ~1k set of prompts, and sampled 2 prompts from each failure mode the questions were designed to catch for image generation and manual evaluation. Over this set, we find a precision of 36% for exact categories, and 79% for predicting if the prompt is more difficult than a standard prompt.
 
 ## Prompt hardening
 
